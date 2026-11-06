@@ -1,0 +1,85 @@
+/* Milk + plum. Presentation surfaces only; original product images retain their colours. */
+:root{--paper:#faf7f2;--ink:#342b3d;--muted:#706477;--line:#e4dce3;--purple:#79528f;--mint:#ece3ef;--lime:#e9e0f0}
+html,body{background:var(--paper);color:var(--ink)}
+::selection{background:#e3d1e9;color:#342b3d}
+button:focus-visible,a:focus-visible,textarea:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline-color:#79528f}
+.lab-home{background:#faf7f2;color:#342b3d}
+.lab-world{background:linear-gradient(180deg,#f1e7ee 0%,#f7f0ed 43%,#faf7f2 85%);box-shadow:0 12px 35px #51344809}
+.lab-world:before{opacity:.09}
+.lab-cloud{background:radial-gradient(ellipse at 35% 60%,#fffaf3dd,transparent 57%),radial-gradient(ellipse at 60% 40%,#fffaf3e6,transparent 53%)}
+.lab-header{background:#fffcf6c9;border-color:#fffcf7;box-shadow:0 10px 28px #6339510d}
+.lab-brand strong,.lab-author>span{color:#77667a}
+.lab-symbol,.lab-brand{color:#403043}.lab-symbol>span{color:#9c7fa5}
+.lab-header .lab-author{color:#5d3e68}
+.lab-header .lab-author:hover,.lab-header .lab-author[aria-current=page]{background:#f1e7f1;color:#634471}
+.lab-nav-link{background:#513653;color:#fffaf5}.lab-nav-link:hover{background:#6d486e}
+.lab-kicker,.lab-lead{color:#75677a}.lab-kicker>span{background:#947499;box-shadow:0 0 0 4px #94749915}
+.lab-intro h1,.about-intro h1{color:#3d2e40}
+.lab-intro h1 em,.about-intro h1 em{color:#87638f}
+.lab-doodle{color:#b5a0b7}
+.lab-collection-heading h2,.lab-collection-heading>span{color:#7a6b7d}
+.lab-project{background:#fffdf8;border-color:#fffdf8;box-shadow:0 16px 40px #6141560e,0 2px 5px #61415605}
+.lab-project:hover{box-shadow:0 23px 50px #6141561a,0 2px 5px #61415608}
+.lab-project:focus-visible{outline-color:#79528f}
+.lab-project-number{color:#7b6b7e}.lab-project-status{color:#657566}
+.lab-project-logo{background:linear-gradient(140deg,#fffdfa,#f4ecef);border-color:#e8dfe5;box-shadow:0 3px 8px #63415706}
+.lab-project h3{color:#403245}.lab-project-copy>p{color:#726576}
+.lab-project-tags>span{background:#f3ecef;border-color:#e8dfe5;color:#766779}
+.lab-project-action{background:#ecdfed;border-color:#dfcce2;color:#694574}.lab-project:hover .lab-project-action{background:#e3cfe7}
+.lab-project-art{background:linear-gradient(135deg,#e9ddea,#efe3df 65%,#f1e8d8);border-color:#e6dae2}
+.lab-art-label{color:#7a6980}.lab-paper-back{background:#fffcf6a0}
+.lab-browser{background:#fffcf8;border-color:#fffcf8;box-shadow:0 20px 28px #6945611c}
+.lab-browser-bar{background:#fffcf8;color:#7e6d85}.lab-browser-bar>span:first-child{color:#beabc6}
+.lab-art-caption{background:#fffcf6f5;border-color:#e8dce5;color:#78637d}
+.lab-next-symbol{color:#aa8eab}.lab-next p,.lab-next p>span{color:#7c6c7e}
+.lab-footer{color:#7c6c7e;border-color:#e5dce3}
+.about-intro>p:last-child,.about-letter>p{color:#716375}
+.about-letter{background:#fffdf8;border-color:#fffdf8;box-shadow:0 16px 45px #6141560d}
+.about-letter-mark{color:#a382ad}.about-letter h2{color:#443449}
+.about-topics>span{background:#f2ebed;border-color:#e8dfe3;color:#756578}
+.about-project-link{background:linear-gradient(120deg,#f4e9ed,#eee4f1);border-color:#e4d5e4}.about-project-link:hover{background:#e9daec}
+.about-project-link small,.about-back{color:#78647f}.about-project-link strong{color:#5a3f63}.about-project-link>span:last-child{color:#92739d}
+.site-header{background:#fffdf8;border-color:#e4dce3}.identity-mark{background:#eee3ef;border-color:#e0d0e4;color:#4b3457}
+.project-nav{background:#fffcf7ed;border-color:#e8dfe5}.project-tab[aria-selected=true]{background:#eee3ef;border-color:#ddcde3}.case-home{color:#77667a}
+.hero{background:linear-gradient(135deg,#fcf8f0 15%,#f6edf2 60%,#f0e5f2)}
+.hero-glow{background:radial-gradient(ellipse at 15% 56%,#ead1d966,transparent 42%),radial-gradient(ellipse at 93% 58%,#d9c2e175,transparent 45%)}
+.gradient-text{color:#79528f;background:linear-gradient(100deg,#a36c7a 10%,#8b5b83 50%,#704685 95%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.button-primary,.button-dark{background:linear-gradient(120deg,#8a6396,#71497f);box-shadow:0 8px 18px #79528f26;color:#fffaf6}
+.button-primary:hover,.button-dark:hover{box-shadow:0 10px 26px #79528f38}
+.button-white{background:#fffdf8e6;border-color:#e4d9e2;box-shadow:0 4px 10px #61415605}
+.button-lime{background:#eee0ed;color:#54375f}.button-lime:hover{background:#f6eaf4}
+.stage-orbit{border-color:#cbb3c84d}.screen-shell{border-color:#fffcf8;box-shadow:0 30px 80px #63466020,0 0 0 1px #e2d6e1}
+.screen-toolbar{background:#fffcf8;color:#7c6a81}.screen-badge{background:#eee2f0;color:#725580}
+.app-rail{background:#5d4266;color:#eee1f0}.zoom-hint{background:#fffdf8;border-color:#e1cfe7;color:#79528f}
+.hero-caption{color:#7c6c81}.project-meta{border-color:#e4d6e1}
+.section-label,.section-label>span:last-child:not(:first-child){color:#78677e}.section-label b{background:#fffdf8;border-color:#e3d7e3;color:#79528f}
+.pill{background:#eee3f0;color:#725280}.story-equation strong{color:#79528f}
+.principles article{background:#fffdf8;border-color:#e7dfe5}.mint{background:#eee1ed;color:#865c8c}.lavender{background:#e9ddef;color:#79528f}.peach{background:#f5e7db;color:#986746}
+.demo-section{background:linear-gradient(130deg,#513653,#61405e 65%,#74505f)}
+.demo-section .section-label,.demo-section .section-label>span:last-child{color:#e6d6e6}.demo-section .section-label b{color:#f0ddeb;border-color:#ffffff30}
+.demo-heading h2>span{color:#edcde0}.demo-heading>p{color:#e6d6e3}
+.demo-steps>button{color:#e5d6e6}.demo-steps>button[aria-selected=true]{background:linear-gradient(110deg,#eddfed,#f7e9ef);color:#5c3a68;border-color:#e9d5e9}
+.demo-workspace{background:#fffcf8;box-shadow:0 20px 50px #2f143a33}.workspace-bar{border-color:#e9dfe6}.sample-badge{background:#eee1f0;color:#785586}
+.sample-video{background:linear-gradient(110deg,#ead9e7,#f3e4d9)}.sample-video>span:first-child{color:#835c87}.sample-video small{color:#7e6482}.sample-video-index{color:#79528f0c}
+.demo-footnote{color:#e3d1e0}.small-dot{background:#e8cadf}.demo-section :focus-visible{outline-color:#f1d7e9}.demo-workspace :focus-visible{outline-color:#79528f}
+.transcript{background:#f2e9f2;border-color:#b391bd}.save-word{border-color:#e1d4e3;background:#fffdf8}
+textarea{background:#fffdf8;border-color:#dfcfe3}.example-button{color:#79528f}
+.bridge-source{background:#fffdf8;border-color:#e4d8e3}.bridge-arrow{color:#b397bd}
+.lesson-card{background:linear-gradient(150deg,#f3e3e9,#f6eeeb);border-color:#e8d5df}
+.notebook-card{background:linear-gradient(135deg,#eae0f0,#f3edf5);border-color:#dfcfe9}
+.lesson-card .pill{color:#855d79}.card-heading>span:last-child{color:#87638f}.product-card>p{color:#756577}
+.route-steps i{color:#b19eb8}.screenshot-button{background:#fffdf8;border-color:#e2d8e2;box-shadow:0 10px 30px #6346600b}
+.screenshot-button>span{color:#7d6984;border-color:#eee5eb}.feedback-feature{background:#fffdf8;border-color:#e6dce8}
+.detail-symbol{background:#eee1f0;color:#79528f}
+.decisions-section{background:#f3ecee;border-color:#e8dde3}.role-note{background:linear-gradient(120deg,#f2e3e8,#ece2f1);border-color:#e4d5e1}
+.decision-list details{background:#fffdf8;border-color:#e4d9e2}.decision-list details[open]{border-color:#cdb2d4}.tradeoff{background:#f4ecf4}
+.system-section{background:linear-gradient(120deg,#fcf8f0,#f5ebef 55%,#eee4f2);border-color:#e5d9e4}
+.system-flow li{background:#fffdf8df;border-color:#e4d7e0}.system-flow li:last-child{background:#e9d8e9;border-color:#d5bddc}.system-flow li:not(:last-child):after{color:#ab8cb3}
+.responsibility-grid article{background:#fffcf8cc;border-color:#e5d8e3}.responsibility-grid article:first-child .pill{background:#f1dfe6;color:#875d78}
+.stack-details>div{border-color:#e5d7e1}
+.outcome-grid article{background:#fffdf8;border-color:#e6dbe3}.outcome-grid article:last-child{background:#eee4f2;border-color:#dfcfe7}
+.outcome-icon{background:#f1e0e7;color:#865b76}.outcome-grid article:last-child .outcome-icon{background:#dfcde8;color:#79528f}
+.closing{background:linear-gradient(120deg,#523657,#7d557e);color:#fffaf5}.closing h2>span{color:#f0cedf}.closing .eyebrow{color:#e6cfe5}
+.site-footer{border-color:#e4dce3}
+dialog{background:#fffdf8;border-color:#e1d3e4;box-shadow:0 30px 100px #41234340}dialog::backdrop{background:#38253eaa}
+.dialog-toolbar{background:#fffdf8}.dialog-toolbar button{background:#fffdf8;border-color:#e1d3e4}
