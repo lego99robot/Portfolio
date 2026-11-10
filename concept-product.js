@@ -61,3 +61,55 @@
     observer.observe(card);
   } else card.classList.add('in-view');
 })();
+
+(() => {
+  const opener = document.getElementById('open-mock');
+  const dialog = document.getElementById('mock-dialog');
+  const close = dialog.querySelector('.mock-dialog-close');
+  opener.addEventListener('click', () => {
+    const content = dialog.querySelector('.mock-dialog-content');
+    if (!content.firstElementChild) {
+      const clone = document.querySelector('.hero-art .product-mock').cloneNode(true);
+      clone.style.removeProperty('transform');
+      content.append(clone);
+    }
+    dialog.showModal();
+    document.body.style.overflow = 'hidden';
+  });
+  close.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', event => {
+    if (event.target !== dialog) return;
+    const box = dialog.getBoundingClientRect();
+    if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) dialog.close();
+  });
+  dialog.addEventListener('close', () => { document.body.style.overflow = ''; opener.focus(); });
+})();
+
+// Preserve the desktop composition instead of reflowing its internal cards.
+(() => {
+  const resize = new ResizeObserver(entries => {
+    for (const { target } of entries) fit(target);
+  });
+  function fit(viewport) {
+    const canvas = viewport.querySelector('.product-mock');
+    const scale = Math.min(1, viewport.clientWidth / 1040);
+    if (!scale) return;
+    canvas.style.transform = `scale(${scale})`;
+    const height = viewport.closest('.hero-art') ? 555 : canvas.offsetHeight;
+    viewport.style.height = `${height * scale + (viewport.offsetHeight - viewport.clientHeight)}px`;
+  }
+  function wrap(canvas) {
+    const viewport = document.createElement('div');
+    viewport.className = 'mock-viewport';
+    canvas.before(viewport);
+    viewport.append(canvas);
+    resize.observe(viewport);
+    fit(viewport);
+  }
+  wrap(document.querySelector('.hero-art .product-mock'));
+  const content = document.querySelector('.mock-dialog-content');
+  new MutationObserver(() => {
+    const canvas = content.querySelector(':scope > .product-mock');
+    if (canvas) wrap(canvas);
+  }).observe(content, { childList: true });
+})();
