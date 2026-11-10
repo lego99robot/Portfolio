@@ -34,7 +34,7 @@
 .motion-expression{padding:17px 19px;border-radius:12px;background:#e1f3eb;margin-top:22px;opacity:0;transform:translateY(7px);transition:opacity .6s,transform .6s}
 .is-highlighted .motion-expression{opacity:1;transform:none}
 .motion-expression>span{font-size:14px;letter-spacing:.7px;color:#496b60}.motion-expression strong{display:block;font-size:23px;margin-top:8px;font-weight:600}.motion-expression p{font-size:16px;color:#526e65;margin-top:3px}
-.motion-notebook{margin-top:22px;min-height:130px;padding:15px 0;font-size:24px;line-height:1.65;color:#5c5184;background:repeating-linear-gradient(transparent 0,transparent 38px,#e8e4ef 39px,#e8e4ef 40px)}
+.motion-notebook{margin-top:22px;min-height:130px;padding:0;font-size:24px;line-height:40px;color:#5c5184;background:repeating-linear-gradient(to bottom,transparent 0,transparent 34px,#e8e4ef 34px,#e8e4ef 35px,transparent 35px,transparent 40px)}
 .motion-practice-note{font-size:14px;color:#527566;margin-top:15px}
 .motion-end-title{font-family:Georgia,"Times New Roman",serif;font-size:clamp(30px,3vw,40px);line-height:1.15;letter-spacing:-1px;margin:22px 0;color:#45405d}
 .motion-path{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;font-size:14px;color:#4e695f}.motion-path span{background:#ffffff8c;padding:7px 9px;border-radius:8px}.motion-path b{font-weight:400;color:#7b8d8a}
@@ -47,3 +47,61 @@
 @media(max-width:800px){.motion-project{grid-template-columns:1fr}.motion-stage{min-height:390px}.motion-app{width:100%;max-width:480px;margin:auto}.motion-preview{padding:24px}.motion-quote{font-size:28px}.motion-end-title{font-size:38px}}
 @media(max-width:400px){.motion-preview{padding:16px 12px}.motion-stage{min-height:380px}.motion-app{padding:15px}.motion-app h4{font-size:24px}.motion-quote{font-size:23px}.motion-notebook{font-size:21px}.motion-end-title{font-size:30px}.motion-input-card{padding:10px}.motion-wave{display:none}.motion-top{font-size:14px}.motion-path{gap:4px;font-size:14px}.motion-controls button{padding:10px 8px}}
 @media(prefers-reduced-motion:reduce){.motion-scene,.motion-logo-disc img,.motion-expression,.motion-quote mark,.motion-submit{transition:none}}
+
+/* Two centered panels, following the supplied layout reference. */
+.motion-project,.motion-project:hover{display:flex;flex-direction:column;align-items:center;gap:32px;background:transparent;border:0;border-radius:0;box-shadow:none;overflow:visible;transform:none}
+.motion-project .lab-project-copy{display:grid;grid-template-columns:42px auto;justify-content:center;align-items:center;gap:8px 12px;width:min(100%,760px);padding:22px 26px;text-align:center;background:#fff;border-radius:32px}
+.motion-project .lab-project-top{display:none}
+.motion-project .lab-project-logo{grid-column:1;grid-row:1;width:42px;height:42px;margin:0;border-radius:13px}
+.motion-project .lab-project-logo img{width:33px;height:33px}
+.motion-project h3{grid-column:2;grid-row:1;font-size:28px;margin:0;justify-self:start}
+.motion-project .lab-project-copy>p{grid-column:1/-1;max-width:590px;margin:0;font-size:16px;line-height:1.5}
+.motion-project .lab-project-copy>p br{display:none}
+.motion-project .lab-project-tags{grid-column:1/-1;justify-content:center;margin:0;gap:10px}
+.motion-project .lab-project-tags>span{border:0;border-radius:99px;padding:4px 14px;background:#f3f4f0;color:#525b62}
+.motion-project .motion-preview{width:min(88%,670px);background:#fff;border:0;border-radius:32px;padding:22px 26px;align-items:center}
+.motion-project .motion-top{width:100%;font-size:14px}
+.motion-project .motion-stage{width:100%;max-width:560px;min-height:365px}
+.motion-project .motion-app{width:100%;margin:auto;padding:20px;background:#fcfcfd;border-color:#eeeaf4;box-shadow:0 8px 25px #4c577309}
+.motion-project .motion-controls{width:100%;max-width:560px;margin-top:8px}
+.motion-project .motion-controls button{background:#f3f1f8}
+.motion-project>.lab-project-action{margin-top:-12px;background:#eeeaf7}
+@media(max-width:580px){.motion-project{gap:24px}.motion-project .lab-project-copy{padding:20px 16px;border-radius:26px}.motion-project h3{font-size:25px}.motion-project .lab-project-copy>p{font-size:16px}.motion-project .motion-preview{width:94%;padding:18px 14px;border-radius:26px}.motion-project .motion-stage{min-height:380px}.motion-project .motion-app{padding:15px}.motion-project .motion-top>span:first-child{display:none}.motion-project .motion-top{justify-content:center}}
+@media(max-width:380px){.motion-project .motion-preview{width:100%;padding:16px 12px}.motion-project .motion-stage{min-height:390px}.motion-project .lab-project-copy{column-gap:8px}.motion-project h3{font-size:23px}}.motion-project .lab-project-copy{display:flex;flex-direction:column;gap:8px}
+.motion-identity{display:flex;align-items:center;justify-content:center;gap:12px}
+
+/* Match the widths of the project title and animated preview. */
+.motion-project .motion-preview{width:min(100%,760px)}
+
+/* Let the tallest scene determine the stage height at every viewport width. */
+.motion-project .motion-preview{width:min(100%,820px)}
+.motion-project .motion-stage{display:grid;align-items:center;max-width:620px;min-height:380px;margin:22px 0;flex:none}
+.motion-project .motion-scene{position:relative;inset:auto;grid-area:1/1;width:100%;min-width:0;padding:4px 0}
+.motion-project .motion-app{max-width:100%}
+.motion-project .motion-controls{max-width:620px;margin-top:0}
+@media(max-width:580px){.motion-project .motion-stage{min-height:360px;margin:18px 0}}
+/* Demonstrate saving the expression before moving to practice. */
+.motion-expression{display:grid;grid-template-columns:minmax(0,1fr) 80px;column-gap:12px;align-items:center}
+.motion-expression>span,.motion-expression>strong,.motion-expression>p{grid-column:1}
+.motion-save{grid-column:2;grid-row:1/4;display:flex;flex-direction:column;align-items:center;gap:7px;color:#547968}
+.motion-save-icon{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#ffffffb3;border:1px solid #bcdccc;transition:background .3s,color .3s,transform .3s}
+.motion-save-icon svg{width:22px;height:22px;grid-area:1/1}
+.motion-save-label{font-size:14px;line-height:1.3}
+.motion-bookmark{opacity:1;transition:opacity .2s}
+.motion-save-check{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .5s ease .15s}
+.is-expression-saved .motion-save-icon{background:#318569;color:white;border-color:#318569;transform:scale(1.06)}
+.is-expression-saved .motion-bookmark{opacity:0}
+.is-expression-saved .motion-save-check{stroke-dashoffset:0}
+@media(max-width:400px){.motion-expression{padding:15px 12px;column-gap:8px}.motion-expression strong{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.motion-save-icon,.motion-bookmark,.motion-save-check{transition:none}}
+
+/* Align both panels and the collection labels to the same edges. */
+.lab-home-intro .lab-collection{width:min(100%,820px);margin-inline:auto}
+.motion-project .lab-project-copy,.motion-project .motion-preview{width:100%}
+.lab-home-intro .lab-collection-heading{margin:0 0 13px;padding-inline:26px;box-sizing:border-box}
+@media(max-width:580px){.lab-home-intro .lab-collection-heading{padding-inline:16px}}
+/* A typographic project heading; the logo introduces the animation. */
+.motion-project .motion-identity h3{font-size:32px;letter-spacing:-.7px}
+.motion-project .motion-top{justify-content:flex-end}
+.motion-project .motion-top>span:first-child{display:inline}
+@media(max-width:580px){.motion-project .motion-identity h3{font-size:28px}.motion-project .motion-top{justify-content:center}}

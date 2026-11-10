@@ -16,6 +16,8 @@
     practice.textContent = type('I make time for English every morning.', 10100, 2300);
     root.classList.toggle('is-submitting', elapsed >= 4550 && elapsed < 5500);
     root.classList.toggle('is-highlighted', elapsed >= 6400);
+    root.classList.toggle('is-expression-saved', elapsed >= 7900);
+    root.querySelector('.motion-save-label').textContent = elapsed >= 7900 ? 'Сохранено' : 'Сохранить';
     progress.style.transform = `scaleX(${elapsed / duration})`;
     pause.textContent = elapsed >= duration ? 'Готово' : paused ? 'Продолжить' : 'Пауза';
     pause.disabled = elapsed >= duration;
