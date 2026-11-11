@@ -8,8 +8,8 @@
   <link rel="icon" href="assets/video2english-logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="concept-product.css">
   <link rel="stylesheet" href="hero-recreated.css?v=ux-refined">
-  <script src="concept-product.js?v=proportions-1" defer></script>
-<link rel="stylesheet" href="mock-proportions.css?v=proportions-1"></head>
+  <script src="concept-product.js?v=hover-1" defer></script>
+<link rel="stylesheet" href="mock-proportions.css?v=hover-1"></head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
   <header class="header">
@@ -20,9 +20,9 @@
     </div>
     <nav class="section-nav" aria-label="Разделы кейса">
       <div class="section-nav-inner" role="tablist" aria-label="Направления работы">
-        <button role="tab" id="tab-product" aria-selected="true" aria-controls="panel-product" data-panel="product"><span>01</span> Продуктовые решения</button>
-        <button role="tab" id="tab-ai" aria-selected="false" aria-controls="panel-ai" tabindex="-1" data-panel="ai"><span>02</span> ИИ и архитектура</button>
-        <button role="tab" id="tab-design" aria-selected="false" aria-controls="panel-design" tabindex="-1" data-panel="design"><span>03</span> Дизайн интерфейса</button>
+        <button role="tab" id="tab-product" aria-selected="true" aria-controls="panel-product" data-panel="product">Продуктовые решения</button>
+        <button role="tab" id="tab-ai" aria-selected="false" aria-controls="panel-ai" tabindex="-1" data-panel="ai">ИИ и архитектура</button>
+        <button role="tab" id="tab-design" aria-selected="false" aria-controls="panel-design" tabindex="-1" data-panel="design">Дизайн интерфейса</button>
       </div>
     </nav>
   </header>
@@ -34,12 +34,16 @@
           <div class="hero-grid">
             <div class="hero-text">
               <p class="kicker">ПРОДУКТОВЫЕ РЕШЕНИЯ <span>↗</span></p>
-              <h1><span class="ai-word">AI</span> - ассистент для практики <em>английского языка</em></h1>
+              <h1><button class="ai-word" type="button" aria-label="AI — показать логотип Video2English" aria-pressed="false"><span class="ai-letters" aria-hidden="true">AI</span><img class="ai-logo" src="assets/video2english-logo.svg" alt="" aria-hidden="true"></button>-ассистент для практики <em>английского языка</em></h1>
               <p class="hero-lead">Разбор выбранного видео, задания и обратная связь — в одном учебном сценарии.</p>
-              <div class="hero-buttons"><a class="button primary" href="#challenge">Исследовать решение <span>↓</span></a><a class="text-link" href="https://video2english-learning-workspace.vercel.app/" target="_blank" rel="noopener noreferrer">Открыть сервис ↗</a></div>
-              <dl class="hero-meta"><div class="meta-role"><dt>Моя роль</dt><dd>Продуктовый дизайн · LXD · разработка с ИИ</dd></div><div><dt>Статус</dt><dd><i class="meta-dot" aria-hidden="true"></i>Работающий MVP</dd></div><div><dt>Аудитория</dt><dd>Взрослые · A2–B2</dd></div></dl>
+              
+              <dl class="hero-meta hero-role"><div><dt>Моя роль</dt><dd>Продуктовый дизайн · LXD · разработка с ИИ</dd></div></dl>
+              <div class="hero-buttons"><a class="button primary" href="#challenge">Исследовать решение <span>↓</span></a></div>
+              <dl class="hero-meta hero-status"><div><dt>Статус</dt><dd><i class="meta-dot" aria-hidden="true"></i>Работающий MVP</dd></div></dl>
+              
             </div>
             <div class="hero-art">
+              <div class="mock-caption"><span>Пример интерфейса MVP</span><button type="button" id="open-mock" class="mock-open" aria-haspopup="dialog" aria-label="Рассмотреть интерфейс Video2English"></button></div>
               <div class="product-mock" role="img" aria-label="Демонстрационная реконструкция интерфейса Video2English: новый разбор, повторение, тетрадь и продолжение урока">
                 <div class="mock-heading"><span class="mock-help" aria-hidden="true">?</span><h2>Следующий урок</h2><p>Выберите видео, соберите материал и продолжите учебный путь</p></div>
                 <div class="mock-layout">
@@ -48,7 +52,7 @@
                 </div>
                 <div class="mock-continue"><div class="mock-title"><div><small>ПРОДОЛЖИТЬ ОБУЧЕНИЕ</small><strong>Последний урок · Мини-урок: Риск в жизни</strong></div><span class="mock-chip green">Выполнено 0 из 3 заданий</span></div><p>Всё важное собрано в одном уроке — продолжайте с того шага, на котором остановились</p><div class="mock-progress"><div><b>01</b><span><strong>Смысл</strong><small>Ответы ждут проверки</small></span></div><div><b>02</b><span><strong>Слова</strong><small>0/6 слов распределено</small></span></div><div><b>03</b><span><strong>Практика</strong><small>Осталось написать фразу</small></span></div></div><div class="mock-bottom"><span>Продолжить практиковаться можно в любой момент</span><span class="mock-actions"><span class="mock-button mock-secondary">Карта урока</span><span class="mock-button">Открыть урок</span></span></div></div>
               </div>
-              <div class="mock-caption"><span>Демонстрационный макет</span><button type="button" id="open-mock" aria-haspopup="dialog">Рассмотреть интерфейс <span aria-hidden="true">↗</span></button></div>
+              <p class="hero-presentation"><a class="text-link" href="https://video2english-learning-workspace.vercel.app/" target="_blank" rel="noopener noreferrer">Открыть сервис ↗</a><a class="text-link" href="https://drive.google.com/file/d/1kdav3hlYoRAuMMzqdAhhEWezjZya5-_8/view?usp=sharing" target="_blank" rel="noopener noreferrer">Презентация проекта · PDF <span aria-hidden="true">↗</span></a></p>
             </div>
 
           </div>
@@ -110,6 +114,14 @@
     <section id="panel-design" class="placeholder" role="tabpanel" aria-labelledby="tab-design" hidden><div class="container"><span class="section-index">03 <i></i> ДИЗАЙН ИНТЕРФЕЙСА</span><p class="eyebrow">Следующий раздел</p><h1>Интерфейс, который <em>поддерживает практику.</em></h1><p>Здесь появится история о визуальных принципах и интерфейсных решениях Video2English.</p><span class="placeholder-state">Раздел в разработке</span></div></section>
   </main>
   <footer class="footer"><div class="container"><a href="index.html">← Вернуться к проектам</a><span>Александра Зорина · Video2English</span></div></footer>
+  <template id="mock-topbar-template">
+    <div class="mock-topbar">
+      <div class="mock-service-brand"><img src="assets/video2english-logo.svg" alt=""><div><strong>Video2English</strong><small>Учебные заметки из видео</small></div></div>
+      <div class="mock-service-nav"><span class="selected">Учиться</span><span>Мои уроки</span><span>Обратная связь</span></div>
+      <div class="mock-account"><span class="mock-avatar">S</span><div class="mock-account-name"><strong>Демо · Ученик</strong><small>student@example.com</small></div><div class="mock-quotas"><span>Мини <b>3/3</b></span><span>Фразы <b>3/3</b></span></div></div>
+      <div class="mock-service-actions" aria-hidden="true"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m5 19 11-11 3 3L8 22zM14 3v4m-2-2h4M5 6v4M3 8h4M20 1v4m-2-2h4"/></svg></span><span>→</span></div>
+    </div>
+  </template>
   <dialog id="mock-dialog" class="mock-dialog" aria-labelledby="mock-dialog-title">
     <div class="mock-dialog-header"><div><h2 id="mock-dialog-title">Интерфейс Video2English</h2><p>Демонстрационная реконструкция · примеры данных</p></div><button type="button" class="mock-dialog-close" autofocus aria-label="Закрыть просмотр">Закрыть <span aria-hidden="true">×</span></button></div>
     <div class="mock-dialog-content"></div>

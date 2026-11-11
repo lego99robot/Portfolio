@@ -1,4 +1,18 @@
 (() => {
+  const mark = document.querySelector('.ai-word');
+  function setLogo(show) {
+    mark.classList.toggle('shows-logo', show);
+    mark.setAttribute('aria-pressed', String(show));
+  }
+  mark.addEventListener('click', () => setLogo(!mark.classList.contains('shows-logo')));
+  mark.addEventListener('pointerleave', () => setLogo(false));
+  mark.addEventListener('blur', () => setLogo(false));
+  mark.addEventListener('keydown', event => {
+    if (event.key === 'Escape') setLogo(false);
+  });
+})();
+
+(() => {
   const tabs = [...document.querySelectorAll('[role="tab"]')];
   function showTab(tab, moveFocus = false) {
     for (const item of tabs) {
@@ -71,6 +85,17 @@
     if (!content.firstElementChild) {
       const clone = document.querySelector('.hero-art .product-mock').cloneNode(true);
       clone.style.removeProperty('transform');
+      clone.querySelector('.mock-heading .mock-help')?.remove();
+      clone.prepend(document.getElementById('mock-topbar-template').content.cloneNode(true));
+      clone.querySelector('.mock-analyze > p').insertAdjacentHTML('beforeend', ' <span class="mock-inline-help" aria-hidden="true">?</span>');
+      clone.querySelector('.mock-notebook > p').textContent = '5 слов · 4 заметки';
+      const tags = clone.querySelectorAll('.mock-tags span');
+      ['cut short', 'coachable', 'enduring it for you'].forEach((text, index) => tags[index].textContent = text);
+      clone.querySelector('.mock-continue .mock-title strong').textContent = 'Последний урок · Выражения: Как отвечать на собеседовании';
+      clone.querySelector('.mock-continue .mock-chip').textContent = 'Выполнено 1 из 3 заданий';
+      const progress = clone.querySelectorAll('.mock-progress small');
+      progress[0].textContent = '0/1 ответа проверено';
+      progress[1].textContent = '0/14 слов распределено';
       content.append(clone);
     }
     dialog.showModal();
@@ -103,6 +128,7 @@
     viewport.className = 'mock-viewport';
     canvas.before(viewport);
     viewport.append(canvas);
+    if (viewport.closest('.hero-art')) viewport.append(document.getElementById('open-mock'));
     resize.observe(viewport);
     fit(viewport);
   }
