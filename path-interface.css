@@ -1,0 +1,72 @@
+.path-screen{position:relative;max-height:440px;overflow:hidden;transition:transform .28s ease,box-shadow .28s ease}
+.path-screen>img{display:none}
+.pi-viewport{width:100%;overflow:hidden}
+.pi-canvas{width:900px;padding:24px;background:#fdfdfb;color:#44415c;font:16px/1.5 Arial,sans-serif;transform-origin:top left;box-sizing:border-box}
+.pi-canvas *{box-sizing:border-box}
+.pi-canvas h2{font:600 24px/1.3 Arial,sans-serif!important;letter-spacing:0!important;margin:5px 0 0}
+.pi-canvas h3{font:600 17px/1.4 Arial,sans-serif;margin:18px 0 8px}
+.pi-canvas p{font-size:16px;line-height:1.5;margin:8px 0;color:#777381}
+.pi-top{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.pi-canvas small{color:#8783d1;font-size:12px;font-weight:600}
+.pi-canvas label{display:inline-block;border:1px solid #ded8e6;border-radius:20px;padding:5px 12px;background:white;font-size:14px;white-space:nowrap}
+.pi-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.pi-steps section{padding:15px;border:1px solid #b6e7d2;border-radius:12px;background:#f0faf5}
+.pi-steps section:last-child{background:#eff0ff;border-color:#b8b9f5}
+.pi-steps b{display:block;margin-top:8px}.pi-steps p{font-size:14px}.pi-steps em{font-size:14px;color:#27906b;font-style:normal}
+.pi-field{padding:16px;border:1px solid #ded7c9;border-radius:12px;background:white;margin:12px 0;line-height:1.7}
+.pi-card{padding:15px;border:1px solid #d7d1e8;border-radius:12px;background:white;margin:12px 0}
+.pi-canvas mark{color:#287e61;background:#daf3e8;border-radius:4px;padding:2px 4px}
+.pi-success{background:#ecf9f2;border:1px solid #bfe7d4;border-radius:8px;padding:12px;color:#297f62;margin-top:12px}
+.pi-success p{color:inherit;margin-bottom:0}
+.pi-canvas .pi-warning{color:#a57320;border-color:#eacc8c;background:#fff9ec}
+.pi-correction{padding:10px 14px;margin:8px 0;background:#eff2ff;border-radius:8px;color:#7779b9}
+.pi-correction p{font-size:14px;margin-bottom:0}
+.pi-options{display:flex;gap:8px;align-items:center;margin:10px 0}
+.pi-canvas .pi-selected{background:#797bb7;color:white}
+.pi-canvas .pi-create{background:#c5e9d8;border-color:#8ccbad;color:#367c60;border-radius:12px;padding:12px 20px}
+.pi-paper{background:#f7f5fb}.pi-paper .pi-field mark{background:#e4ddfb;color:#7158ab}.pi-canvas .pi-muted{font-size:13px}
+.pi-open{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:inherit;background:transparent;cursor:pointer}
+.pi-open:focus-visible{outline:3px solid #8972ce;outline-offset:-4px}
+.pi-dialog{width:min(1040px,calc(100% - 28px));max-height:90vh;padding:24px;border:1px solid #e1dceb;border-radius:20px;background:#f8faf8;color:#34304b}
+.pi-dialog::backdrop{background:#202d4280;backdrop-filter:blur(5px)}
+.pi-dialog>header{display:flex;align-items:start;justify-content:space-between;gap:16px;margin-bottom:20px}.pi-dialog>header h2{font:600 22px/1.4 Arial,sans-serif;margin:0}.pi-dialog>header p,.pi-note{font-size:14px;color:#77818a}
+.pi-close{padding:10px 14px;border:1px solid #d9d3e7;border-radius:9px;background:white;color:#64577f;white-space:nowrap}
+.pi-full{max-width:900px;margin:auto;border-radius:12px}
+@media(hover:hover) and (pointer:fine){.path-screen:hover{transform:translateY(-5px);box-shadow:0 18px 40px #7862ba25}.pi-open{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48'%3E%3Cpath d='M7 4L7 36L16 28L23 43L30 40L23 25L36 25Z' fill='%238972ce' stroke='white' stroke-width='2.5'/%3E%3C/svg%3E") 7 4,pointer}}
+@media(prefers-reduced-motion:reduce){.path-screen{transition:none}.path-screen:hover{transform:none}}
+@media(max-width:580px){.pi-dialog{padding:14px}.pi-dialog>header h2{font-size:18px}}
+
+/* Faithful lesson proportions and full feedback from the supplied reference. */
+.pi-canvas.pi-lesson{width:1040px;padding:18px 20px;background:#fefeff;border:16px solid #eeede5;border-radius:28px;font-size:18px;line-height:1.5}
+.pi-canvas.pi-lesson h2{font-size:18px!important;line-height:24px!important}
+.pi-lesson .pi-top small{font-size:13px;letter-spacing:.5px}
+.pi-lesson .pi-top>label{color:#777bbc;background:#eef0ff;font-size:14px}
+.pi-lesson .pi-steps{gap:8px;margin-top:18px}
+.pi-lesson .pi-steps section{padding:16px 12px;min-height:124px}
+.pi-lesson .pi-steps b{font-size:16px;line-height:23px;margin-top:5px}
+.pi-lesson .pi-steps p{font-size:14px;line-height:21px;margin:3px 0 6px}
+.pi-lesson h3{font-size:16px;line-height:23px;margin:16px 0 4px}
+.pi-lesson>p{font-size:16px;margin:4px 0 12px}
+.pi-lesson .pi-answer-field{height:100px;margin:0 0 4px;padding:14px 12px;font-size:18px;line-height:27px}
+.pi-lesson .pi-attempt{margin-top:0;padding:16px}
+.pi-lesson .pi-attempt>.pi-top b{font-size:14px;font-weight:500}
+.pi-lesson .pi-attempt>.pi-top label{background:#fff9ec;color:#a57320}
+.pi-lesson .pi-attempt>p{font-size:18px;margin:14px 0}
+.pi-lesson .pi-attempt>p:last-child{font-size:16px;margin:5px 0 0}
+.pi-lesson .pi-success{padding:12px 14px;font-size:16px}
+.pi-vocabulary{display:flex;gap:8px;margin-top:7px}
+.pi-vocabulary label{border-color:#b6e5d0;color:#237d5e;font-size:16px;padding:4px 10px}
+.pi-lesson .pi-feedback{margin-top:22px;padding:14px;background:white;border:0}
+.pi-lesson .pi-feedback>h3{margin:0 0 8px}
+.pi-feedback-group{background:#eef3ff;border:1px solid #d0dcff;border-radius:9px;padding:0 15px}
+.pi-lesson .pi-correction{background:transparent;border-radius:0;margin:0;padding:14px 0;border-bottom:1px solid #d9e2f5}
+.pi-lesson .pi-correction:last-child{border-bottom:0}
+.pi-lesson .pi-correction>b{font-size:18px;color:#7078ff}
+.pi-lesson .pi-correction p{font-size:18px;line-height:1.6;margin:6px 0 10px;color:#77798a}
+.pi-fix{font-size:17px;color:#555d73;display:flex;gap:10px;align-items:center}
+.pi-fix del{color:#bb756e}.pi-fix ins{color:#18875e;text-decoration:none;font-weight:600}
+.pi-corrected{margin-top:16px;padding:12px 15px;border:1px solid #ead2a2;background:#fff8e9;border-radius:9px}
+.pi-corrected small{color:#a17021;font-size:14px;letter-spacing:.5px}
+.pi-corrected p{font-size:18px;margin:5px 0 0;color:#514b66}
+.pi-next-attempt{margin-top:16px;background:#f3f4fb;border:1px solid #dde1ef;border-radius:9px;padding:14px;font-size:17px;font-weight:600;color:#5e6582}
+.pi-dialog{width:min(1160px,calc(100% - 28px))}.pi-full{max-width:1040px}

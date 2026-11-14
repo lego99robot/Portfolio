@@ -39,10 +39,10 @@
   });
   document.querySelector('[data-go="ai"]').addEventListener('click', () => showTab(document.getElementById('tab-ai'), true));
   const steps = [
-    { label:'ШАГ 01 / СВОЁ ВИДЕО', title:'Начать с интереса', description:'Пользователь выбирает видео самостоятельно и добавляет ссылку на YouTube или Shorts.', icon:'▶', visual:'your video', note:'интерес → практика' },
-    { label:'ШАГ 02 / РАЗБОР', title:'Понять контекст', description:'Выбранный режим помогает получить основную мысль видео, слова или живые выражения для практики.', icon:'✦', visual:'смысл + речь', note:'видео → материал' },
-    { label:'ШАГ 03 / ВЫРАЖЕНИЯ', title:'Выбрать полезное', description:'Слова и выражения можно сохранить, чтобы вернуться к ним в уроке или тетради.', icon:'＋', visual:'make time for', note:'выражение → тетрадь' },
-    { label:'ШАГ 04 / ПРАКТИКА', title:'Применить своими словами', description:'Урок и тетрадь ведут к самостоятельному ответу, работе с выражениями и обратной связи.', icon:'↗', visual:'your own words', note:'материал → практика' }
+    { label:'ШАГ 01 / ВЫБРАТЬ ВИДЕО', title:'Начать с интереса', description:'Пользователь выбирает видео самостоятельно и добавляет ссылку на YouTube или Shorts.', icon:'▶', visual:'your video', note:'интерес → практика' },
+    { label:'ШАГ 02 / ПОЛУЧИТЬ РАЗБОР', title:'Понять содержание', description:'Выбранный режим помогает получить основную мысль видео, слова или живые выражения для практики.', icon:'✦', visual:'смысл + речь', note:'видео → материал' },
+    { label:'ШАГ 03 / МАТЕРИАЛ ДЛЯ ПРАКТИКИ', title:'Лексика и вопросы', description:'Результат разбора содержит материал для практики: слова и выражения, а в мини-уроке — вопросы на понимание видео.', icon:'＋', visual:'лексика + вопросы', note:'разбор → материал' },
+    { label:'ШАГ 04 / ВЫБРАТЬ ПРАКТИКУ', title:'Выбрать свой путь', description:'Продолжите в уроке с последовательными заданиями или перейдите в тетрадь: создайте текст с выбранными выражениями и потренируйтесь в пересказе.', icon:'↗', visual:'урок / тетрадь', note:'материал → практика' }
   ];
   const stepButtons = [...document.querySelectorAll('.journey-step')];
   stepButtons.forEach(button => button.addEventListener('click', () => {
@@ -138,4 +138,124 @@
     const canvas = content.querySelector(':scope > .product-mock');
     if (canvas) wrap(canvas);
   }).observe(content, { childList: true });
+})();
+
+// Illustrative URL entry for the first journey step; no request is sent.
+(() => {
+  const visual = document.getElementById('step-visual');
+  const demo = document.createElement('div');
+  demo.className = 'journey-url-demo';
+  demo.innerHTML = '<div class="journey-url-label">Ссылка на видео</div><div class="journey-url-field"><code>youtube.com/shorts/demo123</code></div><div class="journey-url-note">Пример ссылки</div>';
+  visual.append(demo);
+  function update() {
+    const first = document.querySelector('.journey-step[data-step="0"]').getAttribute('aria-pressed') === 'true';
+    visual.classList.toggle('is-url-demo', first);
+    visual.parentElement.classList.toggle('has-url-demo', first);
+  }
+  document.querySelectorAll('.journey-step').forEach(button => button.addEventListener('click', update));
+  update();
+})();
+
+// A compact, illustrative analysis result for the second journey step.
+(() => {
+  const visual = document.getElementById('step-visual');
+  const demo = document.createElement('div');
+  demo.className = 'journey-analysis-demo';
+  demo.innerHTML = '<div class="analysis-loading"><div class="analysis-caption">Разбираем видео<span class="analysis-dot"></span></div><i></i><i></i></div><div class="analysis-result"><div class="analysis-caption">Главная мысль</div><p>Как находить время для чтения каждый день.</p><div class="analysis-word"><div class="analysis-word-heading">Слово из видео <span class="analysis-level">B1</span></div><strong>coachable</strong><div class="analysis-translation">легко обучаемый</div><div class="analysis-definition">able to be taught or trained easily</div><div class="analysis-example">I am coachable.</div><div class="analysis-save"><div class="analysis-save-before">＋ Сохранить</div><div class="analysis-save-after">✓ Сохранено</div></div></div><div class="analysis-ready"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-8"/></svg>Разбор готов</div></div>';
+  visual.append(demo);
+  function update() {
+    const active = document.querySelector('.journey-step[data-step="1"]').getAttribute('aria-pressed') === 'true';
+    visual.classList.toggle('is-analysis-demo', active);
+    visual.parentElement.classList.toggle('has-analysis-demo', active);
+  }
+  document.querySelectorAll('.journey-step').forEach(button => button.addEventListener('click', update));
+  update();
+})();
+
+// Third step: a compact set of practice materials from the reading example.
+(() => {
+  const visual = document.getElementById('step-visual');
+  const demo = document.createElement('div');
+  demo.className = 'practice-material-demo';
+  demo.innerHTML = '<div class="material-scene material-words"><div class="material-caption">Лексика из видео</div><div class="material-word"><b>make time for</b><div>находить время для</div></div><div class="material-word"><b>daily habit</b><div>ежедневная привычка</div></div></div><div class="material-scene material-question"><div class="material-caption">Ответьте своими словами,<br>используя выражение</div><div class="material-target"><mark>make time for</mark></div><div class="material-prompt">How do you make time for reading?</div><div class="material-answer"><div class="material-answer-label">Пример ответа</div>I <mark>make time for</mark> reading every evening.</div></div><div class="material-scene material-complete"><div class="material-check">✓</div><div class="material-complete-title">Материал для практики готов</div><div class="material-chips"><div>Лексика</div><div>Вопросы</div></div></div>';
+  visual.append(demo);
+  function update() {
+    visual.classList.toggle('is-material-demo', document.querySelector('.journey-step[data-step="2"]').getAttribute('aria-pressed') === 'true');
+  }
+  document.querySelectorAll('.journey-step').forEach(button => button.addEventListener('click', update));
+  update();
+})();
+
+// Fourth step: two practice routes, with the choice left to the learner.
+(() => {
+  const visual = document.getElementById('step-visual');
+  const demo = document.createElement('div');
+  demo.className = 'practice-route-demo';
+  demo.innerHTML = '<div class="route-option route-lesson"><div class="route-name">Урок</div><div class="route-steps">Понять → вспомнить → применить</div><div class="route-note">Пошаговая практика</div></div><div class="route-option route-notebook"><div class="route-name">Тетрадь</div><div class="route-steps">Выражения → текст → пересказ</div><div class="route-note">Самостоятельная работа</div></div>';
+  visual.append(demo);
+  function update() {
+    visual.classList.toggle('is-route-demo', document.querySelector('.journey-step[data-step="3"]').getAttribute('aria-pressed') === 'true');
+  }
+  document.querySelectorAll('.journey-step').forEach(button => button.addEventListener('click', update));
+  update();
+})();
+
+// Centre each connector between the numbered nodes, independently of label width.
+(() => {
+  const row = document.querySelector('.journey-steps');
+  const nodes = [...row.querySelectorAll('.node')];
+  const lines = [...row.querySelectorAll('.connector')];
+  function alignConnectors() {
+    lines.forEach((line, index) => {
+      line.style.left = '0px';
+      if (!line.getClientRects().length) return;
+      const start = nodes[index].getBoundingClientRect();
+      const end = nodes[index + 1].getBoundingClientRect();
+      const bounds = line.getBoundingClientRect();
+      const midpoint = (start.left + start.width / 2 + end.left + end.width / 2) / 2;
+      line.style.left = `${midpoint - bounds.left - bounds.width / 2}px`;
+    });
+  }
+  new ResizeObserver(alignConnectors).observe(row);
+  alignConnectors();
+})();
+
+// Brief ring pulse on each step activation, including repeated clicks.
+(() => {
+  document.querySelectorAll('.journey-step').forEach(button => {
+    const node = button.querySelector('.node');
+    let timer;
+    button.addEventListener('click', () => {
+      clearTimeout(timer);
+      node.classList.remove('step-pulse');
+      void node.offsetWidth;
+      node.classList.add('step-pulse');
+      timer = setTimeout(() => node.classList.remove('step-pulse'), 1100);
+    });
+  });
+})();
+
+// Match all decision cards to the tallest content, including collapsed rows.
+(() => {
+  const list = document.querySelector('.decision-list');
+  let lastWidth = 0;
+  function equalize() {
+    const width = list.getBoundingClientRect().width;
+    if (!width) return;
+    const probe = list.cloneNode(true);
+    probe.setAttribute('aria-hidden', 'true');
+    probe.inert = true;
+    Object.assign(probe.style, {position:'absolute', visibility:'hidden', pointerEvents:'none', width:`${width}px`, left:'0', top:'0'});
+    probe.querySelectorAll('details').forEach(item => item.open = true);
+    probe.querySelectorAll('.decision-body > div').forEach(card => card.style.height = 'auto');
+    list.parentElement.append(probe);
+    const height = Math.ceil(Math.max(...[...probe.querySelectorAll('.decision-body > div')].map(card => card.getBoundingClientRect().height)));
+    probe.remove();
+    list.querySelectorAll('.decision-body > div').forEach(card => card.style.height = `${height}px`);
+  }
+  new ResizeObserver(() => {
+    const width = list.getBoundingClientRect().width;
+    if (width !== lastWidth) { lastWidth = width; equalize(); }
+  }).observe(list);
+  document.fonts.ready.then(equalize);
 })();

@@ -83,3 +83,228 @@
     text-shadow:0 0 4px #b9a2e626;
   }
 }
+
+/* Resource links beneath the interface preview. */
+.hero .hero-presentation .service-link{font-weight:600;padding:10px 16px;border:1px solid #ffffff70;border-radius:8px;background:#ffffff55;transition:background .2s ease,border-color .2s ease}
+.hero .hero-presentation .service-link:hover{background:#ffffff88;border-color:#ffffffaa}
+.hero-presentation .pdf-label{font-weight:600}
+
+/* Section titles share the first-screen heading size. */
+#panel-product .section h2,#panel-product .closing h2,.placeholder h1{font-size:clamp(26px,2.6vw,36px);line-height:1.22;letter-spacing:-.5px}
+@media(max-width:580px){#panel-product .section h2,#panel-product .closing h2,.placeholder h1{font-size:28px;letter-spacing:-.4px}}
+
+/* Animated example for the video selection step. */
+.journey-url-demo{display:none;width:100%;min-width:0}
+#step-visual.is-url-demo{height:auto;min-height:136px;padding:18px;background:#ffffff80;align-items:stretch}
+#step-visual.is-url-demo>span,#step-visual.is-url-demo>strong,#step-visual.is-url-demo>small{display:none}
+.is-url-demo .journey-url-demo{display:block}
+.journey-detail.has-url-demo{grid-template-columns:minmax(0,1fr) 310px}
+.journey-url-label{font-size:14px;color:#65588d;margin-bottom:10px}
+.journey-url-field{background:#fff;border:1px solid #c9bce9;border-radius:9px;padding:12px 10px;overflow:hidden;min-width:0}
+.journey-url-field code{display:block;width:0;max-width:100%;overflow:hidden;white-space:nowrap;font:13px/20px Consolas,monospace;color:#554779;border-right:2px solid #8972ce;animation:journey-url-type 6s steps(24,end) infinite}
+.journey-url-note{font-size:12px;color:#807596;margin-top:8px}
+@keyframes journey-url-type{0%,12%{width:0}55%,88%{width:24ch}100%{width:0}}
+@media(max-width:700px){.journey-detail.has-url-demo{grid-template-columns:minmax(0,1fr)}#step-visual.is-url-demo{width:100%;max-width:340px}}
+@media(prefers-reduced-motion:reduce){.journey-url-field code{animation:none;width:24ch;border-right:0}}
+
+/* Analysis preview: quiet loading lines resolve into the main idea. */
+.journey-analysis-demo{display:none;position:relative;width:100%;height:126px;text-align:left}
+#step-visual.is-analysis-demo{height:auto;min-height:164px;padding:18px;background:#ffffff80;align-items:stretch}
+#step-visual.is-analysis-demo>span,#step-visual.is-analysis-demo>strong,#step-visual.is-analysis-demo>small{display:none}
+#step-visual.is-analysis-demo .journey-analysis-demo{display:block}
+.journey-detail.has-analysis-demo{grid-template-columns:minmax(0,1fr) 310px}
+.analysis-loading,.analysis-result{position:absolute;inset:0}
+.analysis-caption{font-size:14px;color:#746391;line-height:20px}
+.analysis-loading{animation:analysis-loading-out 6s ease infinite}
+.analysis-loading .analysis-dot{display:inline-block;width:5px;height:5px;background:#a591ce;border-radius:50%;margin:0 0 2px 8px;animation:analysis-pulse 1.2s ease-in-out infinite}
+.analysis-loading i{display:block;height:8px;border-radius:5px;background:linear-gradient(90deg,#d4c8ed,#e9e4f5);margin-top:20px;width:94%;animation:analysis-pulse 1.2s ease-in-out infinite}
+.analysis-loading i+i{width:68%;margin-top:12px;animation-delay:.2s}
+.journey-detail .analysis-result p{font-size:16px;line-height:1.45;color:#413956;margin:10px 0 12px}
+.analysis-result{animation:analysis-result-in 6s ease infinite}
+.analysis-ready{display:flex;align-items:center;gap:6px;font-size:13px;color:#7963ac;animation:analysis-ready-in 6s ease infinite}
+.analysis-ready svg{width:18px;height:18px;fill:none;stroke:#8972ce;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.analysis-ready path{stroke-dasharray:20;animation:analysis-check 6s ease infinite}
+@keyframes analysis-loading-out{0%,25%{opacity:1;transform:translateY(0)}35%,90%{opacity:0;transform:translateY(-4px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes analysis-result-in{0%,27%{opacity:0;transform:translateY(6px)}40%,86%{opacity:1;transform:translateY(0)}97%,100%{opacity:0;transform:translateY(0)}}
+@keyframes analysis-ready-in{0%,48%{opacity:0}60%,86%{opacity:1}97%,100%{opacity:0}}
+@keyframes analysis-check{0%,50%{stroke-dashoffset:20}64%,100%{stroke-dashoffset:0}}
+@keyframes analysis-pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@media(max-width:700px){.journey-detail.has-analysis-demo{grid-template-columns:minmax(0,1fr)}#step-visual.is-analysis-demo{width:100%;max-width:340px}}
+@media(prefers-reduced-motion:reduce){.journey-analysis-demo *{animation:none!important}.analysis-loading{display:none}.analysis-result,.analysis-ready{opacity:1;transform:none}.analysis-ready path{stroke-dashoffset:0}}
+
+/* Content first, then a word with its original context. */
+.journey-detail.has-analysis-demo{grid-template-columns:minmax(0,1fr) 400px}
+#step-visual.is-analysis-demo{min-height:330px}
+.journey-analysis-demo{height:294px}
+.analysis-ready{color:#278465;margin-top:12px;animation:analysis-ready-in 10s ease infinite}
+.analysis-ready svg{stroke:#278465}
+.analysis-loading{animation:analysis-loading-out 10s ease infinite}
+.analysis-result{animation:analysis-result-in 10s ease infinite}
+.analysis-ready path{animation:analysis-check 10s ease infinite}
+.analysis-word{background:#ffffffc9;border:1px solid #d7d2e7;border-radius:10px;padding:12px 14px;animation:analysis-word-in 10s ease infinite}
+.analysis-word-heading{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:#706584;margin-bottom:7px}
+#step-visual .analysis-level{font-size:10px;line-height:16px;border:1px solid #c9d4ed;border-radius:20px;padding:1px 6px;margin:0;color:#5c76af}
+#step-visual .analysis-word strong{display:block;font-size:17px;line-height:23px;color:#423956}
+.analysis-translation{font-size:13px;line-height:20px;color:#65616f}
+.analysis-definition{font-size:12px;line-height:19px;color:#817b88}
+.analysis-example{font-size:13px;line-height:1.5;color:#625d6e;margin-top:9px}
+@keyframes analysis-loading-out{0%,14%{opacity:1;transform:translateY(0)}23%,94%{opacity:0;transform:translateY(-4px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes analysis-result-in{0%,16%{opacity:0;transform:translateY(6px)}26%,91%{opacity:1;transform:translateY(0)}99%,100%{opacity:0;transform:translateY(0)}}
+@keyframes analysis-word-in{0%,35%{opacity:0;transform:translateY(7px)}46%,100%{opacity:1;transform:translateY(0)}}
+@keyframes analysis-ready-in{0%,55%{opacity:0}64%,91%{opacity:1}99%,100%{opacity:0}}
+@keyframes analysis-check{0%,57%{stroke-dashoffset:20}66%,100%{stroke-dashoffset:0}}
+@media(max-width:900px){.journey-detail.has-analysis-demo{grid-template-columns:minmax(0,1fr)}#step-visual.is-analysis-demo{width:100%;max-width:440px;justify-self:end}}
+@media(max-width:420px){.journey-analysis-demo{height:345px}#step-visual.is-analysis-demo{min-height:381px}}
+@media(prefers-reduced-motion:reduce){.analysis-word{opacity:1;transform:none}}
+
+/* Keep the same columns and preview width across all journey steps. */
+.journey-detail,.journey-detail.has-url-demo,.journey-detail.has-analysis-demo{grid-template-columns:minmax(0,1fr) 310px}
+#step-visual{width:100%;max-width:none}
+.journey-analysis-demo{height:305px}
+#step-visual.is-analysis-demo{min-height:341px}
+@media(max-width:700px){.journey-detail,.journey-detail.has-url-demo,.journey-detail.has-analysis-demo{grid-template-columns:minmax(0,1fr)}#step-visual,#step-visual.is-url-demo,#step-visual.is-analysis-demo{width:100%;max-width:340px;justify-self:start}}
+@media(max-width:420px){.journey-analysis-demo{height:330px}#step-visual.is-analysis-demo{min-height:366px}}
+
+/* A fixed presentation area across all four steps. */
+.journey-detail,.journey-detail.has-url-demo,.journey-detail.has-analysis-demo{grid-template-columns:minmax(0,1fr) 340px;min-height:272px}
+#step-visual,#step-visual.is-url-demo,#step-visual.is-analysis-demo{box-sizing:border-box;width:100%;max-width:none;height:220px;min-height:220px;padding:18px;overflow:hidden}
+.journey-analysis-demo{height:182px}
+.analysis-result{height:182px}
+.analysis-result>.analysis-caption,.analysis-result>p{animation:analysis-summary-stage 10s ease infinite}
+.analysis-word{position:absolute;inset:0 0 29px;padding:10px 12px;animation:analysis-word-stage 10s ease infinite}
+.analysis-word-heading{margin-bottom:4px}
+.analysis-example{margin-top:6px}
+.analysis-ready{position:absolute;bottom:0;left:0;margin:0}
+@keyframes analysis-summary-stage{0%,34%{opacity:1;transform:translateY(0)}43%,100%{opacity:0;transform:translateY(-4px)}}
+@keyframes analysis-word-stage{0%,40%{opacity:0;transform:translateY(5px)}49%,100%{opacity:1;transform:translateY(0)}}
+@media(max-width:700px){.journey-detail,.journey-detail.has-url-demo,.journey-detail.has-analysis-demo{grid-template-columns:minmax(0,1fr)}.journey-detail>div:first-child{min-height:160px}#step-visual,#step-visual.is-url-demo,#step-visual.is-analysis-demo{width:100%;max-width:340px;justify-self:start}}
+@media(max-width:420px){#step-visual,#step-visual.is-url-demo,#step-visual.is-analysis-demo{height:250px;min-height:250px;padding:14px}.journey-analysis-demo,.analysis-result{height:220px}}
+@media(prefers-reduced-motion:reduce){.analysis-result>.analysis-caption,.analysis-result>p{display:none}.analysis-word{opacity:1;transform:none}}
+@media(max-width:700px){.journey-detail>div:first-child{min-height:260px}}
+@media(max-width:420px){.journey-detail>div:first-child{min-height:300px}#step-visual,#step-visual.is-url-demo,#step-visual.is-analysis-demo{height:300px;min-height:300px}.journey-analysis-demo,.analysis-result{height:270px}}
+@media(max-width:360px){.journey-detail>div:first-child{min-height:330px}}
+
+/* Readable level and an illustrative save confirmation. */
+#step-visual .analysis-level{font-size:14px;line-height:18px;font-weight:600;padding:2px 8px}
+.analysis-word{padding:8px 12px}
+.analysis-word-heading{margin-bottom:2px}
+#step-visual .analysis-word strong{line-height:21px}
+.analysis-example{margin-top:3px;line-height:18px}
+.analysis-save{position:relative;height:25px;margin-top:5px;font-size:13px;line-height:23px}
+.analysis-save-before,.analysis-save-after{position:absolute;top:0;left:0;border:1px solid #cbbde8;border-radius:6px;padding:0 9px;background:#f6f2ff;color:#7963ac;white-space:nowrap}
+.analysis-save-before{animation:analysis-save-before 10s ease infinite}
+.analysis-save-after{border-color:#a9ddc5;background:#e9f9f0;color:#278465;animation:analysis-save-after 10s ease infinite}
+@keyframes analysis-save-before{0%,64%{opacity:1;transform:translateY(0)}71%,100%{opacity:0;transform:translateY(-3px)}}
+@keyframes analysis-save-after{0%,65%{opacity:0;transform:translateY(3px)}73%,100%{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.analysis-save-before{display:none}.analysis-save-after{opacity:1;transform:none}}
+
+/* Save status sits beneath the level badge on the right. */
+.analysis-word .analysis-save{position:absolute;top:39px;right:12px;left:auto;width:106px;height:25px;margin:0}
+.analysis-word .analysis-save-before,.analysis-word .analysis-save-after{left:auto;right:0}
+#step-visual .analysis-word>strong{padding-right:110px}
+@media(max-width:360px){.analysis-word .analysis-save{top:auto;bottom:8px}.analysis-word{padding-bottom:35px}#step-visual .analysis-word>strong{padding-right:0}}
+
+/* Example and save confirmation share the bottom row of the word card. */
+.analysis-word .analysis-save{top:auto;bottom:10px;right:12px;margin:0}
+#step-visual .analysis-word>strong{padding-right:0}
+.analysis-word .analysis-example{position:absolute;bottom:12px;left:12px;right:122px;margin:0;font-size:13px;line-height:20px}
+@media(max-width:360px){.analysis-word .analysis-example{bottom:44px;right:12px}.analysis-word .analysis-save{bottom:10px}}
+
+/* Consistent text placement in every journey step. */
+.journey-detail>div:first-child{align-self:start;padding-top:16px}
+.journey-detail #step-label{display:block;line-height:20px}
+.journey-detail #step-title{margin:16px 0 28px;line-height:1.25}
+.journey-detail #step-description{margin:0;line-height:1.65}
+@media(max-width:700px){.journey-detail>div:first-child{padding-top:8px}}
+
+/* Third-step scenes stay inside the shared preview frame. */
+.practice-material-demo{display:none;position:relative;width:100%;height:100%;text-align:left}
+#step-visual.is-material-demo{background:#ffffff80;align-items:stretch}
+#step-visual.is-material-demo>span,#step-visual.is-material-demo>strong,#step-visual.is-material-demo>small{display:none}
+.is-material-demo .practice-material-demo{display:block}
+.material-scene{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.material-caption{font-size:14px;line-height:20px;color:#746391}
+.material-word{padding:9px 12px;border:1px solid #d8d0eb;border-radius:9px;background:#fff}
+.material-word b{display:block;font-size:15px;line-height:20px;color:#443958;font-weight:600}
+.material-word>div{font-size:13px;line-height:19px;color:#7b7486}
+.material-words{animation:material-words-scene 9s ease infinite}
+.material-word:nth-child(2){animation:material-word-one 9s ease infinite}
+.material-word:nth-child(3){animation:material-word-two 9s ease infinite}
+.material-question{animation:material-question-scene 9s ease infinite}
+.material-question-text{font-size:19px;line-height:1.4;color:#443958;padding:12px;border:1px solid #d8d0eb;border-radius:9px;background:#fff}
+.material-hint{font-size:13px;line-height:20px;color:#82778f}
+.material-complete{align-items:center;text-align:center;animation:material-complete-scene 9s ease infinite}
+.material-check{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#e0f4e9;color:#278465;font-size:22px}
+.material-complete-title{font-size:17px;line-height:1.4;color:#443958;max-width:240px}
+.material-chips{display:flex;gap:9px;flex-wrap:wrap;justify-content:center}
+.material-chips>div{font-size:13px;padding:6px 12px;background:#eee8fa;border:1px solid #dbd0ed;border-radius:7px;color:#7863a3}
+@keyframes material-words-scene{0%,26%{opacity:1;transform:translateY(0)}33%,94%{opacity:0;transform:translateY(-5px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes material-word-one{0%{opacity:0;transform:translateY(5px)}8%,100%{opacity:1;transform:translateY(0)}}
+@keyframes material-word-two{0%,8%{opacity:0;transform:translateY(5px)}17%,100%{opacity:1;transform:translateY(0)}}
+@keyframes material-question-scene{0%,29%{opacity:0;transform:translateY(5px)}37%,59%{opacity:1;transform:translateY(0)}66%,100%{opacity:0;transform:translateY(-5px)}}
+@keyframes material-complete-scene{0%,62%{opacity:0;transform:translateY(5px)}71%,89%{opacity:1;transform:translateY(0)}97%,100%{opacity:0;transform:translateY(-5px)}}
+@media(prefers-reduced-motion:reduce){.practice-material-demo *{animation:none!important}.material-question,.material-complete{display:none}.material-words,.material-word{opacity:1;transform:none}}
+
+/* The same violet expression links the prompt and the learner's answer. */
+.material-question{gap:7px}
+.material-target mark,.material-answer mark{background:#e5d9fa;color:#7251ad;border-radius:4px;padding:1px 4px;font-weight:600}
+.material-target{font-size:15px;line-height:22px}
+.material-prompt{font-size:14px;line-height:20px;color:#51475f}
+.material-answer{font-size:15px;line-height:22px;color:#443958;padding:8px 10px;border:1px solid #d8d0eb;border-radius:8px;background:#fff;animation:material-answer-in 9s ease infinite}
+.material-answer-label{font-size:11px;line-height:16px;color:#82778f;margin-bottom:3px}
+@keyframes material-answer-in{0%,42%{opacity:0;transform:translateY(4px)}50%,100%{opacity:1;transform:translateY(0)}}
+@keyframes material-question-scene{0%,29%{opacity:0;transform:translateY(5px)}37%,72%{opacity:1;transform:translateY(0)}79%,100%{opacity:0;transform:translateY(-5px)}}
+@keyframes material-complete-scene{0%,76%{opacity:0;transform:translateY(5px)}83%,92%{opacity:1;transform:translateY(0)}98%,100%{opacity:0;transform:translateY(-5px)}}
+@media(prefers-reduced-motion:reduce){.material-words{display:none}.material-question{display:flex;opacity:1;transform:none}.material-answer{opacity:1;transform:none}}
+.material-word:nth-child(2) b{color:#7251ad;background:#e5d9fa;border-radius:4px;padding:1px 4px;width:fit-content}
+
+/* Left-align every element of the question-and-answer scene. */
+#step-visual .material-question{align-items:stretch;text-align:left}
+#step-visual .material-question .material-caption,#step-visual .material-target,#step-visual .material-prompt,#step-visual .material-answer,#step-visual .material-answer-label{text-align:left}
+
+/* Two routes fit in the same fixed frame as the preceding steps. */
+.practice-route-demo{display:none;width:100%;height:100%;text-align:left;grid-template-rows:1fr 1fr;gap:10px}
+#step-visual.is-route-demo{background:#ffffff80;align-items:stretch}
+#step-visual.is-route-demo>span,#step-visual.is-route-demo>strong,#step-visual.is-route-demo>small{display:none}
+.is-route-demo .practice-route-demo{display:grid}
+.route-option{display:flex;flex-direction:column;justify-content:center;gap:3px;padding:9px 12px;border:1px solid #d8d0eb;border-radius:10px;background:#ffffffb3;min-width:0}
+.route-name{font-size:16px;line-height:21px;font-weight:600;color:#493e62}
+.route-steps{font-size:12px;line-height:18px;color:#756c83}
+.route-note{font-size:12px;line-height:17px;color:#7c65aa}
+.route-lesson{animation:route-lesson 10s ease infinite}
+.route-notebook{animation:route-notebook 10s ease infinite}
+.route-lesson .route-note{animation:route-lesson-note 10s ease infinite}
+.route-notebook .route-note{animation:route-notebook-note 10s ease infinite}
+@keyframes route-lesson{0%{opacity:0;transform:translateY(5px)}10%,100%{opacity:1;transform:translateY(0)}20%,40%{background:#edf8f1;border-color:#99ccb4;box-shadow:0 2px 10px #68a18415}0%,10%,50%,100%{background:#ffffffb3;border-color:#d8d0eb;box-shadow:none}}
+@keyframes route-notebook{0%,5%{opacity:0;transform:translateY(5px)}15%,100%{opacity:1;transform:translateY(0)}50%,70%{background:#f0eafa;border-color:#bba5dc;box-shadow:0 2px 10px #8972ce15}0%,40%,80%,100%{background:#ffffffb3;border-color:#d8d0eb;box-shadow:none}}
+@keyframes route-lesson-note{0%,15%{opacity:0}25%,40%{opacity:1}50%,70%{opacity:0}80%,100%{opacity:1}}
+@keyframes route-notebook-note{0%,45%{opacity:0}55%,100%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.practice-route-demo *{animation:none!important;opacity:1;transform:none}}
+
+/* Arrowhead is centred on the connector stroke. */
+.journey-steps .connector:after{content:"";position:absolute;right:-5px;top:50%;transform:translateY(-50%);width:0;height:0;border-top:4px solid transparent;border-bottom:4px solid transparent;border-left:6px solid #8a77d9;font-size:0;line-height:0}
+
+/* Only the outer halo pulses; the numbered circle stays still. */
+.journey-step .node{position:relative}
+.journey-step .node.step-pulse:after{content:"";position:absolute;inset:-6px;border:2px solid #b7a5e7;border-radius:50%;pointer-events:none;animation:step-ring-pulse .55s ease-out 2}
+@keyframes step-ring-pulse{0%{opacity:.65;transform:scale(.95)}65%{opacity:.25;transform:scale(1.15)}100%{opacity:0;transform:scale(1.22)}}
+@media(prefers-reduced-motion:reduce){.journey-step .node.step-pulse:after{animation:none;opacity:0}}
+
+/* Match the step row to the inner edges of the detail panel. */
+@media(min-width:581px){
+  .journey-steps{position:relative;display:grid;grid-template-columns:repeat(4,max-content);justify-content:space-between;gap:0;padding:55px 30px 48px}
+  .journey-steps .journey-step{width:auto;min-width:0}
+  .journey-steps .connector{position:absolute;top:77px;left:0;width:70px;margin:0;pointer-events:none}
+}
+@media(min-width:581px) and (max-width:900px){
+  .journey-steps{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:20px}
+  .journey-steps .connector{width:30px}
+}
+@media(max-width:580px){.journey-steps{padding-left:21px;padding-right:21px}}
+
+/* Equal circle spacing, with the last label still aligned to the right inset. */
+@media(min-width:901px){.journey-steps{grid-template-columns:repeat(3,minmax(0,1fr)) max-content;justify-content:normal;gap:0}}
+
+/* Plain connectors, centred between the numbered steps. */
+.journey-steps .connector:after{display:none;content:none}
+
