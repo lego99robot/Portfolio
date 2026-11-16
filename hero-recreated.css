@@ -308,3 +308,81 @@
 /* Plain connectors, centred between the numbered steps. */
 .journey-steps .connector:after{display:none;content:none}
 
+
+/* Separate, compact route cards aligned beside the interface preview. */
+.path-picker{align-self:start;display:grid;grid-template-columns:1fr;grid-auto-rows:auto;gap:32px;padding-top:40px}
+.path-picker .path-choice{min-height:134px;padding:24px 22px;border:0;border-radius:22px;background:#ffffffb3;overflow:hidden}
+.path-picker .path-choice strong{font-size:20px;margin:14px 0 7px}
+.path-picker .path-choice small{font-size:15px;line-height:1.5}
+.path-picker .path-choice b{display:none}
+.path-picker .path-choice.active,.path-picker .path-choice:nth-child(2).active{background:#eee8f4;box-shadow:inset 3px 0 #9476bd}
+@media(max-width:900px){.path-picker{padding-top:0;gap:22px}}
+
+/* Centre the route menu vertically against the right presentation card. */
+@media(min-width:901px){.paths-layout .path-picker{align-self:center;padding-top:0}}
+
+/* Match section headings to the plain sans-serif first-screen title. */
+#panel-product .section h2,#panel-product .closing h2,.placeholder h1{font-family:"Segoe UI",Arial,sans-serif;font-style:normal;font-weight:400}
+#panel-product .section h2 em,#panel-product .closing h2 em,.placeholder h1 em{font-family:inherit;font-style:normal;font-weight:400}
+
+.validation li.validation-next{color:#7862ba}.validation li.validation-next>span{color:#7862ba}
+
+
+/* Intro and route choices form one left column alongside the preview. */
+#paths .paths-layout{align-items:start}
+.paths-left{min-width:0;padding-top:8px}
+.paths-intro .eyebrow{margin-bottom:20px}
+.paths-intro h2{margin:0}
+.paths-intro-copy{font-size:16px;line-height:1.7;color:#73817d;margin:36px 0 38px;max-width:430px}
+.paths-layout .paths-left .path-picker{padding-top:0;align-self:auto;gap:28px}
+@media(max-width:900px){.paths-left{padding-top:0}.paths-intro-copy{max-width:none;margin:24px 0 28px}.paths-layout .paths-left .path-picker{margin-bottom:12px}}
+
+/* Research plan: named questions and a separate test-format footer. */
+.validation.research-plan{padding:34px 32px 0;border:1px solid #d9d0eb;border-radius:24px;background:linear-gradient(145deg,#fffdfb 0%,#f9faf8 60%,#f0f8f4 100%);box-shadow:0 12px 36px #62528406;overflow:hidden}
+.research-plan .validation-label{font-size:13px;font-weight:400;letter-spacing:1px}
+.research-plan h3{font-size:25px;font-weight:500;line-height:1.25;margin:16px 0 12px}
+.research-plan li{display:block;padding:18px 0;border-top:1px solid #dfe7e6}
+.research-plan li:first-child{border-top:0}
+.research-plan h4{font-size:16px;line-height:1.6;font-weight:500;margin:0 0 5px;color:#394854}
+.research-plan li p,.research-format p{font-size:16px;line-height:1.6;color:#596e66;margin:0}
+.research-format{margin:12px -32px 0;padding:22px 32px 28px;border-top:1px solid #dbe5e3;background:#edf6f34d}
+.research-format>span{display:block;font-size:13px;letter-spacing:1px;font-weight:400;color:inherit;margin-bottom:7px}
+@media(max-width:580px){.validation.research-plan{padding:26px 22px 0}.research-plan h3{font-size:25px}.research-format{margin-left:-22px;margin-right:-22px;padding:20px 22px 24px}}
+/* Soft palette accents for the research card. */
+.validation.research-plan{background:radial-gradient(ellipse at 100% 0%,#e8e0f880,transparent 48%),radial-gradient(ellipse at 0% 0%,#daf3e780,transparent 45%),linear-gradient(145deg,#fffdfb,#f9faf8 60%,#f0f8f4)}
+.research-plan .validation-label,.research-format>span{color:#7862ba}
+/* Slide labels: a quiet square becomes a circle on entering the reading area. */
+.section-index{display:inline-flex;align-items:center;gap:12px}
+.section-index i{display:inline-block;flex:0 0 9px;width:9px;height:9px;margin:0;background:#9b85d0;border:0;border-radius:2px;transition:border-radius .75s cubic-bezier(.22,1,.36,1),background-color .75s ease}
+.section-index.is-in-view i{border-radius:50%;background:#8970c5}
+@media(prefers-reduced-motion:reduce){.section-index i{transition:none}}
+.insight{grid-template-columns:auto 1fr}
+
+.insight-icon .hypothesis-mark{display:block;width:29px;height:29px;color:#6caa98}
+
+/* Observation and goal, followed by a full-width hypothesis. */
+#challenge .challenge-grid{grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+#challenge .challenge-copy{margin:0;font-size:18px;line-height:1.65;color:#536671}
+#challenge .observation-lead{font-weight:500;color:#353452}
+#challenge .challenge-goal{margin-top:28px}
+#challenge .challenge-goal>span{display:block;font-size:13px;letter-spacing:.9px;color:#7862ba;margin-bottom:8px}
+#challenge .challenge-goal p{margin:0}
+#challenge .insight{grid-template-columns:47px minmax(0,1fr);align-items:center;gap:24px;margin-top:48px}
+#challenge .insight>div:last-child{min-width:0}
+#challenge .insight p{max-width:none;width:100%;font-size:21px;line-height:1.6;margin-top:10px}
+@media(max-width:900px){#challenge .challenge-grid{grid-template-columns:1fr;gap:28px}}
+@media(max-width:580px){#challenge .challenge-copy{font-size:17px}#challenge .insight{grid-template-columns:38px minmax(0,1fr);gap:14px;margin-top:32px}#challenge .insight p{font-size:18px;line-height:1.65}}
+/* Align the observation and goal with the right edge of the section caption. */
+#challenge .challenge-copy{text-align:left;justify-self:end;width:100%;max-width:500px;min-width:0}
+@media(max-width:900px){#challenge .challenge-copy{max-width:none;justify-self:stretch}}
+
+@media(min-width:1101px){#challenge .challenge-copy{max-width:540px;width:max-content;justify-self:end}#challenge .challenge-line{display:block;white-space:nowrap}}
+/* Consistent labels in the challenge slide. */
+#challenge .section-aside,#challenge .challenge-goal>span,#challenge .insight>div:last-child>span{font-family:inherit;font-size:13px;font-weight:500;line-height:1.5;letter-spacing:.9px;text-transform:uppercase}
+#challenge .section-aside,#challenge .challenge-goal>span{color:#6b55ad}
+#challenge .section-index{color:#33856f}
+#challenge .section-index i,#challenge .section-index.is-in-view i{background:#5caa8e}
+/* Slightly larger square; the visible circle keeps its original size. */
+.section-index i{transform:scale(1.3);transition:border-radius .75s cubic-bezier(.22,1,.36,1),background-color .75s ease,transform .75s cubic-bezier(.22,1,.36,1)}
+.section-index.is-in-view i{transform:scale(1)}
+@media(prefers-reduced-motion:reduce){.section-index i{transition:none}}

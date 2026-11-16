@@ -259,3 +259,13 @@
   }).observe(list);
   document.fonts.ready.then(equalize);
 })();
+
+// Decorative slide markers follow visibility without changing reading or focus order.
+(() => {
+  const labels = document.querySelectorAll('.section-index');
+  if (!('IntersectionObserver' in window)) return;
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => entry.target.classList.toggle('is-in-view', entry.isIntersecting));
+  }, { rootMargin: '-130px 0px -15% 0px', threshold: 0.5 });
+  labels.forEach(label => observer.observe(label));
+})();

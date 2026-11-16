@@ -70,3 +70,49 @@
 .pi-corrected p{font-size:18px;margin:5px 0 0;color:#514b66}
 .pi-next-attempt{margin-top:16px;background:#f3f4fb;border:1px solid #dde1ef;border-radius:9px;padding:14px;font-size:17px;font-weight:600;color:#5e6582}
 .pi-dialog{width:min(1160px,calc(100% - 28px))}.pi-full{max-width:1040px}
+
+.pi-navigation{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 20px;border-top:1px solid #e6e0ee}.pi-navigation[hidden],.pi-next[hidden]{display:none}
+.pi-page-state{font-size:13px;color:#83758f}.pi-next{border:1px solid #cbbde6;background:#f1ebfa;border-radius:9px;padding:9px 14px;color:#755ba8;font-size:14px;cursor:pointer}.pi-next:hover{background:#e8def6}.pi-dialog header .pi-next{margin-top:5px}
+.pi-workshop-columns{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:15px}.pi-workshop-columns>.pi-card{margin:0;padding:14px;background:#f8f6fc}.pi-workshop-columns .pi-field{margin-top:0;font-size:14px;padding:12px}.pi-workshop-columns p{font-size:14px}.pi-source{padding:16px;background:#f1eef8;border:1px solid #d8cfe9;border-radius:10px;margin-top:18px}.pi-retelling{align-self:start}.pi-source-toggle{border:1px solid #d9d1e5;border-radius:8px;padding:8px;text-align:center;background:#f0f3f6;font-size:14px}.pi-retelling-answer{min-height:175px;background:white;border-radius:12px;padding:16px;margin:14px 0}.pi-retelling-answer mark,.pi-source mark{background:#e5dcfa;color:#7656a9}.pi-retelling .pi-top{margin-top:10px}
+@media(max-width:580px){.pi-navigation{align-items:start;flex-direction:column}}
+
+/* Frameless route previews with a soft violet hover response. */
+.paths-layout .path-display{background:transparent;border:0;box-shadow:none;padding:0}
+.paths-layout .path-screen{background:transparent;border:0;padding:0;border-radius:22px;box-shadow:0 12px 32px #7862ba0a;transition:transform .45s ease,box-shadow .45s ease}
+.path-screen .pi-canvas.pi-lesson{border:0;background:#fdfdfb;border-radius:22px}
+.path-screen .pi-viewport{border-radius:22px;mask-image:linear-gradient(to bottom,#000 0%,#000 86%,transparent 100%)}
+.paths-layout .pi-navigation{border:0;padding:14px 3px}
+.paths-layout .path-display-top{padding:0 3px}
+@media(hover:hover) and (pointer:fine){.paths-layout .path-screen:hover{transform:translateY(-5px);box-shadow:0 12px 32px #9c80d62b,0 0 22px #ac8ee31c}}
+@media(prefers-reduced-motion:reduce){.paths-layout .path-screen{transition:none}.paths-layout .path-screen:hover{transform:none}}
+
+/* Match the first-screen frame: white at rest, lavender on hover. */
+.paths-layout .path-screen{border:5px solid #fff;transition:transform .45s ease,box-shadow .45s ease,border-color .45s ease}
+@media(hover:hover) and (pointer:fine){.paths-layout .path-screen:hover{border-color:#e8e0fa}}
+@media(prefers-reduced-motion:reduce){.paths-layout .path-screen{transition:none}}
+
+/* Restore the shared white card; the preview frame does not affect layout. */
+.paths-layout .path-display{background:#fff;border:1px solid #e0e9e5;border-radius:18px;padding:24px;min-width:0;box-shadow:none}
+.paths-layout .path-screen{border:0;padding:10px;background:#f5f5f3;border-radius:16px;box-shadow:inset 0 0 0 5px #fff;transition:box-shadow .35s ease}
+.paths-layout .path-display-top{padding:0}
+.paths-layout .path-description{padding:17px 3px 3px}
+.paths-layout .pi-navigation{padding:14px 3px}
+.paths-layout .path-screen .pi-viewport{border-radius:10px}
+@media(hover:hover) and (pointer:fine){.paths-layout .path-screen:hover{transform:none;border-color:transparent;box-shadow:inset 0 0 0 5px #e8e0fa,0 8px 24px #9c80d61a}}
+@media(max-width:580px){.paths-layout .path-display{padding:17px}}
+@media(prefers-reduced-motion:reduce){.paths-layout .path-screen{transition:none}}
+
+/* Hover outline belongs to the complete white presentation card. */
+.paths-layout .path-display{transition:border-color .35s ease,box-shadow .35s ease}
+.paths-layout .path-screen,.paths-layout .path-screen:hover{box-shadow:none;transform:none}
+@media(hover:hover) and (pointer:fine){.paths-layout .path-display:hover{border-color:#c8b6eb;box-shadow:0 0 0 2px #e8e0fa}}
+@media(prefers-reduced-motion:reduce){.paths-layout .path-display{transition:none}}
+
+/* No beige inner mat; match the first-screen 5px lavender halo. */
+.paths-layout .path-screen{padding:0;background:transparent}
+.paths-layout .path-screen .pi-canvas.pi-lesson{border:0}
+@media(hover:hover) and (pointer:fine){.paths-layout .path-display:hover{border-color:#e8e0fa;box-shadow:0 0 0 4px #e8e0fa}}
+
+/* Full-size interfaces: no decorative outer frame. */
+.pi-dialog .pi-canvas.pi-lesson{border:0;border-radius:0}
+
