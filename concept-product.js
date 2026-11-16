@@ -1,15 +1,29 @@
 (() => {
   const mark = document.querySelector('.ai-word');
+  if (!mark) return;
+  let introTimer;
+  let interacted = false;
   function setLogo(show) {
     mark.classList.toggle('shows-logo', show);
     mark.setAttribute('aria-pressed', String(show));
   }
-  mark.addEventListener('click', () => setLogo(!mark.classList.contains('shows-logo')));
-  mark.addEventListener('pointerleave', () => setLogo(false));
-  mark.addEventListener('blur', () => setLogo(false));
+  function stopIntro() {
+    interacted = true;
+    clearTimeout(introTimer);
+  }
+  function startIntro() {
+    if (interacted) return;
+    setLogo(true);
+    introTimer = setTimeout(() => setLogo(false), 1600);
+  }
+  mark.addEventListener('click', () => { stopIntro(); setLogo(!mark.classList.contains('shows-logo')); });
+  mark.addEventListener('pointerleave', () => { stopIntro(); setLogo(false); });
+  mark.addEventListener('blur', () => { stopIntro(); setLogo(false); });
   mark.addEventListener('keydown', event => {
-    if (event.key === 'Escape') setLogo(false);
+    if (event.key === 'Escape') { stopIntro(); setLogo(false); }
   });
+  if (document.readyState === 'complete') startIntro();
+  else window.addEventListener('load', startIntro, { once: true });
 })();
 
 (() => {
@@ -145,7 +159,7 @@
   const visual = document.getElementById('step-visual');
   const demo = document.createElement('div');
   demo.className = 'journey-url-demo';
-  demo.innerHTML = '<div class="journey-url-label">Ссылка на видео</div><div class="journey-url-field"><code>youtube.com/shorts/demo123</code></div><div class="journey-url-note">Пример ссылки</div>';
+  demo.innerHTML = '<div class="journey-url-title">Новый разбор</div><div class="journey-url-label">Вставьте ссылку на YouTube или Shorts</div><div class="journey-url-field"><code>youtube.com/shorts/demo123</code></div><div class="journey-url-note">Пример ссылки</div>';
   visual.append(demo);
   function update() {
     const first = document.querySelector('.journey-step[data-step="0"]').getAttribute('aria-pressed') === 'true';

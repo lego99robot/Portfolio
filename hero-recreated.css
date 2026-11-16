@@ -386,3 +386,32 @@
 .section-index i{transform:scale(1.3);transition:border-radius .75s cubic-bezier(.22,1,.36,1),background-color .75s ease,transform .75s cubic-bezier(.22,1,.36,1)}
 .section-index.is-in-view i{transform:scale(1)}
 @media(prefers-reduced-motion:reduce){.section-index i{transition:none}}
+/* Shared sizing for the same heading levels across product slides. */
+#panel-product .section-index,#panel-product .section-aside,#panel-product .eyebrow,#panel-product .journey-card-top,#panel-product .path-display-top,#panel-product .validation-label,#panel-product .challenge-goal>span,#panel-product .insight>div:last-child>span{font-size:13px;line-height:1.5;letter-spacing:.9px;font-weight:500}
+.journey-url-demo .journey-url-title{font-size:17px;font-weight:600;line-height:1.4;color:#353452;margin-bottom:6px;text-align:left}
+.journey-url-demo .journey-url-label{font-size:14px;font-weight:400;line-height:1.5;margin-bottom:12px;text-align:left}
+.hero .hero-next{border-top:0}
+
+/* Clearer labels inside product-decision cards. */
+.decision-body>div>span{color:#28775f;font-weight:600}
+.decision-body>div:last-child>span{color:#7053ad;font-weight:600}
+.decision-list summary small{color:#7053ad;font-weight:500}
+
+/* Oval step controls with a turquoise backing, matching the reference. */
+#journey .journey-step .node{isolation:isolate;width:60px;height:44px;border:0;border-radius:24px;background:#7065b0;color:#fff;font-size:18px;box-shadow:none;margin-left:10px}
+#journey .journey-step .node:before{content:"";position:absolute;z-index:-1;inset:-4px -12px;border-radius:24px;background:#a6d6da;pointer-events:none}
+#journey .journey-step .node{background:transparent}
+#journey .journey-step .node:after{content:"";position:absolute;z-index:-1;inset:0;border:0;border-radius:24px;background:#7065b0;pointer-events:none}
+#journey .journey-step.active .node{box-shadow:none;color:#fff}
+#journey .journey-step .node.step-pulse:after{inset:0;border:0;background:#7065b0;animation:none;opacity:1;transform:none}
+#journey .journey-step .node.step-pulse:before{animation:step-oval-pulse .55s ease-out 2}
+@keyframes step-oval-pulse{0%{transform:scale(1);opacity:1}60%{transform:scale(1.13);opacity:.65}100%{transform:scale(1);opacity:1}}
+@media(prefers-reduced-motion:reduce){#journey .journey-step .node.step-pulse:before{animation:none}}
+/* Smaller, softer journey controls. */
+#journey .journey-step .node{width:48px;height:36px;font-size:16px;border-radius:20px;margin-left:8px}
+#journey .journey-step .node:before{inset:-3px -9px;border-radius:21px;background:#a6d6da}
+#journey .journey-step .node:after,#journey .journey-step .node.step-pulse:after{border-radius:20px;background:#7065b0}
+@media(min-width:581px){#journey .journey-steps .connector{top:73px}}
+#journey .journey-step small{display:block;margin-top:8px}
+
+#journey .journey-step strong{margin-top:36px}
