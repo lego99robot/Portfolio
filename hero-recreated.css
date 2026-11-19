@@ -415,3 +415,26 @@
 #journey .journey-step small{display:block;margin-top:8px}
 
 #journey .journey-step strong{margin-top:36px}
+
+/* Place the test format beside the research questions. */
+.outcome-grid>div:first-child>p:not(.eyebrow){font-size:18px;line-height:1.8;color:#6d7a7a;margin:25px 0 0}
+.outcome-grid>div:first-child>.research-format{max-width:460px;margin:30px 0 0;padding:20px 22px;border:1px solid #8470c0;border-radius:20px;background:#f1f8f680}
+.outcome-grid .validation.research-plan{padding-bottom:24px;border-radius:24px}
+@media(max-width:580px){.outcome-grid>div:first-child>p:not(.eyebrow){font-size:17px}.outcome-grid>div:first-child>.research-format{max-width:none;margin-top:24px}.outcome-grid .validation.research-plan{padding-bottom:20px}}
+/* Align the format copy with the left-column text, keeping its inset frame. */
+.outcome-grid>div:first-child>.research-format{margin-left:-23px}
+@media(max-width:580px){.outcome-grid>div:first-child>.research-format{margin-left:-12px;padding-left:11px}}
+.outcome-grid>div:first-child>.research-format{border-color:#d9d0eb}
+
+/* The closing product slide echoes the opening screen. */
+#outcome{background:#deedf0}
+#outcome .section-head{border-color:#bfd5db}
+#outcome h2{color:#343a40}
+#outcome h2 em{color:#7862ba}
+#outcome .outcome-grid>div:first-child>p:not(.eyebrow){color:#647b85}
+#outcome .validation.research-plan{background:#fbfcfa;border:4px solid #fff;border-radius:26px;box-shadow:0 20px 45px #607b7a10}
+#outcome .outcome-grid>div:first-child>.research-format{background:#ffffff80;border:1px solid #ffffffb3;border-radius:20px}
+#outcome .research-plan li{border-color:#e0e7e6}
+#panel-product>.closing{background:linear-gradient(110deg,#f2fbf7,#f6f9fe 60%,#f8f5fe)}
+
+#paths.paths-section{background:#F8FAFC}
