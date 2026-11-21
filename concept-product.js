@@ -35,9 +35,22 @@
       item.tabIndex = selected ? 0 : -1;
       document.getElementById(item.getAttribute('aria-controls')).hidden = !selected;
     }
+    try { sessionStorage.setItem('portfolio-active-tab', tab.id); } catch {}
     if (moveFocus) tab.focus();
     window.scrollTo({ top: 0, behavior: 'auto' });
   }
+  const isReload = performance.getEntriesByType('navigation')[0]?.type === 'reload';
+  if (isReload) {
+    try {
+      const savedTab = document.getElementById(sessionStorage.getItem('portfolio-active-tab'));
+      if (savedTab && tabs.includes(savedTab)) {
+        tabs.forEach(item => { const active = item === savedTab; item.setAttribute('aria-selected', String(active)); item.tabIndex = active ? 0 : -1; document.getElementById(item.getAttribute('aria-controls')).hidden = !active; });
+      }
+      const y = Number(sessionStorage.getItem('portfolio-scroll-y'));
+      if (Number.isFinite(y)) window.addEventListener('load', () => requestAnimationFrame(() => window.scrollTo(0, y)), { once: true });
+    } catch {}
+  }
+  window.addEventListener('pagehide', () => { try { sessionStorage.setItem('portfolio-scroll-y', String(window.scrollY)); } catch {} });
   tabs.forEach((tab, index) => {
     tab.addEventListener('click', () => showTab(tab));
     tab.addEventListener('keydown', event => {

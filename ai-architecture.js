@@ -1,7 +1,7 @@
 (() => {
   const scenarios = {
     video: {
-      cards: [['На входе', 'Транскрипт видео', 'Текст с таймкодами, название видео и выбранный режим анализа.'], ['Задача ИИ', 'Подготовить материал', 'Выделить лексику. Для мини-урока — подготовить вопросы и критерии правильного ответа.'], ['Контроль кода', 'Проверить и сохранить', 'Проверить формат ответа и наличие цитат в транскрипте. Сохранить материал и критерии урока.'], ['Результат', 'Основа для практики', 'Разбор содержания и лексика — для урока или дальнейшей работы в тетради.']],
+      cards: [['На входе', 'Транскрипт видео', 'Текст с таймкодами, название видео и выбранный режим анализа.'], ['Задача ИИ', 'Подготовить материал', 'Выделить лексику. Для мини-урока — подготовить вопросы и критерии оценки ответа.'], ['Контроль кода', 'Проверить и сохранить', 'Проверить формат ответа ИИ и наличие цитат в транскрипте. Сохранить материал и критерии урока.'], ['Результат', 'Материал для практики', 'Разбор содержания, слова и выражения из видео, а для мини-урока — также вопросы и критерии оценки.']],
       note: 'Два режима: «Мини-урок Shorts» и «Охотник за выражениями». Для разбора нужен доступный транскрипт: модель работает с текстом речи.'
     },
     lesson: {
@@ -19,6 +19,10 @@
   let current = 'video';
   function render(key) {
     current = key;
+    try { sessionStorage.setItem('portfolio-ai-scenario', key); } catch {}
+    const reason = document.querySelector('.ai-code-reason');
+    reason.hidden = key !== 'lesson';
+    if (key !== 'lesson') reason.open = false;
     buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.aiScenario === key)));
     flow.replaceChildren(...scenarios[key].cards.map((card, index) => {
       const article = document.createElement('article');
@@ -30,5 +34,7 @@
   }
   buttons.forEach(button => button.addEventListener('click', () => render(button.dataset.aiScenario)));
   document.querySelector('.ai-replay').addEventListener('click', () => render(current));
+  try { if (performance.getEntriesByType('navigation')[0]?.type === 'reload') current = sessionStorage.getItem('portfolio-ai-scenario') || current; } catch {}
+  if (!scenarios[current]) current = 'video';
   render(current);
 })();

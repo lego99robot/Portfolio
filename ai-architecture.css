@@ -4,3 +4,56 @@
 @media(max-width:900px){.ai-intro-grid,.ai-section-intro{gap:30px}.ai-flow,.ai-criteria-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.ai-flow article:nth-child(2):after{display:none}.ai-system-services{gap:16px}.ai-system-services>div{padding:20px}.ai-feedback-grid{gap:14px}.ai-feedback-grid article{padding:20px}}
 @media(max-width:580px){.ai-intro{padding:45px 0}.ai-section{padding:52px 0}.ai-intro-grid,.ai-section-intro,.ai-system-services,.ai-flow,.ai-criteria-flow,.ai-feedback-grid{grid-template-columns:1fr;gap:20px}.ai-system-core{justify-content:flex-start;gap:12px;padding:22px}.ai-system-services{gap:16px;padding-top:22px}.ai-system-services>div:before{display:none}.ai-flow-wrap{padding:18px}.ai-flow article{min-height:0;padding:22px}.ai-flow article:not(:last-child):after{display:block;left:50%;top:100%;height:20px;width:2px}.ai-scenarios{gap:8px}.ai-scenarios button{padding:11px 13px;font-size:16px}.ai-principle{align-items:start;padding:22px;gap:15px}.ai-architecture h1,.ai-architecture h2{font-size:28px}.ai-architecture p{font-size:16px}}
 @media(prefers-reduced-motion:reduce){.ai-flow article,.ai-flow article:after{animation:none!important}}
+
+/* Vertical scenario presentation. */
+.ai-scenarios{gap:26px;border-bottom:1px solid #dcd5ed;margin-bottom:24px}
+.ai-scenarios button,.ai-scenarios button[aria-pressed=true]{border:0;border-radius:0;background:transparent;box-shadow:none;color:#617780;padding:12px 0 14px;border-bottom:2px solid transparent}
+.ai-scenarios button[aria-pressed=true]{color:#7058b5;border-bottom-color:#8871c5}
+.ai-scenarios button:hover{color:#7058b5}
+.ai-flow-wrap{padding:30px 36px}
+#ai-flow{display:grid;grid-template-columns:1fr;gap:0;position:relative;padding-left:32px}
+#ai-flow:before{content:"";position:absolute;left:9px;top:14px;bottom:50px;width:1px;background:#cbbde4}
+#ai-flow article,#ai-flow article:nth-child(2),#ai-flow article:nth-child(3){min-height:0;background:transparent;border-radius:0;padding:0 0 30px}
+#ai-flow article:last-child{padding-bottom:4px}
+#ai-flow article:not(:last-child):after{display:none}
+#ai-flow article .ai-label{display:inline-block;background:#eff2f4;border-radius:6px;padding:5px 9px;font-size:16px;line-height:1.3}
+#ai-flow article:nth-child(2) .ai-label{background:#eee8f8;color:#7058a7}
+#ai-flow article:nth-child(3) .ai-label{background:#e3f3ea;color:#43846d}
+#ai-flow article h3{font-size:19px;margin:10px 0 5px}
+#ai-flow article p{font-size:16px;line-height:1.6;max-width:800px}
+.ai-architecture .ai-scenario-note{max-width:none;border-top:1px solid #e6e4ed;padding-top:20px;margin-top:22px}
+.ai-replay{display:block;margin:12px 0 0 auto;border:0;padding:8px 0;background:transparent;color:#7560b6}
+@media(max-width:580px){.ai-scenarios{gap:10px 20px}.ai-scenarios button{font-size:16px;padding:10px 0}.ai-flow-wrap{padding:24px 20px}#ai-flow{padding-left:24px}#ai-flow:before{left:5px}}
+/* Centre the scenario navigation and the vertical path. */
+.ai-scenarios{justify-content:center}#ai-flow{max-width:900px;margin:0 auto}@media(max-width:580px){.ai-scenarios{justify-content:center}}
+
+.ai-architecture .ai-scenario-note{display:none}
+
+.ai-flow-wrap .ai-replay{display:none}
+
+/* Criteria: the same vertical path as the scenario slide. */
+.ai-criteria-flow{display:block;position:relative;background:#fff;border:1px solid #e1deed;border-radius:24px;padding:30px 36px;margin:38px 0}
+.ai-criteria-flow:before{content:"";position:absolute;left:max(45px,calc((100% - 900px)/2 + 9px));top:44px;bottom:80px;width:1px;background:#cbbde4}
+.ai-criteria-flow li{max-width:900px;margin:0 auto;padding:0 0 30px 32px;border:0;border-radius:0;background:transparent}
+.ai-criteria-flow li:last-child{padding-bottom:4px}
+.ai-criteria-flow li span{display:inline-block;margin:0 0 10px;padding:5px 9px;border-radius:6px;background:#eff2f4;color:#677b87;font-size:16px;line-height:1.3}
+.ai-criteria-flow li:nth-child(2) span{background:#eee8f8;color:#7058a7}
+.ai-criteria-flow li:nth-child(3) span{background:#e3f3ea;color:#43846d}
+.ai-criteria-flow li strong{font-size:19px;font-weight:600;margin-bottom:5px}
+.ai-criteria-flow li p{font-size:16px;line-height:1.6}
+@media(max-width:580px){.ai-criteria-flow{padding:24px 20px}.ai-criteria-flow:before{left:25px;top:38px}.ai-criteria-flow li{padding-left:24px}}
+.ai-code-reason{max-width:900px;margin:24px auto 0;border-top:1px solid #ddd5ed}.ai-code-reason[hidden]{display:none}.ai-code-reason summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;cursor:pointer;color:#6553a4;font-size:17px;list-style:none}.ai-code-reason summary::-webkit-details-marker{display:none}.ai-code-reason summary span{font-size:24px;transition:transform .25s}.ai-code-reason[open] summary span{transform:rotate(45deg)}.ai-code-reason summary:focus-visible{outline:2px solid #8871c5;outline-offset:4px}.ai-code-reason-body{padding:0 0 6px}.ai-code-reason-columns{display:grid;grid-template-columns:1fr 1fr;gap:30px}.ai-code-reason-columns strong{color:#43846d;font-size:17px}.ai-code-reason-columns>div+div strong{color:#7058a7}.ai-architecture .ai-code-reason-columns p{font-size:16px;line-height:1.6;margin-top:7px}.ai-architecture .ai-code-reason-cache{font-size:16px;line-height:1.6;background:#eaf7f0;border-radius:12px;padding:15px 18px;margin-top:20px;color:#456b60}@media(max-width:580px){.ai-code-reason-columns{grid-template-columns:1fr;gap:18px}}@media(prefers-reduced-motion:reduce){.ai-code-reason summary span{transition:none}}
+
+.ai-code-reason[open] .ai-code-reason-body{animation:ai-reason-appear .3s ease both}@keyframes ai-reason-appear{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){.ai-code-reason[open] .ai-code-reason-body{animation:none}}
+
+/* A quiet connector leads from the code step to its explanation. */
+.ai-flow-wrap:has(.ai-code-reason:not([hidden])) #ai-flow article:nth-child(3){position:relative}
+.ai-flow-wrap:has(.ai-code-reason:not([hidden])) #ai-flow article:nth-child(3)::after{display:block;content:"";position:absolute;left:-23px;top:13px;bottom:-115px;width:1px;height:auto;background:linear-gradient(to bottom,#d2c8e6 0%,#8c78bf 48%,#d2c8e6 100%);background-size:100% 200%;animation:code-connector 4s ease-in-out infinite;pointer-events:none}
+@keyframes code-connector{0%,100%{background-position:0 0}50%{background-position:0 100%}}
+@media(max-width:580px){.ai-flow-wrap:has(.ai-code-reason:not([hidden])) #ai-flow article:nth-child(3)::after{left:-19px}}
+@media(prefers-reduced-motion:reduce){.ai-flow-wrap:has(.ai-code-reason:not([hidden])) #ai-flow article:nth-child(3)::after{animation:none}}
+/* Distinct branch from the code step toward the explanation. */
+.ai-flow-wrap:has(.ai-code-reason:not([hidden])) #ai-flow article:nth-child(3)::after{left:-43px;top:17px;bottom:-179px;width:20px;border-left:1px solid #a894ce;border-bottom:1px solid #a894ce;border-radius:0 0 0 12px;background:none;animation:code-branch 3.5s ease-in-out infinite}
+@keyframes code-branch{0%,100%{border-color:#d7cde8}50%{border-color:#8a70c1}}
+@media(max-width:580px){.ai-flow-wrap:has(.ai-code-reason:not([hidden])) #ai-flow article:nth-child(3)::after{left:-25px;width:14px;bottom:-179px}}
+@media(prefers-reduced-motion:reduce){.ai-flow-wrap:has(.ai-code-reason:not([hidden])) #ai-flow article:nth-child(3)::after{animation:none}}
