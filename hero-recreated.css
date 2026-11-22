@@ -438,3 +438,11 @@
 #panel-product>.closing{background:linear-gradient(110deg,#f2fbf7,#f6f9fe 60%,#f8f5fe)}
 
 #paths.paths-section{background:#F8FAFC}
+
+.challenge-audience{margin-top:42px}.challenge-audience span{font-size:14px;letter-spacing:.06em;color:#6956b3}.challenge-audience p{margin:8px 0 0;font-size:16px;line-height:1.6;color:#536c7c}@media(max-width:580px){.challenge-audience{margin-top:28px}}
+
+#challenge .challenge-audience>span{display:block;font-family:inherit;font-size:13px;font-weight:500;line-height:1.5;letter-spacing:.9px;text-transform:uppercase;color:#6b55ad;margin-bottom:8px}
+#challenge .challenge-audience p{margin:0;font-size:18px;line-height:1.65;color:#536671}
+@media(min-width:901px){#challenge .challenge-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:80px;row-gap:28px}#challenge .challenge-grid>div:first-child,#challenge .challenge-copy{display:contents}#challenge .challenge-grid>div:first-child>.eyebrow{grid-column:1;grid-row:1;margin-bottom:0}#challenge .challenge-grid h2{grid-column:1;grid-row:2}#challenge .observation-lines{grid-column:2;grid-row:1 / span 2;justify-self:end;width:100%;max-width:540px;margin:0;font-size:18px;line-height:1.65;color:#536671}#challenge .challenge-audience{grid-column:1;grid-row:3;margin:0}#challenge .challenge-goal{grid-column:2;grid-row:3;justify-self:end;width:100%;max-width:540px;margin:0;font-size:18px;line-height:1.65;color:#536671}}
+@media(max-width:580px){#challenge .challenge-audience p{font-size:17px}}
+@media(min-width:901px){#challenge .challenge-audience{align-self:end}}

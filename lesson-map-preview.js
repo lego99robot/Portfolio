@@ -1,5 +1,7 @@
 (() => {
   const opener = document.getElementById('lesson-map-open');
+  const aiOpener = document.getElementById('ai-map-open');
+  let returnFocus = opener;
   const dialog = document.getElementById('lesson-map-dialog');
   if (!opener || !dialog) return;
   const close = dialog.querySelector('.lesson-map-close');
@@ -12,8 +14,10 @@
   }
   buttons.forEach(button => button.addEventListener('click', () => show(button.dataset.mapPage)));
   dialog.querySelector('[data-map-next]').addEventListener('click', () => { show('review'); buttons[1].focus(); });
-  opener.addEventListener('click', () => { show('map'); dialog.showModal(); close.focus(); });
+  function openMap(source) { returnFocus = source; show('map'); dialog.showModal(); close.focus(); }
+  opener.addEventListener('click', () => openMap(opener));
+  if (aiOpener) aiOpener.addEventListener('click', () => openMap(aiOpener));
   close.addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
-  dialog.addEventListener('close', () => opener.focus());
+  dialog.addEventListener('close', () => returnFocus.focus());
 })();
