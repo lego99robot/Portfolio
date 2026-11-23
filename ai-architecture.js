@@ -38,3 +38,5 @@
   if (!scenarios[current]) current = 'video';
   render(current);
 })();
+
+(()=>{const story=document.querySelector('.review-story');if(!story)return;const observer=new IntersectionObserver(entries=>{if(entries.some(entry=>entry.isIntersecting)){story.classList.add('story-visible');observer.disconnect()}},{threshold:.15});observer.observe(story)})();

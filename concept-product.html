@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="concept-product.css">
   <link rel="stylesheet" href="hero-recreated.css?v=ux-refined">
   <script src="concept-product.js?v=hover-1" defer></script>
-<link rel="stylesheet" href="mock-proportions.css?v=hover-1"><link rel="stylesheet" href="path-interface.css"><script src="path-interface.js" defer></script><link rel="stylesheet" href="ai-architecture.css"><script src="ai-architecture.js" defer></script><link rel="stylesheet" href="ai-review-example.css"><link rel="stylesheet" href="ai-cover.css"><link rel="stylesheet" href="ai-orbit.css"><script src="ai-orbit.js" defer></script></head>
+<link rel="stylesheet" href="mock-proportions.css?v=hover-1"><link rel="stylesheet" href="path-interface.css"><script src="path-interface.js" defer></script><link rel="stylesheet" href="ai-architecture.css"><script src="ai-architecture.js" defer></script><link rel="stylesheet" href="ai-review-example.css"><link rel="stylesheet" href="ai-cover.css"><link rel="stylesheet" href="ai-orbit.css"><script src="ai-orbit.js" defer></script><link rel="stylesheet" href="journey-combined.css"><script src="journey-combined.js" defer></script></head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
   <header class="header">
@@ -69,20 +69,70 @@
       <section class="section journey-section" id="journey">
         <div class="container"><div class="section-head"><span class="section-index"><i aria-hidden="true"></i> ЛОГИКА ПРОДУКТА</span><span class="section-aside">ОТ ВИДЕО К ПРАКТИКЕ</span></div>
           <div class="journey-intro"><div><p class="eyebrow">Путь пользователя</p><h2>Один материал<br><em>Несколько шагов к практике</em></h2></div><p>Каждый этап продолжает предыдущий: пользователь не просто получает разбор, а выбирает, что делать с материалом дальше.</p></div>
-          <div class="journey-card">
-            <div class="journey-card-top"><span>ПУТЬ ПОЛЬЗОВАТЕЛЯ</span><span>ВЫБЕРИТЕ ЭТАП</span></div>
-            <div class="journey-steps" aria-label="Этапы пути пользователя">
-              <button type="button" class="journey-step active" data-step="0" aria-pressed="true"><span class="node">01</span><strong>Выбрать видео</strong><small>Добавить ссылку</small></button>
-              <span class="connector" aria-hidden="true"><i></i></span>
-              <button type="button" class="journey-step" data-step="1" aria-pressed="false"><span class="node">02</span><strong>Получить разбор</strong><small>Понять содержание</small></button>
-              <span class="connector" aria-hidden="true"><i></i></span>
-              <button type="button" class="journey-step" data-step="2" aria-pressed="false"><span class="node">03</span><strong>Материал для практики</strong><small>Лексика и вопросы</small></button>
-              <span class="connector" aria-hidden="true"><i></i></span>
-              <button type="button" class="journey-step" data-step="3" aria-pressed="false"><span class="node">04</span><strong>Выбрать практику</strong><small>Урок или тетрадь</small></button>
-            </div>
-            <div class="journey-detail" aria-live="polite"><div><span id="step-label">ШАГ 01 / ВЫБРАТЬ ВИДЕО</span><h3 id="step-title">Начать с интереса</h3><p id="step-description">Пользователь выбирает видео самостоятельно и добавляет ссылку на YouTube или Shorts.</p></div><div class="detail-visual" id="step-visual" aria-hidden="true"><span>▶</span><strong>your video</strong><small>интерес → практика</small></div></div>
-          </div>
+<div id="v2e-journey-combined" >
+  <section class="vj-section" aria-label="Макет раздела «Путь пользователя» Video2English">
+    
+
+    <div class="vj-overview">
+      <div class="vj-card-meta"><span>СЦЕНАРИЙ ПРАКТИКИ</span><span>Все этапы перед вами</span></div>
+      <div class="vj-map">
+        <svg class="vj-connections" aria-hidden="true"></svg>
+        <div class="vj-shared">
+          <button type="button" class="vj-common" data-scene="video" aria-pressed="false">
+            <span class="vj-common-top"><span class="vj-step-index">01</span><strong>Видео и режим анализа</strong></span>
+            <span class="vj-common-sub">Мини-урок Shorts<br>Охотник за выражениями</span>
+          </button>
+          <button type="button" class="vj-common" data-scene="analysis" aria-pressed="false">
+            <span class="vj-common-top"><span class="vj-step-index">02</span><strong>Разбор и материал</strong></span>
+            <span class="vj-common-sub">Слова и выражения<br>Вопросы для мини-урока</span>
+          </button>
         </div>
+
+        <div class="vj-fork-label"><span>ВЫБРАТЬ ТРАЕКТОРИЮ ПРАКТИКИ</span></div>
+
+        <div class="vj-lanes">
+          <section class="vj-lane vj-lesson" data-lane="lesson" aria-label="Траектория урока">
+            <header class="vj-lane-heading">
+              <span class="vj-lane-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h6a4 4 0 0 0 0-8H8a2 2 0 0 1 0-4h8"/></svg></span>
+              <div><h3>Урок</h3><p>Готовая последовательность</p></div>
+            </header>
+            <div class="vj-lane-steps">
+              <button type="button" class="vj-step" data-scene="lesson-meaning" aria-pressed="false"><span class="vj-dot"></span><span>Понять содержание</span></button>
+              <button type="button" class="vj-step" data-scene="lesson-words" aria-pressed="false"><span class="vj-dot"></span><span>Вспомнить лексику</span></button>
+              <button type="button" class="vj-step" data-scene="lesson-apply" aria-pressed="true"><span class="vj-dot"></span><span>Составить свою фразу</span><span class="vj-selected-mark" aria-hidden="true">↗</span></button>
+              <button type="button" class="vj-step" data-scene="lesson-feedback" aria-pressed="false"><span class="vj-dot"></span><span>Получить обратную связь</span></button>
+            </div>
+          </section>
+
+          <section class="vj-lane vj-notebook" data-lane="notebook" aria-label="Траектория тетради">
+            <header class="vj-lane-heading">
+              <span class="vj-lane-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M13 4H6a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-6M3 8h3M3 12h3M3 16h3"/><path d="M11 14l1-3 6-6a1.4 1.4 0 0 1 2 2l-6 6-3 1z"/></svg></span>
+              <div><h3>Тетрадь</h3><p>Работа со своими материалами</p></div>
+            </header>
+            <div class="vj-lane-steps">
+              <button type="button" class="vj-step" data-scene="notebook-save" aria-pressed="false"><span class="vj-dot"></span><span>Сохранить выражения</span></button>
+              <button type="button" class="vj-step" data-scene="notebook-text" aria-pressed="false"><span class="vj-dot"></span><span>Создать текст</span></button>
+              <button type="button" class="vj-step" data-scene="notebook-retell" aria-pressed="false"><span class="vj-dot"></span><span>Написать пересказ</span></button>
+              <button type="button" class="vj-step" data-scene="notebook-feedback" aria-pressed="false"><span class="vj-dot"></span><span>Получить обратную связь</span></button>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <section class="vj-example" aria-labelledby="vj-example-title">
+      <div class="vj-example-copy" aria-live="polite">
+        <div class="vj-eyebrow" id="vj-example-label">УРОК / СВОЯ ФРАЗА</div>
+        <h3 id="vj-example-title">Применить выражение<br>в своём ответе</h3>
+        <p id="vj-example-description">Из материала видео — в собственный контекст.</p>
+        <div class="vj-example-note">Подготовленный пример</div>
+      </div>
+      <div class="vj-example-stage" id="vj-example-stage"></div>
+    </section>
+  </section>
+</div>
+
+</div>
       </section>
 
       <section class="section container" id="decisions">
@@ -180,14 +230,11 @@
       <section class="ai-section ai-review-example" id="ai-review-example"><div class="container">
 <p class="eyebrow">Ответ на вопрос по видео</p>
 <div class="ai-section-intro"><h2>Опора для проверки<br><em>появляется до ответа</em></h2><p>ИИ готовит вопрос, пример ответа и смысловые критерии на основе транскрипта. При проверке используются сохранённые ключевые мысли и цитата, а не требование повторить образец дословно.</p></div>
-<p class="review-example-note">Иллюстративный пример · тексты и результат подготовлены для портфолио, это не журнал реальных запросов к ИИ</p>
-<div class="review-example-grid">
-<article class="review-example-card"><span class="ai-label">Подготовка · ИИ</span><h3>Из фрагмента — в вопрос</h3><div class="review-snippet"><small>Транскрипт</small><p lang="en">“I read for twenty minutes every morning to improve my English.”</p></div><div class="review-snippet"><small>Вопрос</small><p lang="en">Why does the speaker read every morning?</p></div><div class="review-snippet"><small>Пример ответа</small><p lang="en">The speaker reads every morning to improve their English.</p></div></article>
-<article class="review-example-card"><span class="ai-label">Сохранение · код и данные</span><h3>Что нужно передать</h3><div class="review-snippet"><small>Ключевая мысль</small><p>Цель чтения — улучшить английский.</p></div><div class="review-snippet"><small>Допустимая формулировка</small><p lang="en">To get better at English.</p></div><div class="review-snippet"><small>Опорная цитата</small><p lang="en">“…to improve my English.”</p></div><p class="review-detail">Критерии сохраняются в уроке до ответа пользователя.</p></article>
-<article class="review-example-card"><span class="ai-label">Проверка · ИИ</span><h3>Ответ своими словами</h3><div class="review-snippet"><small>Ответ пользователя</small><p lang="en">The speaker <mark>read</mark> to get better at English.</p></div><div class="review-verdict"><strong>Смысл передан</strong><p>Цель чтения названа, хотя формулировка отличается от образца.</p></div><div class="review-snippet"><small>Язык — отдельно</small><p lang="en">read → <strong>reads</strong></p><p>В Present Simple с «the speaker» нужна форма reads.</p></div></article>
-</div>
-<p class="ai-summary">Пример ответа помогает подготовить задание. В запросе проверки опора — сохранённые смысловые критерии, допустимые идеи, цитата и содержание урока.</p>
-</div></section>
+<p class="review-example-note">Иллюстративный пример</p>
+<div class="review-example-grid review-story">
+<article class="review-example-card story-source"><span class="ai-label">01 · Фрагмент видео</span><h3>Из речи — в вопрос</h3><div class="story-quote"><span class="story-play" aria-hidden="true">▶</span><div><small>Фрагмент транскрипта</small><p lang="en">“you should use if you have <mark>no previous work experience</mark>, and I will then give you the best three words you can use if you are <mark>experienced</mark>.”</p></div></div><div class="review-snippet"><small>Вопрос</small><p lang="en">What is the main idea of the video? Mention one important detail.</p></div><div class="review-snippet"><small>Пример ответа</small><p lang="en">The video presents useful words for job interviews for both inexperienced and experienced candidates.</p></div></article>
+<article class="review-example-card story-criteria"><span class="ai-label">02 · Критерии</span><h3>Что нужно передать</h3><p class="story-caption">Пример смысловых ориентиров для проверки:</p><ul class="story-checklist"><li>Слова для собеседования</li><li>Кандидаты <mark>с опытом и без опыта</mark></li></ul><div class="review-snippet"><small>Допустимая формулировка</small><p lang="en">Useful interview words for people with and without experience.</p></div><div class="story-evidence"><small>Опора на транскрипт</small><p lang="en">“you have no previous work experience … if you are experienced.”</p></div><p class="review-detail">Критерии сохраняются в уроке до ответа пользователя.</p></article>
+<article class="review-example-card story-feedback"><span class="ai-label">03 · Обратная связь</span><h3>Ответ своими словами</h3><div class="story-answer"><small>Ответ пользователя</small><p lang="en">The man <mark>give</mark> you free words wich help you in your job interview.</p></div><div class="story-result-heading"><strong>Результат проверки</strong><span>Частично</span></div><div class="story-feedback-row"><b>Смысл</b><p>Тема собеседования названа, но не указаны <mark>две категории кандидатов</mark>.</p></div><div class="story-feedback-row"><b>Язык</b><p lang="en">give → <strong>gives</strong> · wich → <strong>which</strong></p><p>С «the man» нужна форма gives; слово which пишется с h.</p></div></article></div></div></section>
 <section class="ai-section ai-criteria"><div class="container"><p class="eyebrow">Собственное предложение</p><div class="ai-section-intro"><h2>Другая задача<br><em>Другая логика проверки</em></h2><p>В шаге «Применить» нет одного заранее заданного ответа. Пользователь пишет свою фразу с материалом урока — её тема может отличаться от темы видео.</p></div>
 <div class="review-application"><div><span class="ai-label">Предложение пользователя</span><p lang="en">I <mark>make time for</mark> reading every evening.</p></div><div><span class="ai-label">Проверка кодом</span><h3>Выражение найдено</h3><p>Код определяет наличие материала урока с учётом поддерживаемых форм и передаёт результат модели.</p></div><div><span class="ai-label">Проверка ИИ</span><h3>Уместность и язык</h3><p>Модель оценивает, подходит ли выражение к контексту, понятна ли мысль и есть ли языковые ошибки.</p></div></div><p class="review-example-note">Иллюстративный пример. Наличие выражения само по себе не означает, что оно употреблено правильно.</p></div></section>
 <section class="ai-section"><div class="container"><p class="eyebrow">Данные и повторные попытки</p><div class="ai-section-intro"><h2>История практики<br><em>и устойчивость проверки</em></h2><p>Сохранение результатов поддерживает учебный сценарий. Автоматическое обучение модели на пользовательских предложениях в текущей реализации не предусмотрено.</p></div><div class="ai-feedback-grid"><article><span class="ai-label">Урок</span><h3>Ответ и обратная связь</h3><p>Сохраняются текст ответа, номер попытки и результат проверки. Тот же ответ получает сохранённый результат; изменённый проверяется заново.</p></article><article><span class="ai-label">Повторение</span><h3>Работа с трудностями</h3><p>История попыток используется для учебного отчёта и отдельных сценариев повторения грамматики.</p></article><article><span class="ai-label">Тетрадь</span><h3>Учёт пересказа</h3><p>Сохраняются исходный материал, факт выполнения и использованные выражения. Этот механизм учёта не сохраняет полный пересказ и всю обратную связь.</p></article></div></div></section>
