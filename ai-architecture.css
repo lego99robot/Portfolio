@@ -115,3 +115,11 @@
 @media(max-width:580px){.lesson-chapter-frame{width:calc(100% - 20px);border-radius:20px;margin:24px auto}.lesson-chapter-frame .container{width:calc(100% - 32px)}}
 
 .lesson-chapter-title{font-size:16px}.lesson-chapter-tag{font-size:14px}
+
+.lesson-trajectory-accent{color:#128968;font-weight:650}
+
+.lesson-scenario-card nav{grid-template-columns:repeat(5,minmax(0,1fr))}.ai-feedback-grid.lesson-attempt-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ai-feedback-grid.notebook-history-grid{grid-template-columns:minmax(0,1fr);max-width:760px}@media(max-width:900px){.lesson-scenario-card nav{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:580px){.lesson-scenario-card nav,.ai-feedback-grid.lesson-attempt-grid{grid-template-columns:1fr}}
+
+.notebook-trajectory-accent{color:#7862ba;font-weight:650}
+
+.ai-architecture .notebook-chapter-frame .notebook-chapter-content{background:transparent;padding:64px 0}.notebook-chapter-frame .notebook-history-grid{max-width:none;margin-bottom:0}@media(max-width:580px){.ai-architecture .notebook-chapter-frame .notebook-chapter-content{padding:44px 0}}
