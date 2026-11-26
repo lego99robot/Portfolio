@@ -138,6 +138,13 @@
   }
 
   root.addEventListener('click', event => {
+    const lane = event.target.closest('[data-lane]');
+    if (lane && root.contains(lane) && !event.target.closest('button')) {
+      const previous = lane.querySelector('[data-scene][aria-pressed="true"]');
+      const target = previous || lane.querySelector('[data-scene]');
+      if (target) { selected = target.dataset.scene; renderScene(); }
+      return;
+    }
     const sceneButton = event.target.closest('[data-scene]');
     if (sceneButton && root.contains(sceneButton)) { selected = sceneButton.dataset.scene; renderScene(); return; }
     const modeButton = event.target.closest('[data-mode]');

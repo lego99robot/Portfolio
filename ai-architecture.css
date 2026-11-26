@@ -77,3 +77,41 @@
 @media(hover:hover){.ai-architecture .ai-system-services>div:hover{transform:translateY(-3px);border-color:#baabd9;box-shadow:0 10px 24px #76639c12}}
 @media(max-width:580px){.ai-architecture .ai-system{padding:18px}.ai-architecture .ai-system-core{align-items:center;gap:12px;padding:18px}.ai-architecture .ai-system-core>span:last-child{flex-basis:100%}.ai-architecture .ai-system-services{padding-top:18px;gap:12px}}
 @media(prefers-reduced-motion:reduce){.ai-architecture .ai-system-services>div{transition:none}.ai-architecture .ai-system-services>div:hover{transform:none}}
+.lesson-scenario-intro{padding:30px 0 35px;background:#f7faf9}.lesson-scenario-card{padding:28px 30px;background:#fff;border:1px solid #d8e8e0;border-radius:22px}.ai-architecture .lesson-scenario-card .eyebrow{color:#438b75;margin-bottom:12px}.ai-architecture .lesson-scenario-card h2{font-size:28px}.ai-architecture .lesson-scenario-card>p:not(.eyebrow){font-size:16px;margin-top:12px}.lesson-scenario-card nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:24px;padding-top:20px;border-top:2px solid #98cdbb}.lesson-scenario-card a{display:flex;align-items:flex-start;gap:10px;font-size:16px;color:#425e68;border-radius:8px;padding:8px;transition:background .2s,color .2s}.lesson-scenario-card a span{font-size:13px;line-height:25px;color:#438b75}.lesson-scenario-card a:hover{background:#edf8f2;color:#36745f}.lesson-scenario-card a:focus-visible{outline:2px solid #6bab94;outline-offset:3px}.ai-lesson-slide{scroll-margin-top:150px}.ai-lesson-slide>.container{position:relative}.ai-architecture .ai-lesson-slide>.container>.eyebrow{border-top:2px solid #98cdbb;padding-top:18px;color:#438b75}@media(max-width:900px){.lesson-scenario-card nav{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:580px){.lesson-scenario-card{padding:24px 18px}.lesson-scenario-card nav{grid-template-columns:1fr;gap:6px}.ai-architecture .lesson-scenario-card h2{font-size:25px}}@media(prefers-reduced-motion:reduce){.lesson-scenario-card a{transition:none}html{scroll-behavior:auto}}
+
+.ai-architecture .ai-lesson-slide>.container>.eyebrow{border-top:0;padding-top:0}
+.ai-lesson-slide>.container{border-left:4px solid #98cdbb;padding-left:24px}
+.lesson-scenario-card nav{border-top:0;border-left:4px solid #98cdbb;padding-top:0;padding-left:16px}
+@media(max-width:580px){.ai-lesson-slide>.container{padding-left:16px}.lesson-scenario-card nav{padding-left:10px}}
+.lesson-scenario-intro>.container,.ai-lesson-slide>.container{border-left:4px solid rgba(110,181,155,.46);padding-left:24px}
+.lesson-scenario-card nav{border-left:0;padding-left:0}
+@media(max-width:580px){.lesson-scenario-intro>.container,.ai-lesson-slide>.container{padding-left:16px}.lesson-scenario-card nav{padding-left:0}}
+.lesson-scenario-intro>.container,.ai-lesson-slide>.container{border-left:0;padding-left:0}
+.ai-architecture .ai-lesson-slide>.container>.eyebrow{color:#6b55ad;text-transform:none}
+
+/* Lesson navigation echoes the architecture overview. */
+.lesson-scenario-card{background:radial-gradient(ellipse at 20% 50%,#e9e2f580,transparent 48%),radial-gradient(ellipse at 80% 50%,#e1f2ef90,transparent 45%),#f0f6f5;transition:border-color .45s,box-shadow .45s,transform .45s}
+.lesson-scenario-card nav a{border:1px solid #d3c9e5;background:#ffffff70;padding:12px;border-radius:11px;transition:background .3s,border-color .3s,box-shadow .3s}
+@media(hover:hover) and (pointer:fine){.lesson-scenario-card:hover{border-color:#d6c9ee;box-shadow:0 0 0 3px #e8e0fa,0 22px 48px #76639c18;transform:translateY(-3px)}.lesson-scenario-card nav a:hover{background:#fff;border-color:#a994d0;box-shadow:0 4px 12px #76639c12}}
+@media(prefers-reduced-motion:reduce){.lesson-scenario-card,.lesson-scenario-card nav a{transition:none}.lesson-scenario-card:hover{transform:none}}
+/* A continuous white chapter for lesson checking. */
+.ai-architecture .lesson-scenario-intro,.ai-architecture .ai-lesson-slide{background:#fff}
+.ai-architecture .lesson-scenario-intro{padding:64px 0 36px}
+.ai-architecture .lesson-scenario-card{padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;transform:none;transition:none}
+.ai-architecture .lesson-scenario-card:hover{border:0;box-shadow:none;transform:none}
+.ai-architecture .lesson-scenario-intro>.container,.ai-architecture .ai-lesson-slide>.container{border:0;padding-left:0}
+.ai-architecture .ai-lesson-slide{padding:64px 0;scroll-margin-top:140px}
+.ai-architecture .ai-lesson-slide>.container>.eyebrow{display:flex;align-items:center;flex-wrap:wrap;gap:12px;border:0;padding:0;margin-bottom:24px;color:#6b55ad;text-transform:none}
+.lesson-chapter-title{font-size:14px;letter-spacing:.04em;font-weight:500}
+.lesson-chapter-tag{font-size:12px;line-height:1.5;letter-spacing:.02em;color:#688278;background:#f1f7f4;border-radius:6px;padding:3px 8px}
+.ai-architecture .lesson-scenario-card .eyebrow{font-size:14px;color:#688278}
+.ai-architecture .lesson-scenario-card nav{margin-top:24px;padding:0;border:0}
+@media(max-width:580px){.ai-architecture .lesson-scenario-intro{padding:44px 0 24px}.ai-architecture .ai-lesson-slide{padding:44px 0}.ai-architecture .lesson-scenario-card{padding:0}}
+
+/* One outlined surface contains the entire lesson chapter. */
+.lesson-chapter-frame{width:min(1224px,calc(100% - 32px));margin:32px auto;border:1px solid #d9d3e8;border-radius:26px;background:radial-gradient(ellipse at 8% 5%,#e6f5ee90,transparent 45%),radial-gradient(ellipse at 95% 25%,#eee7f580,transparent 50%),#fbfcfb;overflow:clip}
+.ai-architecture .lesson-chapter-frame .lesson-scenario-intro,.ai-architecture .lesson-chapter-frame .ai-lesson-slide{background:transparent}
+.lesson-chapter-frame .container{width:calc(100% - 64px);max-width:1160px}
+@media(max-width:580px){.lesson-chapter-frame{width:calc(100% - 20px);border-radius:20px;margin:24px auto}.lesson-chapter-frame .container{width:calc(100% - 32px)}}
+
+.lesson-chapter-title{font-size:16px}.lesson-chapter-tag{font-size:14px}

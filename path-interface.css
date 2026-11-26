@@ -116,3 +116,5 @@
 /* Full-size interfaces: no decorative outer frame. */
 .pi-dialog .pi-canvas.pi-lesson{border:0;border-radius:0}
 
+
+.pi-dialog #pi-dialog-title{font-family:"Segoe UI",Arial,sans-serif;letter-spacing:normal}

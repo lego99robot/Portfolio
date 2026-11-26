@@ -446,3 +446,11 @@
 @media(min-width:901px){#challenge .challenge-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:80px;row-gap:28px}#challenge .challenge-grid>div:first-child,#challenge .challenge-copy{display:contents}#challenge .challenge-grid>div:first-child>.eyebrow{grid-column:1;grid-row:1;margin-bottom:0}#challenge .challenge-grid h2{grid-column:1;grid-row:2}#challenge .observation-lines{grid-column:2;grid-row:1 / span 2;justify-self:end;width:100%;max-width:540px;margin:0;font-size:18px;line-height:1.65;color:#536671}#challenge .challenge-audience{grid-column:1;grid-row:3;margin:0}#challenge .challenge-goal{grid-column:2;grid-row:3;justify-self:end;width:100%;max-width:540px;margin:0;font-size:18px;line-height:1.65;color:#536671}}
 @media(max-width:580px){#challenge .challenge-audience p{font-size:17px}}
 @media(min-width:901px){#challenge .challenge-audience{align-self:end}}
+
+.progress-showcase-card h3{display:flex;align-items:center;gap:12px}.progress-icon{display:inline-grid;place-items:center;flex:0 0 40px;height:40px;border-radius:12px;background:#def2e9;color:#438b73}.progress-icon svg{width:21px;height:21px}.progress-showcase-lesson .progress-icon{background:#eae4f8;color:#7960b9}.progress-showcase-card.progress-showcase-mirror{background:#f0faf5}.progress-showcase-card.progress-showcase-lesson{background:#f6f2fc}
+
+.progress-showcase-card.progress-showcase-mirror{background:#faf9f3}.progress-showcase-card.progress-showcase-lesson{background:#fbf8f5}
+
+.progress-showcase-card.progress-showcase-mirror,.progress-showcase-card.progress-showcase-lesson{background:#fff;box-shadow:0 14px 35px rgba(65,78,91,.08)}
+.progress-showcase-card.progress-showcase-mirror{border-color:#b8decf}
+.progress-showcase-card.progress-showcase-lesson{border-color:#d0c4e8}
