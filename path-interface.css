@@ -118,3 +118,22 @@
 
 
 .pi-dialog #pi-dialog-title{font-family:"Segoe UI",Arial,sans-serif;letter-spacing:normal}
+
+.pi-dialog.pi-notebook-dialog{height:calc(100dvh - 40px);max-height:calc(100dvh - 40px);overflow-y:auto;scrollbar-gutter:stable;box-sizing:border-box}@media(max-width:580px){.pi-dialog.pi-notebook-dialog{height:calc(100dvh - 24px);max-height:calc(100dvh - 24px)}}
+
+.pi-notebook-dialog>header>div>p{display:none}
+.pi-notebook-dialog>header{margin-bottom:18px}
+.pi-notebook-dialog header .pi-next{margin-top:10px}
+.pi-notebook-dialog .pi-full{max-width:none;width:100%}
+.pi-notebook-dialog .pi-full .pi-canvas.nb-product-demo{max-width:none;width:100%}
+.pi-notebook-dialog .nb-product-demo .nb-demo-surface{border:0;border-radius:12px;padding:20px;background:#fff}
+@media(max-width:580px){.pi-notebook-dialog .nb-product-demo .nb-demo-surface{padding:14px}}
+.pi-dialog.pi-notebook-dialog{width:min(960px,calc(100% - 28px))}.pi-notebook-dialog .pi-full .pi-canvas.nb-product-demo{max-width:860px;margin-inline:auto!important}
+
+.pi-canvas mark.pi-term-pink{background:#ffe4ef;color:#cf1967;outline:1px solid #a8baff}.pi-canvas mark.pi-term-blue{background:#e0ebff;color:#2157e8;outline:1px solid #a8baff}
+
+.pi-check-retelling{font:inherit;font-size:15px;border:0;border-radius:12px;background:#797bb7;color:#fff;padding:10px 15px;cursor:pointer}.pi-check-retelling:focus-visible{outline:2px solid #7862ba;outline-offset:4px}.pi-retell-feedback{display:grid;gap:12px;margin-top:18px}.pi-retell-feedback[hidden]{display:none}.pi-retell-feedback section{background:#f7f9ff;border:1px solid #e7ebfb;padding:16px;border-radius:14px}.pi-retell-feedback section.pi-retell-own{background:#fff}.pi-retell-feedback section p{font-size:15px;line-height:1.65;color:#565a70}.pi-retell-feedback small{display:block;color:#7674d6;font-weight:600;font-size:13px;margin-bottom:8px}.pi-retell-feedback del{color:#b76767}.pi-retell-feedback strong{color:#35826b}
+
+.pi-retell-feedback{max-height:380px;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding-right:8px;border-radius:14px}
+.pi-retell-feedback:focus-visible{outline:2px solid #8972ce;outline-offset:3px}
+@media(max-width:580px){.pi-retell-feedback{max-height:50dvh}}
