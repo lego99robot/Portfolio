@@ -1,0 +1,26 @@
+.contribution-comparison{max-width:1000px;margin:0 auto}
+.contribution-column-headings,.contribution-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.contribution-column-headings{padding:4px 0 10px;font-size:14px;letter-spacing:.07em;text-transform:uppercase}
+.contribution-column-headings span:first-child{padding-left:34px;color:#8064b6}
+.contribution-column-headings span:last-child{padding-left:20px;color:#43816e}
+.contribution-pair{padding:24px 0;align-items:start}
+.contribution-pair+.contribution-pair{border-top:1px solid #e5deef}
+.contribution-problem{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;padding-top:14px;min-width:0}
+.contribution-number{display:grid;place-items:center;height:26px;border-radius:7px;background:#f1edf9;color:#8064b6;font-size:13px}
+.contribution-solution{min-width:0;padding:18px 20px;border-radius:14px;background:#eff8f3}
+.ai-architecture .contribution-comparison h3{font-size:18px;font-weight:500;line-height:1.5;color:#34364e;margin:0 0 9px}
+.ai-architecture .contribution-comparison p{font-size:16px;line-height:1.75;margin:0;color:#536c78;text-align:justify;text-align-last:left}
+.ai-architecture .contribution-comparison p+p{margin-top:12px}
+.lesson-refinement:not(.notebook-review-case) .contribution-comparison{border-top:1px solid #ebe6f1;padding-top:20px}
+.notebook-review-case .nb-case-models{margin-top:8px}
+@media(max-width:700px){.contribution-column-headings{display:none}.contribution-pair{grid-template-columns:1fr;gap:18px;padding:22px 0}.contribution-problem{padding-top:0}.contribution-solution{margin-left:34px;padding:18px}.contribution-problem>div:before,.contribution-solution:before{display:block;font-size:13px;letter-spacing:.05em;margin-bottom:9px}.contribution-problem>div:before{content:'Проблема';color:#8064b6}.contribution-solution:before{content:'Решение';color:#43816e}}
+
+.contribution-column-headings{padding-top:22px;font-weight:600}
+@media(max-width:700px){.contribution-problem>div:before,.contribution-solution:before{font-weight:600}}
+
+
+.lesson-refinement:not(.notebook-review-case) .contribution-comparison{border-top:0;padding-top:0}
+.lesson-refinement[open] .lesson-refinement-body{padding-top:12px}
+.contribution-column-headings{padding-top:4px;padding-bottom:4px}
+.notebook-review-case .nb-case-lead{border-top:0;padding-top:0;padding-bottom:12px}
+

@@ -9,3 +9,19 @@
 @media(hover:hover) and (pointer:fine){.lesson-refinement,.lesson-refinement summary,.lesson-refinement button{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cpath d='M7 4L7 36L16 28L23 43L30 40L23 25L36 25Z' fill='%238972ce' stroke='white' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E") 7 4,pointer}.lesson-refinement:hover{border-color:#c3b0de;box-shadow:0 0 0 3px #eee8f980}}
 @media(prefers-reduced-motion:reduce){.lesson-refinement{transition:none}.lesson-refinement.is-discovered{animation:none}}
 .lesson-case-sentence mark{padding:2px 4px;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}.lesson-case-sentence .lesson-case-error{background:#fff0dc;color:#a14f31;text-decoration:underline;text-decoration-color:#c99074;text-underline-offset:3px}.lesson-case-sentence .lesson-case-fixed{background:#def3e7;color:#2d7c5b}
+
+/* Shared emphasis for the two author contribution cases. */
+.lesson-refinement{border-color:#cfc0e7;box-shadow:0 5px 18px #76639c09}
+.lesson-refinement>summary{display:grid;grid-template-columns:54px minmax(0,1fr) 36px;gap:20px;padding:24px 26px;background:linear-gradient(110deg,#edf8f3 0%,#f7f4fc 65%,#f1edf9 100%);transition:background .35s}
+.contribution-case-icon{display:grid;place-items:center;width:54px;height:54px;border-radius:16px;background:#ffffffd9;border:1px solid #dfd4ee;color:#8064b6;box-shadow:0 4px 12px #76639c08;transition:transform .4s}
+.contribution-case-icon svg{width:40px;height:40px}
+.contribution-case-copy{display:grid;gap:7px;min-width:0}
+.contribution-case-eyebrow{font-size:14px;line-height:1.35;font-weight:500;color:#43816e}
+.contribution-case-title{font-size:20px;line-height:1.4;font-weight:500;color:#514477}
+.contribution-case-caption{font-size:14px;line-height:1.5;color:#617780}
+.lesson-refinement>summary .lesson-refinement-plus{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:1px solid #d3c4e9;background:#ffffffb8;color:#8064b6;font-size:24px}
+.lesson-refinement[open]>summary{border-bottom:1px solid #e5deef;margin-bottom:0}
+.lesson-refinement[open] .lesson-refinement-body{padding-top:20px}
+@media(hover:hover) and (pointer:fine){.lesson-refinement>summary:hover .contribution-case-icon{transform:translateY(-2px) rotate(-4deg)}}
+@media(max-width:580px){.lesson-refinement>summary{grid-template-columns:42px minmax(0,1fr) 30px;padding:20px 16px;gap:12px}.contribution-case-icon{width:42px;height:42px;border-radius:12px}.contribution-case-icon svg{width:32px;height:32px}.contribution-case-title{font-size:18px}.lesson-refinement>summary .lesson-refinement-plus{width:30px;height:30px}.contribution-case-eyebrow,.contribution-case-caption{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.contribution-case-icon,.lesson-refinement>summary{transition:none}.lesson-refinement>summary:hover .contribution-case-icon{transform:none}}

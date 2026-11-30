@@ -1,0 +1,30 @@
+.notebook-review-case .nb-case-lead{margin:0;padding:20px 0 24px;border-top:1px solid #ebe6f1;color:#617780;font-size:16px;line-height:1.7}
+.nb-case-columns,.nb-case-model-grid,.nb-case-proof-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.notebook-review-case section,.notebook-review-case article{min-width:0}
+.ai-architecture .notebook-review-case h3{font-size:19px;line-height:1.4;margin:12px 0}
+.ai-architecture .notebook-review-case p{font-size:16px;line-height:1.75}
+.notebook-review-case .ai-label{font-size:14px}
+.nb-case-columns>section:last-child>.ai-label{color:#43846d}
+.nb-case-models{margin-top:26px;padding:24px;border:1px solid #e5deef;border-radius:14px;background:linear-gradient(110deg,#f3faf7,#f7f4fb)}
+.nb-case-model-grid{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:18px;gap:16px}
+.nb-case-model-grid article{padding:18px;background:#ffffffc9;border:1px solid #e5deef;border-radius:12px}
+.nb-case-model-name{color:#715ba9;font-size:18px;font-weight:600}
+.nb-case-model-grid p{margin:8px 0 0}
+.ai-architecture .notebook-review-case .nb-case-model-note{font-size:16px;margin:18px 0 0;color:#617780}
+.nb-case-proof-grid article{padding:20px;background:#f7faf9;border:1px solid #e0eae4;border-radius:14px}
+.nb-case-proof-grid article:last-child{background:#f5f2fa;border-color:#e5deef}
+.ai-architecture .nb-case-proof-grid p[lang=en]{font-size:20px;color:#34364e}
+.notebook-review-case mark.nb-case-error{background:#fff0dc;color:#a14f31;text-decoration:underline;text-underline-offset:4px}
+.notebook-review-case mark.nb-case-correction{background:#def3e7;color:#2d7c5b}
+.notebook-review-case[open]>.lesson-refinement-body{animation:notebook-case-reveal .35s ease-out}
+@keyframes notebook-case-reveal{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:700px){.nb-case-columns,.nb-case-model-grid,.nb-case-proof-grid{grid-template-columns:1fr}.nb-case-models{padding:18px}}
+@media(prefers-reduced-motion:reduce){.notebook-review-case[open]>.lesson-refinement-body{animation:none}}
+
+@media(max-width:900px){.nb-case-model-grid{grid-template-columns:1fr}}
+
+.notebook-review-case .nb-case-columns p{text-align:justify;text-align-last:left}
+
+
+@media(min-width:901px){.notebook-review-case .nb-case-columns{grid-template-columns:repeat(2,minmax(0,460px));justify-content:start;column-gap:40px}}
+
