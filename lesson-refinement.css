@@ -25,3 +25,22 @@
 @media(hover:hover) and (pointer:fine){.lesson-refinement>summary:hover .contribution-case-icon{transform:translateY(-2px) rotate(-4deg)}}
 @media(max-width:580px){.lesson-refinement>summary{grid-template-columns:42px minmax(0,1fr) 30px;padding:20px 16px;gap:12px}.contribution-case-icon{width:42px;height:42px;border-radius:12px}.contribution-case-icon svg{width:32px;height:32px}.contribution-case-title{font-size:18px}.lesson-refinement>summary .lesson-refinement-plus{width:30px;height:30px}.contribution-case-eyebrow,.contribution-case-caption{font-size:14px}}
 @media(prefers-reduced-motion:reduce){.contribution-case-icon,.lesson-refinement>summary{transition:none}.lesson-refinement>summary:hover .contribution-case-icon{transform:none}}
+
+/* Draw attention to each case when its summary enters the viewport. */
+@media (prefers-reduced-motion: no-preference) {
+  .lesson-refinement.is-discovered .contribution-case-icon {
+    animation: contribution-icon-halo 1.65s ease-out 2;
+  }
+  .lesson-refinement.is-discovered .contribution-case-icon svg {
+    animation: contribution-icon-nod 1.65s ease-in-out 2;
+  }
+}
+@keyframes contribution-icon-halo {
+  0%, 85%, 100% { box-shadow: 0 0 0 0 transparent; }
+  20% { box-shadow: 0 0 0 2px rgb(143 111 211 / 28%); }
+  75% { box-shadow: 0 0 0 10px rgb(143 111 211 / 0%); }
+}
+@keyframes contribution-icon-nod {
+  0%, 70%, 100% { transform: none; }
+  28% { transform: translateY(-2px) rotate(-5deg) scale(1.06); }
+}

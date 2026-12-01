@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="concept-product.css">
   <link rel="stylesheet" href="hero-recreated.css?v=ux-refined">
   <script src="concept-product.js?v=hover-1" defer></script>
-<link rel="stylesheet" href="mock-proportions.css?v=hover-1"><link rel="stylesheet" href="path-interface.css"><script src="path-interface.js" defer></script><link rel="stylesheet" href="ai-architecture.css"><script src="ai-architecture.js" defer></script><link rel="stylesheet" href="ai-review-example.css"><link rel="stylesheet" href="ai-cover.css"><link rel="stylesheet" href="ai-orbit.css"><script src="ai-orbit.js" defer></script><link rel="stylesheet" href="journey-combined.css"><script src="journey-combined.js" defer></script><link rel="stylesheet" href="notebook-architecture.css"><script src="notebook-architecture.js" defer></script><link rel="stylesheet" href="notebook-prompt.css"><script src="notebook-prompt.js" defer></script><link rel="stylesheet" href="lesson-refinement.css"><script src="lesson-refinement.js" defer></script><link rel="stylesheet" href="notebook-review-case.css"><link rel="stylesheet" href="contribution-comparison.css"></head>
+<link rel="stylesheet" href="mock-proportions.css?v=hover-1"><link rel="stylesheet" href="path-interface.css"><script src="path-interface.js" defer></script><link rel="stylesheet" href="ai-architecture.css"><script src="ai-architecture.js" defer></script><link rel="stylesheet" href="ai-review-example.css"><link rel="stylesheet" href="ai-cover.css"><link rel="stylesheet" href="ai-orbit.css"><script src="ai-orbit.js" defer></script><link rel="stylesheet" href="journey-combined.css"><script src="journey-combined.js" defer></script><link rel="stylesheet" href="notebook-architecture.css"><script src="notebook-architecture.js" defer></script><link rel="stylesheet" href="notebook-prompt.css"><script src="notebook-prompt.js" defer></script><link rel="stylesheet" href="lesson-refinement.css"><script src="lesson-refinement.js" defer></script><link rel="stylesheet" href="notebook-review-case.css"><link rel="stylesheet" href="contribution-comparison.css"><link rel="stylesheet" href="design-cover.css"><script src="design-cover.js" defer></script><link rel="stylesheet" href="interface-comparison.css"><script src="interface-comparison.js" defer></script></head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
   <header class="header">
@@ -258,7 +258,96 @@ to begin with - для начала</textarea><div class="nb-options" role="grou
         </div></div></section><section class="ai-section ai-contribution"><div class="container ai-section-intro"><div><p class="eyebrow">Мой вклад</p><h2>Сценарии, правила<br><em>и интеграция</em></h2></div><div><p>Спроектировала сценарии языковой практики, требования к интерфейсу и правила ИИ-проверки. Для реализации кода и интеграций использовала ИИ-инструменты.</p><div class="ai-tools"><span>ChatGPT</span><span>Codex</span><span>V0</span></div><p class="ai-source">По материалам презентации: слайды 13–14 и 16–18. Схемы показывают логику MVP; интерактивная демонстрация не отправляет запросы к ИИ.</p></div></div></section>
     </section>
 
-    <section id="panel-design" class="placeholder" role="tabpanel" aria-labelledby="tab-design" hidden><div class="container"><span class="section-index"><i aria-hidden="true"></i> ДИЗАЙН ИНТЕРФЕЙСА</span><p class="eyebrow">Следующий раздел</p><h1>Интерфейс, который <em>поддерживает практику</em></h1><p>Здесь появится история о визуальных принципах и интерфейсных решениях Video2English.</p><span class="placeholder-state">Раздел в разработке</span></div></section>
+
+    <section id="panel-design" class="design-panel" role="tabpanel" aria-labelledby="tab-design" hidden>
+      <div class="design-cover design-cover-combined" id="design-scenario">
+        <div class="container design-cover-layout">
+          <div class="design-cover-copy">
+            <p class="design-cover-eyebrow">Дизайн интерфейса</p>
+            <h1>От бумажной схемы<br><em>к интерфейсу</em></h1>
+            <p class="design-cover-lead">Я начала проектирование Video2English с бумажных схем. На них связывала учебные сценарии, действия пользователя и результаты практики. Затем переводила эти решения в интерфейс и уточняла их в процессе разработки.</p>
+
+<div class="scenario-topics" role="group" aria-label="Части бумажной схемы">
+              <button type="button" class="scenario-topic" data-paper-topic="material" aria-pressed="true" aria-controls="scenario-explanation">
+                <span class="scenario-topic-title">Откуда берётся материал</span><span class="scenario-topic-subtitle">Разбор видео и выбор режима</span><span class="scenario-topic-symbol" aria-hidden="true">−</span>
+              </button>
+              <button type="button" class="scenario-topic" data-paper-topic="practice" aria-pressed="false" aria-controls="scenario-explanation">
+                <span class="scenario-topic-title">Как пользователь практикуется</span><span class="scenario-topic-subtitle">Урок и работа с выражениями</span><span class="scenario-topic-symbol" aria-hidden="true">+</span>
+              </button>
+              <button type="button" class="scenario-topic" data-paper-topic="results" aria-pressed="false" aria-controls="scenario-explanation">
+                <span class="scenario-topic-title">Куда возвращаются результаты</span><span class="scenario-topic-subtitle">Сохранённые предложения и отчёты</span><span class="scenario-topic-symbol" aria-hidden="true">+</span>
+              </button>
+              <div class="scenario-explanation" id="scenario-explanation" aria-live="polite" aria-atomic="true">
+                <p class="scenario-explanation-label">Материал</p>
+                <h3>Видео как отправная точка</h3>
+                <p class="scenario-explanation-copy">В верхней части листа разбор видео обозначен как источник материала. От него расходятся два режима — урок и выражения. Уже здесь я связывала выбор режима с тем, что пользователь получит для дальнейшей практики.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <figure class="design-paper scenario-paper">
+            <figcaption class="design-paper-label">Из рабочих записей</figcaption>
+            <div class="scenario-paper-mount">
+              <div class="design-paper-crop scenario-paper-crop">
+                <img src="assets/design-paper-plan.jpg" alt="Бумажная схема сервиса. Разбор видео, практика, сохранение предложений и просмотр результатов.">
+                <span class="scenario-paper-focus" data-paper-focus="material" aria-hidden="true"></span>
+              </div>
+            </div>
+            <figcaption class="design-combined-caption"><span>Бумажная схема сервиса</span><button type="button" data-open-paper>Рассмотреть лист ↗</button></figcaption><p class="design-paper-outcome">В процессе разработки эти связи получили конкретные формы — шаги урока, историю попыток и два уровня просмотра результатов.</p>
+          </figure>
+        </div>
+      </div>
+
+
+
+
+      <section class="interface-comparison" id="interface-comparison" aria-labelledby="interface-comparison-title">
+        <div class="container">
+          <div class="design-scenario-heading"><div><p class="design-cover-eyebrow">Развитие интерфейса</p><h2 id="interface-comparison-title">Как я дорабатывала <em>интерфейс</em></h2></div><p>От первых вариантов — к текущему MVP. В каждом примере я уточняла структуру информации, расположение действий и визуальные акценты.</p></div>
+          <div class="design-switches" role="group" aria-label="Экраны для сравнения"><button type="button" data-interface-compare="home" aria-pressed="true">Главный экран</button><button type="button" data-interface-compare="analysis" aria-pressed="false">Результат разбора</button><button type="button" data-interface-compare="notebook" aria-pressed="false">Тетрадь</button></div>
+          <p class="compare-context" id="compare-context"></p>
+          <div class="compare-images">
+            <figure><figcaption><strong>До</strong><span id="compare-before-label"></span></figcaption><button type="button" class="compare-image-open" data-compare-side="before" aria-haspopup="dialog"><img id="compare-before-image" src="assets/interface-comparison/home-before.jpg" alt="Исходный макет главного экрана"><span class="compare-enlarge">Увеличить ↗</span></button></figure>
+            <figure><figcaption><strong>После</strong><span>Текущий MVP</span></figcaption><button type="button" class="compare-image-open" data-compare-side="after" aria-haspopup="dialog"><img id="compare-after-image" src="assets/interface-comparison/home-after.png" alt="Главный экран текущего MVP"><span class="compare-enlarge">Увеличить ↗</span></button></figure>
+          </div>
+          <div class="compare-changes" id="compare-changes" aria-live="polite" aria-atomic="true"></div>
+          <p class="compare-source-note">Снимки текущего интерфейса сделаны с демонстрационными данными. Для разбора и мастерской сохранены материал, режим и этап работы исходного примера.</p>
+        </div>
+        <dialog class="compare-dialog" aria-labelledby="compare-dialog-title"><header><h2 id="compare-dialog-title">Сравнение интерфейса</h2><button type="button" data-compare-close>Закрыть ×</button></header><img alt="" id="compare-dialog-image"></dialog>
+      </section>
+
+
+      <section class="design-feedback" id="design-feedback" aria-labelledby="design-feedback-title">
+        <div class="container">
+          <div class="design-scenario-heading"><div><p class="design-cover-eyebrow">Дизайн обратной связи</p><h2 id="design-feedback-title">Как я спроектировала<br><em>обратную связь</em></h2></div><p>Замечание должно быть связано с ответом, результаты — различимы, а следующий шаг — понятен. Три решения, которые помогают пользователю продолжить практику.</p></div>
+          <div class="feedback-design-layout">
+            <div class="feedback-design-copy">
+              <p class="feedback-design-instruction">Выберите решение, чтобы увидеть его в примере.</p>
+              <div class="feedback-lenses" role="group" aria-label="Дизайнерские решения">
+                <button type="button" data-feedback-lens="errors" aria-pressed="true"><strong>Ошибка связана с пояснением</strong><span>Выделение в ответе и конкретное исправление</span></button>
+                <button type="button" data-feedback-lens="results" aria-pressed="false"><strong>Разные результаты различимы</strong><span>Смысл, язык и материал имеют собственные подписи</span></button>
+                <button type="button" data-feedback-lens="next" aria-pressed="false"><strong>Следующее действие понятно</strong><span>Статус и действие меняются вместе с ответом</span></button>
+              </div>
+              <p class="feedback-design-note" id="feedback-design-note" aria-live="polite"></p>
+            </div>
+            <div class="feedback-design-example" data-design-focus="errors">
+              <div class="design-switches" role="group" aria-label="Состояние примера"><button type="button" data-design-attempt="1" aria-pressed="true">Нужно исправить</button><button type="button" data-design-attempt="2" aria-pressed="false">Готово</button></div>
+              <div class="feedback-example-top"><span>Своя фраза</span><span class="feedback-example-status" id="feedback-example-status">Нужно исправить</span></div>
+              <p class="feedback-example-answer" id="feedback-example-answer"></p>
+              <div class="feedback-result-row" data-feedback-result="meaning"><span class="feedback-result-kicker">Смысл</span><h3>Мысль понятна</h3></div>
+              <div class="feedback-result-row" data-feedback-result="language"><span class="feedback-result-kicker">Язык</span><h3 id="feedback-language-title">Что нужно исправить</h3><p id="feedback-language-copy"></p></div>
+              <div class="feedback-result-row" data-feedback-result="material"><span class="feedback-result-kicker">Материал урока</span><h3>Применены два выражения</h3><p><mark>get hired</mark> <mark>at the first attempt</mark></p></div>
+              <div class="feedback-example-next"><span id="feedback-next-copy"></span><button type="button" id="feedback-next-button">Показать исправленный ответ →</button></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <dialog class="design-paper-dialog" aria-labelledby="design-paper-title">
+        <div class="design-paper-dialog-head"><h2 id="design-paper-title">Бумажная схема сервиса</h2><button type="button" data-close-paper>Закрыть ×</button></div>
+        <div class="design-paper-full"><span class="design-paper-crop"><img src="assets/design-paper-plan.jpg" alt="Рукописная схема сервиса Video2English на бумаге"></span></div>
+      </dialog>
+    </section>
   </main>
   <footer class="footer"><div class="container"><a href="index.html">← Вернуться к проектам</a><span>Александра Зорина · Video2English</span></div></footer>
   <template id="mock-topbar-template">
