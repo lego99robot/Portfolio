@@ -1,0 +1,46 @@
+
+#product-support{background:linear-gradient(125deg,#f3f9f6,#f6f3fb);padding:76px 0 84px}
+#product-support .section-head{margin-bottom:52px}
+#product-support .product-support-layout{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+#product-support h2{font-family:"Segoe UI",Arial,sans-serif;font-size:clamp(28px,2.6vw,36px);line-height:1.25;font-weight:400;letter-spacing:-.5px;margin:0;color:#343a40}
+#product-support h2 em{font-style:normal;color:#7862ba}
+#product-support .eyebrow{margin:0 0 24px;color:#7460b8;font-size:14px;letter-spacing:.07em}
+#product-support .product-support-lead{font-size:18px;line-height:1.75;color:#536c7c;margin:28px 0 0}
+#product-support .product-support-role{margin-top:28px;padding-left:18px;border-left:2px solid #b5d8c8}
+#product-support .product-support-role>span{font-size:16px;color:#367663}
+#product-support .product-support-role p{font-size:16px;line-height:1.7;color:#536c7c;margin:8px 0 0}
+#product-support .product-support-switch{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+#product-support .product-support-switch button{border:1px solid #d5cae9;border-radius:9px;padding:12px 16px;font-size:16px;background:#fff;color:#7460b8;transition:background .3s,color .3s}
+#product-support .product-support-switch button[aria-pressed="true"]{background:#7862ba;border-color:#7862ba;color:#fff}
+#product-support .product-support-note{font-size:16px;color:#617b89;line-height:1.65;margin:16px 0 0;min-height:54px}
+#product-support .product-support-preview{min-width:0}
+#product-support .product-support-caption{font-size:16px;color:#6b8190;text-align:right;margin:0 12px 14px}
+#product-support .product-support-chat{border:3px solid #fff;border-radius:25px;background:#fff;box-shadow:0 16px 40px #5264720d;overflow:hidden;transition:border-color .4s,box-shadow .4s}
+#product-support .product-support-chat-head{display:flex;align-items:center;gap:14px;padding:22px;border-bottom:1px solid #e8e1d8}
+#product-support .product-support-chat-head img{padding:5px;border:1px solid #e8e1d8;border-radius:12px;width:46px;height:46px}
+#product-support .product-support-chat-head h3{margin:0;font:500 20px/1.4 "Segoe UI",Arial,sans-serif;color:#34364e}
+#product-support .product-support-chat-head p{margin:5px 0 0;font-size:15px;line-height:1.5;color:#617b89}
+#product-support .product-support-chat-content{padding:22px;background:#fcfcfa;min-height:455px}
+#product-support .support-demo-state{display:flex;flex-direction:column;gap:16px}
+#product-support .support-demo-state:not([hidden]){animation:support-demo-appear .35s ease-out}
+#product-support .support-demo-message{padding:16px 18px;border-radius:17px;border:1px solid #e6ddd1;background:#fff}
+#product-support .support-demo-message>span{font-size:14px;font-weight:500;color:#536c7c}
+#product-support .support-demo-message p{font-size:16px;line-height:1.65;color:#34364e;margin:8px 0 0}
+#product-support .support-demo-message ol{padding-left:22px;margin:12px 0 0;color:#536c7c;font-size:16px;line-height:1.65}
+#product-support .support-demo-message li+li{margin-top:8px}
+#product-support .support-demo-user{background:#f0edfc;border-color:#d5c9ee;margin-left:32px}
+#product-support .support-demo-action{display:flex;justify-content:space-between;align-items:center;gap:16px;border:1px solid #d7cbea;border-radius:10px;padding:12px 16px;color:#7460b8;background:#f8f5fc;font-size:16px;text-align:left}
+#product-support .product-support-chat-foot{font-size:15px;line-height:1.6;color:#6b8190;padding:16px 22px;border-top:1px solid #e8e1d8}
+#product-support .support-human-banner{display:flex;align-items:center;gap:12px}
+#product-support .support-human-avatar{display:grid;place-items:center;flex:0 0 42px;height:42px;border-radius:50%;background:#e2f2eb;color:#367663;font-size:18px}
+#product-support .support-human-banner strong{display:block;font-size:17px;font-weight:500;color:#34364e}
+#product-support .support-human-banner div>span{display:block;font-size:15px;color:#617b89;margin-top:4px}
+#product-support .support-human-route{display:flex;align-items:center;gap:12px;flex-wrap:wrap;color:#367663;font-size:15px}
+#product-support .support-human-detail{font-size:15px;line-height:1.65;color:#617b89;margin:0}
+#product-support button:focus-visible{outline:3px solid #8972ce;outline-offset:3px}
+@keyframes support-demo-appear{from{opacity:.5;transform:translateY(5px)}to{opacity:1;transform:none}}
+@media(hover:hover) and (pointer:fine){#product-support .product-support-chat:hover{border-color:#e4d8fa;box-shadow:0 18px 42px #76639c18}#product-support .support-demo-action:hover{background:#f0eafa}}
+@media(max-width:900px){#product-support .product-support-layout{gap:32px}}
+@media(max-width:700px){#product-support{padding:52px 0}#product-support .section-head{margin-bottom:32px}#product-support .product-support-layout{grid-template-columns:1fr;gap:30px}#product-support .product-support-preview{max-width:560px;width:100%;justify-self:center}#product-support .product-support-chat-content{min-height:0}#product-support .product-support-lead{font-size:17px}}
+@media(max-width:420px){#product-support .product-support-chat-head,#product-support .product-support-chat-content{padding:16px}#product-support .product-support-chat-head h3{font-size:18px}#product-support .support-demo-user{margin-left:14px}#product-support .product-support-switch button{flex:1;padding:12px}}
+@media(prefers-reduced-motion:reduce){#product-support .support-demo-state:not([hidden]){animation:none}#product-support .product-support-chat,#product-support button{transition:none}}

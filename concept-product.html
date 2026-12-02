@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="concept-product.css">
   <link rel="stylesheet" href="hero-recreated.css?v=ux-refined">
   <script src="concept-product.js?v=hover-1" defer></script>
-<link rel="stylesheet" href="mock-proportions.css?v=hover-1"><link rel="stylesheet" href="path-interface.css"><script src="path-interface.js" defer></script><link rel="stylesheet" href="ai-architecture.css"><script src="ai-architecture.js" defer></script><link rel="stylesheet" href="ai-review-example.css"><link rel="stylesheet" href="ai-cover.css"><link rel="stylesheet" href="ai-orbit.css"><script src="ai-orbit.js" defer></script><link rel="stylesheet" href="journey-combined.css"><script src="journey-combined.js" defer></script><link rel="stylesheet" href="notebook-architecture.css"><script src="notebook-architecture.js" defer></script><link rel="stylesheet" href="notebook-prompt.css"><script src="notebook-prompt.js" defer></script><link rel="stylesheet" href="lesson-refinement.css"><script src="lesson-refinement.js" defer></script><link rel="stylesheet" href="notebook-review-case.css"><link rel="stylesheet" href="contribution-comparison.css"><link rel="stylesheet" href="design-cover.css"><script src="design-cover.js" defer></script><link rel="stylesheet" href="interface-comparison.css"><script src="interface-comparison.js" defer></script></head>
+<link rel="stylesheet" href="mock-proportions.css?v=hover-1"><link rel="stylesheet" href="path-interface.css"><script src="path-interface.js" defer></script><link rel="stylesheet" href="ai-architecture.css"><script src="ai-architecture.js" defer></script><link rel="stylesheet" href="ai-review-example.css"><link rel="stylesheet" href="ai-cover.css"><link rel="stylesheet" href="ai-orbit.css"><script src="ai-orbit.js" defer></script><link rel="stylesheet" href="journey-combined.css"><script src="journey-combined.js" defer></script><link rel="stylesheet" href="notebook-architecture.css"><script src="notebook-architecture.js" defer></script><link rel="stylesheet" href="notebook-prompt.css"><script src="notebook-prompt.js" defer></script><link rel="stylesheet" href="lesson-refinement.css"><script src="lesson-refinement.js" defer></script><link rel="stylesheet" href="notebook-review-case.css"><link rel="stylesheet" href="contribution-comparison.css"><link rel="stylesheet" href="design-cover.css"><script src="design-cover.js" defer></script><link rel="stylesheet" href="interface-comparison.css"><script src="interface-comparison.js" defer></script><link rel="stylesheet" href="product-support.css"><script src="product-support.js" defer></script></head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
   <header class="header">
@@ -154,6 +154,47 @@
         </div>
       </section>
 
+
+      <section class="section product-support" id="product-support" aria-labelledby="product-support-title">
+        <div class="container">
+          <div class="section-head"><span class="section-index"><i aria-hidden="true"></i> ПОМОЩЬ И ОБРАТНАЯ СВЯЗЬ</span><span class="section-aside">СОПРОВОЖДЕНИЕ ПОЛЬЗОВАТЕЛЯ</span></div>
+          <div class="product-support-layout">
+            <div class="product-support-copy">
+              <p class="eyebrow">Помощь в нужный момент</p>
+              <h2 id="product-support-title">От подсказки<br><em>к разговору со мной</em></h2>
+              <p class="product-support-lead">Встроенный помощник отвечает на простые вопросы о сервисе и помогает найти нужный раздел. Если нужна дополнительная помощь, пользователь может написать мне прямо из чата — сообщение поступит в Telegram.</p>
+              <div class="product-support-role"><span>Моя роль</span><p>Я спроектировала сценарий помощи и лично отвечаю на вопросы о сервисе, помогаю разобраться с трудностями и принимаю сообщения об ошибках и предложения по улучшению.</p></div>
+              <div class="product-support-switch" role="group" aria-label="Варианты помощи">
+                <button type="button" data-support-mode="assistant" aria-pressed="true" aria-controls="support-example">Помощник сервиса</button>
+                <button type="button" data-support-mode="human" aria-pressed="false" aria-controls="support-example">Связаться со мной</button>
+              </div>
+              <p class="product-support-note" id="support-mode-note" aria-live="polite">Помощник объясняет, где найти функцию и как продолжить работу.</p>
+            </div>
+            <div class="product-support-preview">
+              <p class="product-support-caption">Пример диалога в сервисе</p>
+              <div class="product-support-chat" id="support-example">
+                <div class="product-support-chat-head"><img src="assets/video2english-logo.svg" width="40" height="40" alt=""><div><h3>Помощь Video2English</h3><p id="support-chat-status">Помощник · справка сервиса</p></div></div>
+                <div class="product-support-chat-content">
+                  <div class="support-demo-state" data-support-state="assistant">
+                    <div class="support-demo-message support-demo-user"><span>Вы</span><p>Как найти новые слова?</p></div>
+                    <div class="support-demo-message support-demo-answer"><span>Помощник · справка сервиса</span><p>Давай найдём слова в видео 😊</p><ol><li>Открой «Учиться» и вставь ссылку на YouTube или Shorts.</li><li>Выбери «Мини-урок Shorts» и нажми «Начать разбор».</li><li>В готовом разборе открой блок «Слова из видео» — там будут слова с переводом и примерами.</li></ol><p>Нужно больше готовых фраз? Выбери режим «Охотник за выражениями».</p></div>
+                    <button class="support-demo-action" type="button" data-support-go="human">Позвать человека <span aria-hidden="true">→</span></button>
+                  </div>
+                  <div class="support-demo-state" data-support-state="human" hidden>
+                    <div class="support-human-banner"><span class="support-human-avatar" aria-hidden="true">К</span><div><strong>Команда Video2English</strong><span>Поддержка сервиса</span></div></div>
+                    <div class="support-demo-message support-demo-user"><span>Вы</span><p>Здравствуйте, сохранится ли история моего урока?</p></div>
+                    <div class="support-demo-message support-demo-answer"><span>Команда Video2English</span><p>Здравствуйте! Да, материалы урока, ваши ответы и результаты проверки сохраняются. Вернуться к ним можно в разделе «Мои уроки» — откройте нужный урок или его карту.</p></div>
+                    <div class="support-human-route"><span>Сообщение из чата</span><span aria-hidden="true">→</span><span>Telegram</span></div>
+                    <p class="support-human-detail">На время разговора с командой помощник на паузе. Переписка сохраняется в аккаунте.</p>
+                    <button class="support-demo-action" type="button" data-support-go="assistant">Вернуться к помощнику <span aria-hidden="true">↶</span></button>
+                  </div>
+                </div>
+                <div class="product-support-chat-foot" id="support-chat-foot">Вопросы по навигации и возможностям сервиса</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
       <section class="section progress-showcase" aria-labelledby="progress-showcase-title"><div class="container">
         <div class="section-head"><span class="section-index"><i aria-hidden="true"></i> ПРОДУКТОВОЕ РЕШЕНИЕ</span><span class="section-aside">ПРОГРЕСС И КОНТЕКСТ</span></div>
         <div class="section-intro"><div><p class="eyebrow">Видимый прогресс практики</p><h2 id="progress-showcase-title">Общая картина<br><em>И детали урока</em></h2></div><p>Я добавила два уровня просмотра результатов: общий обзор практики и подробный разбор отдельных уроков, чтобы пользователь мог видеть выполненную работу и возвращаться к нужному материалу.</p></div>
