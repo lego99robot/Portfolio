@@ -23,3 +23,56 @@
 .validation{background:linear-gradient(135deg,#f1fbf5,#f4f2fc);border-color:#dedff1}.closing{background:linear-gradient(110deg,#d9f5e9,#e7effc 60%,#e9e1fa)}.next-section{border-color:#d1c7ef;color:#6351ae}.placeholder{background:radial-gradient(circle at 85% 20%,#d5c8ff85,transparent 38%),radial-gradient(circle at 15% 30%,#a4efd975,transparent 40%),#f8faf7}
 .hero h1{font-size:clamp(42px,4.35vw,60px);letter-spacing:-2px}
 @media(max-width:580px){.hero h1{font-size:clamp(37px,9vw,49px);letter-spacing:-1.5px}}
+
+
+.outcome-grid .research-format.mvp-feedback-results {max-width: 430px}
+#outcome .outcome-grid > div:first-child > .research-format.mvp-feedback-results {
+  background: #fbfcfa;
+  border-color: #ede2d1;
+  box-shadow: 0 10px 22px -12px rgba(205, 143, 40, .40);
+}
+#outcome .mvp-feedback-results p + span {
+  display: block;
+  margin-top: 14px;
+  color: #604883;
+  font-weight: 600;
+}
+.mvp-feedback-results p + p {margin-top:6px}
+@media (min-width:901px) {
+  .outcome-grid > .research-plan {align-self:stretch}
+}
+#outcome .feedback-entry {position:relative;display:block;width:100%;margin-top:7px;padding:8px 34px 8px 12px;text-align:left;background:#fff;border:1px solid #d8cde9;border-radius:9px;color:#516875;font-size:14px}
+.feedback-entry strong {display:block;color:#344656;font-size:16px;font-weight:600}
+.feedback-entry::after {content:"›";position:absolute;right:13px;top:50%;transform:translateY(-50%);color:#70539e;font-size:22px}
+#outcome .feedback-entry:hover,
+#outcome .feedback-entry:focus-visible {background:#f4effa;border-color:#b29acb}
+@media (prefers-reduced-motion:no-preference) {
+  #outcome .feedback-entry {transition:background-color .18s ease,border-color .18s ease}
+}
+#mvp-feedback-dialog {width:min(590px,calc(100% - 32px));max-height:85vh;overflow:auto;padding:clamp(18px,4vw,32px);border:1px solid #ded7ea;border-radius:20px;color:#31434d;background:#fcfdfc;box-shadow:0 15px 65px #27334a26}
+#mvp-feedback-dialog::backdrop {background:#25344665}
+#mvp-feedback-dialog header {display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+#mvp-feedback-dialog h3 {margin:0;font-size:24px;font-weight:550;line-height:1.25}
+#mvp-feedback-dialog button,#mvp-feedback-dialog label {border:1px solid #d5cae7;border-radius:8px;background:white;color:#655488;padding:8px 12px}
+#mvp-feedback-dialog fieldset {border:0;padding:0;margin:20px 0;display:flex;flex-wrap:wrap;gap:8px}
+#mvp-feedback-dialog legend {color:#586e77;margin-bottom:8px}
+#mvp-feedback-dialog label {cursor:pointer;position:relative}
+#mvp-feedback-dialog input {position:absolute;width:1px;height:1px;opacity:0}
+#mvp-feedback-dialog label:has(:checked) {background:#eee9f8;border-color:#aa93d5}
+#mvp-feedback-dialog label:focus-within {outline:2px solid #8975c0;outline-offset:2px}
+#mvp-feedback-dialog h4 {margin:0;font-size:19px}
+#mvp-feedback-dialog p,#mvp-feedback-dialog dd {line-height:1.65;color:#506874}
+#mvp-feedback-dialog dt {font-weight:600}
+#mvp-feedback-dialog dd {margin:3px 0 12px}
+
+@media (hover:hover) and (pointer:fine) {
+  #outcome .mvp-feedback-results,
+  #outcome .mvp-feedback-results .feedback-entry { cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cpath d='M7 4L7 36L16 28L23 43L30 40L23 25L36 25Z' fill='%238972ce' stroke='white' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E") 7 4,pointer }
+  #outcome .outcome-grid > div:first-child > .mvp-feedback-results:hover {
+    border-color: #cabbeb;
+    box-shadow: 0 10px 22px -12px rgba(205,143,40,.4), 0 0 0 3px #eee8f980;
+  }
+}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  #outcome .mvp-feedback-results {transition:box-shadow .3s ease, border-color .3s ease}
+}

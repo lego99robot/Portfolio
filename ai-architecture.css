@@ -123,3 +123,33 @@
 .notebook-trajectory-accent{color:#7862ba;font-weight:650}
 
 .ai-architecture .notebook-chapter-frame .notebook-chapter-content{background:transparent;padding:64px 0}.notebook-chapter-frame .notebook-history-grid{max-width:none;margin-bottom:0}@media(max-width:580px){.ai-architecture .notebook-chapter-frame .notebook-chapter-content{padding:44px 0}}
+
+@font-face {
+  font-family: "Nunito Lesson";
+  src: url("assets/nunito-lesson.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+.ai-architecture .lesson-scenario-card .lesson-trajectory-accent,
+.ai-architecture .notebook-chapter-content > .container > .eyebrow .notebook-trajectory-accent {
+  display: inline-block;
+  font-family: inherit;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: none;
+  letter-spacing: 0;
+  vertical-align: baseline;
+}
+
+.ai-architecture .ai-system-support{margin-top:30px;padding-top:26px;border-top:1px solid #e1ddeb}
+.ai-architecture .ai-system-support>.ai-label{font-size:16px;line-height:1.6;color:#6b55ad}
+.ai-architecture .ai-system-support .ai-system-services{padding-top:20px}
+.ai-architecture .ai-system-support .ai-system-services>div:before{display:none}
+@media(max-width:580px){.ai-architecture .ai-system-support{margin-top:22px;padding-top:20px}}
+
+.ai-architecture .ai-system-core > .ai-label,
+.ai-architecture .ai-system-support > .ai-label {
+  font-weight: 600;
+}

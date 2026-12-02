@@ -213,8 +213,28 @@
       <link rel="stylesheet" href="lesson-map-preview.css"><script src="lesson-map-preview.js" defer></script>
       <section class="section" id="outcome"><div class="container">
         <div class="section-head"><span class="section-index"><i aria-hidden="true"></i> ЧТО ДАЛЬШЕ</span><span class="section-aside">MVP И ВОПРОСЫ ДЛЯ ПРОВЕРКИ</span></div>
-        <div class="outcome-grid"><div><p class="eyebrow">Текущий этап</p><h2>Работающий MVP<br><em>Дальше — проверка</em></h2><p>Собран путь от анализа видео до самостоятельного ответа и обратной связи. Следующий шаг — проверить, насколько он понятен пользователям.</p><div class="research-format"><span>ФОРМАТ ПРОВЕРКИ</span><p>План: 5–7 модерируемых пользовательских тестов.</p></div></div><div class="validation research-plan"><span class="validation-label">ПЛАН ИССЛЕДОВАНИЯ</span><h3>Что предстоит узнать</h3><ul><li><h4>Выбор сценария</h4><p>Может ли пользователь выбрать режим анализа и траекторию практики без дополнительной помощи?</p></li><li><h4>Применение выражений</h4><p>Использует ли он минимум одно выражение из видео в собственном ответе или пересказе?</p></li><li><h4>Работа с обратной связью</h4><p>Понимает ли он, что исправить после проверки, и делает ли следующую попытку?</p></li></ul></div></div>
-      </div></section>
+        <div class="outcome-grid">
+          <div>
+            <p class="eyebrow">Проверка MVP</p>
+            <h2>Работающий MVP<br><em>План проверки и первые отзывы</em></h2>
+            <p>Я хотела понять, как человек проходит путь от выбора видео до собственного ответа. Первую обратную связь я собрала у взрослых, которые учат английский, и у преподавателей.</p>
+            <div class="research-format mvp-feedback-results">
+              <span>ФОРМАТ ПРОВЕРКИ</span>
+              <p>План: 5–7 модерируемых пользовательских тестов.</p>
+              <span>СОБРАННАЯ ОБРАТНАЯ СВЯЗЬ</span>
+              <button type="button" class="feedback-entry" data-feedback-open="adults" aria-haspopup="dialog"><strong>Взрослые A2–B2</strong>Самостоятельная практика</button>
+              <button type="button" class="feedback-entry" data-feedback-open="teachers" aria-haspopup="dialog"><strong>Преподаватели</strong>Работа с учениками</button>
+            </div>
+          </div><div class="validation research-plan"><span class="validation-label">ПЛАН ИССЛЕДОВАНИЯ</span><h3>Что я хотела проверить</h3><ul><li><h4>Выбор сценария</h4><p>Может ли пользователь выбрать режим анализа и траекторию практики без дополнительной помощи?</p></li><li><h4>Применение выражений</h4><p>Использует ли он минимум одно выражение из видео в собственном ответе или пересказе?</p></li><li><h4>Работа с обратной связью</h4><p>Понимает ли он, что исправить после проверки, и делает ли следующую попытку?</p></li></ul></div></div>
+              <dialog id="mvp-feedback-dialog" aria-labelledby="feedback-title">
+          <header><h3 id="feedback-title">Обратная связь о Video2English</h3><form method="dialog"><button aria-label="Закрыть отзывы" autofocus>Закрыть ×</button></form></header>
+          <fieldset><legend>Чьи отзывы посмотреть</legend>
+            <label><input type="radio" name="feedback-group" value="adults" checked>Взрослые A2–B2</label>
+            <label><input type="radio" name="feedback-group" value="teachers">Преподаватели</label>
+          </fieldset>
+          <section data-feedback-panel="adults"><h4>Самостоятельная практика</h4><p>Взрослые, которые изучают английский самостоятельно, отметили пользу сервиса для практики на уровнях A2–B2.</p><p>Следующий вопрос для наблюдения — удаётся ли человеку самому выбрать выражение из видео и использовать его в своём ответе.</p></section>
+          <section data-feedback-panel="teachers" hidden><h4>Подготовка и проведение занятий</h4><p>Преподаватели английского отметили пользу сервиса на двух этапах работы с учениками.</p><dl><dt>До занятия</dt><dd>Сервис помогает преподавателю подготовиться к уроку.</dd><dt>Во время занятия</dt><dd>Преподаватели видят возможность использовать сервис на самом уроке вместе с учениками.</dd></dl></section>
+        </dialog></section>
       <section class="closing"><div class="container closing-inner"><div><p>ПРОДОЛЖЕНИЕ КЕЙСА</p><h2>Как это работает <em>внутри?</em></h2><span>Следующее направление — сценарии ИИ и роль кода.</span></div><button class="button next-section" type="button" data-go="ai">ИИ и архитектура <span>↗</span></button></div></section>
     </div>
         <section id="panel-ai" class="ai-architecture" role="tabpanel" aria-labelledby="tab-ai" hidden><section class="ai-cover" aria-labelledby="ai-cover-title"><div class="container ai-cover-layout">
@@ -293,8 +313,17 @@ to begin with - для начала</textarea><div class="nb-options" role="grou
           <div class="ai-system-core"><span class="ai-label">Приложение</span><strong>Next.js + React</strong><span>Интерфейс · маршруты API · состояния заданий</span></div>
           <div class="ai-system-services">
             <div><span class="ai-label">Источник</span><h3>Supadata</h3><p>Получение доступного транскрипта видео</p></div>
-            <div><span class="ai-label">Доступ к моделям</span><h3>OpenRouter</h3><p>ИИ-разбор, генерация текста и обратная связь</p></div>
+            <div><span class="ai-label">Доступ к моделям</span><h3>OpenRouter</h3><p>ИИ-разбор, генерация текста, перевод и обратная связь</p></div>
             <div><span class="ai-label">Данные</span><h3>Supabase</h3><p>Вход в аккаунт и сохранение учебных данных</p></div>
+          </div>
+
+          <div class="ai-system-support" aria-labelledby="ai-system-support-title">
+            <p class="ai-label" id="ai-system-support-title">Поддержка и обратная связь</p>
+            <div class="ai-system-services">
+              <div><span class="ai-label">Сервис поддержки</span><h3>Cloudflare Workers</h3><p>Обработка сообщений, работа помощника и передача обращений команде</p></div>
+              <div><span class="ai-label">История переписки</span><h3>Cloudflare D1</h3><p>Хранение диалогов поддержки и состояния общения с командой</p></div>
+              <div><span class="ai-label">Связь с командой</span><h3>Telegram</h3><p>Получение обращений и отправка ответов команды в чат сервиса</p></div>
+            </div>
           </div>
         </div></div></section><section class="ai-section ai-contribution"><div class="container ai-section-intro"><div><p class="eyebrow">Мой вклад</p><h2>Сценарии, правила<br><em>и интеграция</em></h2></div><div><p>Спроектировала сценарии языковой практики, требования к интерфейсу и правила ИИ-проверки. Для реализации кода и интеграций использовала ИИ-инструменты.</p><div class="ai-tools"><span>ChatGPT</span><span>Codex</span><span>V0</span></div><p class="ai-source">По материалам презентации: слайды 13–14 и 16–18. Схемы показывают логику MVP; интерактивная демонстрация не отправляет запросы к ИИ.</p></div></div></section>
     </section>
@@ -347,17 +376,24 @@ to begin with - для начала</textarea><div class="nb-options" role="grou
       <section class="brand-development" id="brand-development" aria-labelledby="brand-development-title">
         <div class="container">
           <div class="design-scenario-heading"><div><p class="design-cover-eyebrow">Знак и навигация</p><h2 id="brand-development-title">От эскиза<br><em>к узнаваемому интерфейсу</em></h2></div><p>Бумажный набросок, поиск формы в Illustrator и применение логотипа в верхней панели сервиса.</p></div>
-          <div class="brand-stage-tabs" role="group" aria-label="Этапы разработки логотипа"><button type="button" data-brand-stage="sketch" aria-pressed="true" aria-controls="brand-stage-sketch">Эскиз</button><span aria-hidden="true"></span><button type="button" data-brand-stage="shape" aria-pressed="false" aria-controls="brand-stage-shape">Поиск формы</button><span aria-hidden="true"></span><button type="button" data-brand-stage="interface" aria-pressed="false" aria-controls="brand-stage-interface">В интерфейсе</button></div>
+          <div class="brand-stage-tabs" role="group" aria-label="Этапы разработки логотипа"><button type="button" data-brand-stage="sketch" aria-pressed="true" aria-controls="brand-stage-sketch">Эскиз</button><span aria-hidden="true"></span><button type="button" data-brand-stage="shape" aria-pressed="false" aria-controls="brand-stage-shape">Поиск формы</button><span aria-hidden="true"></span><button type="button" data-brand-stage="details" aria-pressed="false" aria-controls="brand-stage-details">Детали портфолио</button><span aria-hidden="true"></span><button type="button" data-brand-stage="interface" aria-pressed="false" aria-controls="brand-stage-interface">В интерфейсе</button></div>
           <div class="brand-stage" id="brand-stage-sketch" data-brand-panel="sketch">
             <div class="brand-stage-grid">
-              <button type="button" class="brand-source-image brand-source-paper" data-brand-image="assets/brand-development/paper-logo.jpg" data-brand-image-title="Бумажный эскиз логотипа" aria-haspopup="dialog" aria-label="Рассмотреть бумажный эскиз логотипа"><img src="assets/brand-development/paper-logo.jpg" alt="Карандашный набросок логотипа на клетчатой бумаге с несколькими наложенными вариантами формы"><span>Рассмотреть эскиз ↗</span></button>
+              <button type="button" class="brand-source-image brand-source-paper" data-brand-image="assets/brand-development/paper-logo.jpg" data-brand-image-title="Бумажный эскиз логотипа" aria-haspopup="dialog" aria-label="Рассмотреть бумажный эскиз логотипа"><span class="brand-sketch-crop"><img src="assets/brand-development/paper-logo.jpg" alt="Карандашный набросок логотипа на клетчатой бумаге с несколькими наложенными вариантами формы"></span><span>Рассмотреть эскиз ↗</span></button>
               <div class="brand-stage-copy"><p class="brand-kicker">Поиск на бумаге</p><h3>Сначала — силуэт и пропорции</h3><p>Первые наброски знака я делала на бумаге. Пробовала взаимное расположение треугольника, направленных линий и округлых элементов.</p><p>На листе сохранились наложенные контуры и исправления — следы поиска формы перед переходом к векторному рисунку.</p><button class="brand-next" type="button" data-brand-next="shape">Посмотреть поиск формы <span aria-hidden="true">→</span></button></div>
             </div>
           </div>
           <div class="brand-stage" id="brand-stage-shape" data-brand-panel="shape" hidden>
             <div class="brand-stage-grid">
-              <button type="button" class="brand-source-image" data-brand-image="assets/brand-development/illustrator-variants.png" data-brand-image-title="Поиск формы в Illustrator" aria-haspopup="dialog" aria-label="Увеличить рабочие варианты логотипа в Illustrator"><img src="assets/brand-development/illustrator-variants.png" alt="Рабочий лист Illustrator с вариантами цветного знака и отдельными элементами"><span>Рассмотреть варианты ↗</span></button>
-              <div class="brand-stage-copy"><p class="brand-kicker">Работа в Illustrator</p><h3>От наброска — к векторному знаку</h3><p>В векторном редакторе я уточняла форму элементов, их толщину, расстояния и взаимное расположение. На рабочем листе видны разные варианты сборки знака.</p><div class="brand-final"><img src="assets/video2english-logo.svg" width="132" height="132" alt="Итоговый логотип Video2English"><div><span>Итоговый знак</span><strong>Video2English</strong><p>Треугольник, цветные линии и точка собраны в единый силуэт.</p></div></div><button class="brand-next" type="button" data-brand-next="interface">Посмотреть в интерфейсе <span aria-hidden="true">→</span></button></div>
+              <button type="button" class="brand-source-image" data-brand-image="assets/brand-development/logo-variants.png" data-brand-image-title="Поиск формы в Illustrator" aria-haspopup="dialog" aria-label="Увеличить рабочие варианты логотипа в Illustrator"><img src="assets/brand-development/logo-variants.png" alt="Лист с вариантами логотипа Video2English и цветным знаком на светлой подложке"><span>Рассмотреть варианты ↗</span></button>
+              <div class="brand-stage-copy"><p class="brand-kicker">Работа в Illustrator</p><h3>От наброска — к векторному знаку</h3><p>В векторном редакторе я уточняла форму элементов, их толщину, расстояния и взаимное расположение. На листе видны разные варианты сборки знака и его размещение на светлой подложке.</p><div class="brand-final"><img src="assets/video2english-logo.svg" width="132" height="132" alt="Итоговый логотип Video2English"><div><span>Итоговый знак</span><strong>Video2English</strong><p>Треугольник, цветные линии и точка собраны в единый силуэт.</p></div></div><button class="brand-next" type="button" data-brand-next="details">Посмотреть детали портфолио <span aria-hidden="true">→</span></button></div>
+            </div>
+          </div>
+
+          <div class="brand-stage" id="brand-stage-details" data-brand-panel="details" hidden>
+            <div class="brand-stage-grid">
+              <button type="button" class="brand-source-image brand-source-details" data-brand-image="assets/brand-development/portfolio-details.png" data-brand-image-title="Детали портфолио в стилистике логотипа" aria-haspopup="dialog" aria-label="Рассмотреть две иконки в стилистике логотипа"><img src="assets/brand-development/portfolio-details.png" alt="Мятная композиция из направленных округлых элементов с треугольником и сиреневая композиция с треугольником и кругом"><span>Рассмотреть детали ↗</span></button>
+              <div class="brand-stage-copy"><p class="brand-kicker">Развитие визуального языка</p><h3>От знака — к деталям портфолио</h3><p>Формы логотипа получили продолжение в декоративных иконках. В них повторяются направленные округлые элементы, треугольник и круг.</p><p>Мятные и сиреневые оттенки связывают эти детали с оформлением портфолио. Они помогают выделять содержание и сохранять общий визуальный характер проекта.</p><button class="brand-next" type="button" data-brand-next="interface">Посмотреть верхнюю панель <span aria-hidden="true">→</span></button></div>
             </div>
           </div>
           <div class="brand-stage" id="brand-stage-interface" data-brand-panel="interface" hidden>

@@ -201,3 +201,23 @@
   }, { rootMargin: '-130px 0px -15% 0px', threshold: 0.5 });
   labels.forEach(label => observer.observe(label));
 })();
+(() => {
+  const dialog = document.querySelector('#mvp-feedback-dialog');
+  if (!dialog) return;
+  const groups = dialog.querySelectorAll('input[name="feedback-group"]');
+  function selectGroup(group) {
+    for (const radio of groups) radio.checked = radio.value === group;
+    for (const panel of dialog.querySelectorAll('[data-feedback-panel]')) {
+      panel.hidden = panel.dataset.feedbackPanel !== group;
+    }
+  }
+  for (const button of document.querySelectorAll('[data-feedback-open]')) {
+    button.addEventListener('click', () => {
+      selectGroup(button.dataset.feedbackOpen);
+      dialog.showModal();
+    });
+  }
+  for (const radio of groups) {
+    radio.addEventListener('change', () => selectGroup(radio.value));
+  }
+})();
