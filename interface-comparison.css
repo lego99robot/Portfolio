@@ -35,3 +35,10 @@
   color: #fff;
   border-color: #7862ba;
 }
+
+/* Equal viewing areas preserve the full proportions of both screenshots. */
+#interface-comparison .compare-image-open img {
+  height: clamp(240px, 30vw, 430px);
+  max-height: none;
+  object-fit: contain;
+}

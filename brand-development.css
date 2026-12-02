@@ -1,0 +1,63 @@
+
+#brand-development{padding:76px 0 84px;background:linear-gradient(130deg,#f2f7f5,#f3eff9);scroll-margin-top:145px}
+#brand-development h2,#brand-development h3,#brand-development h4{font-family:"Segoe UI",Arial,sans-serif}
+#brand-development .brand-stage-tabs{display:flex;align-items:center;gap:14px;margin:0 0 30px}
+#brand-development .brand-stage-tabs>span{width:44px;height:1px;background:#d7cce8}
+#brand-development .brand-stage-tabs button,#brand-development .brand-next{border:1px solid #d5cae9;border-radius:10px;padding:12px 18px;font-size:16px;line-height:1.4;background:#fff;color:#7460b8}
+#brand-development .brand-stage-tabs button[aria-pressed="true"]{background:#7862ba;border-color:#7862ba;color:#fff}
+#brand-development .brand-stage:not([hidden]){animation:brand-reveal .4s ease-out}
+#brand-development .brand-stage-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;min-height:530px}
+#brand-development .brand-source-image{display:flex;flex-direction:column;align-items:center;gap:14px;background:#fff;border:3px solid #fff;border-radius:22px;padding:16px;min-width:0;width:100%;cursor:zoom-in;transition:border-color .35s,transform .35s}
+#brand-development .brand-source-image img{display:block;width:100%;height:440px;object-fit:contain;background:#f4f3ef;border-radius:10px}
+#brand-development .brand-source-image>span{align-self:flex-end;font-size:15px;line-height:1.5;color:#7862ba}
+#brand-development .brand-stage-copy{min-width:0}
+#brand-development .brand-kicker{font-size:14px;color:#7862ba;letter-spacing:.06em;text-transform:uppercase;margin:0 0 20px}
+#brand-development h3{margin:0 0 20px;font-size:26px;font-weight:400;line-height:1.35;color:#34364e}
+#brand-development .brand-stage-copy>p:not(.brand-kicker){font-size:18px;line-height:1.75;color:#536c7c;margin:0 0 18px;max-width:480px}
+#brand-development .brand-next{margin-top:16px;display:inline-flex;gap:24px;align-items:center}
+#brand-development .brand-final{display:flex;align-items:center;gap:22px;padding:22px 0;margin-top:8px;border-top:1px solid #ded5eb}
+#brand-development .brand-final img{width:112px;height:112px;flex-shrink:0}
+#brand-development .brand-final span{font-size:15px;color:#6b8190}
+#brand-development .brand-final strong{display:block;font-size:24px;font-weight:500;line-height:1.4;color:#34364e;margin-top:5px}
+#brand-development .brand-final p{font-size:16px;line-height:1.6;color:#536c7c;margin:8px 0 0}
+#brand-development .brand-application-intro{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-bottom:26px}
+#brand-development .brand-application-intro h3{margin-bottom:0}
+#brand-development .brand-application-intro>p{font-size:18px;line-height:1.7;color:#536c7c;margin:0}
+#brand-development .brand-header-preview{border:3px solid #fff;border-radius:22px;background:#fff;overflow:hidden}
+#brand-development .brand-demo-header{display:flex;align-items:center;flex-wrap:wrap;gap:22px;padding:20px;border-bottom:1px solid #d4c6ea;background:#fcfcfa}
+#brand-development .brand-demo-identity{display:flex;gap:10px;align-items:center;min-width:0}
+#brand-development .brand-demo-identity img{animation:brand-logo-settle .6s ease-out}
+#brand-development .brand-demo-identity strong{display:block;font-size:17px;font-weight:600;line-height:1.4;color:#34364e}
+#brand-development .brand-demo-identity span{display:block;font-size:13px;color:#617b89;line-height:1.5}
+#brand-development .brand-demo-nav{display:flex;gap:18px;align-self:stretch}
+#brand-development .brand-demo-nav button{padding:12px 0;border:0;border-bottom:2px solid transparent;background:transparent;color:#61717d;font-size:15px}
+#brand-development .brand-demo-nav button[aria-pressed="true"]{color:#5549a1;border-bottom-color:#7862ba}
+#brand-development .brand-demo-account{display:flex;align-items:center;gap:10px;padding:9px 10px;border:1px solid #d4c6ea;border-radius:14px;margin-left:auto}
+#brand-development .brand-demo-avatar{display:grid;place-items:center;width:34px;height:34px;background:#e6edf9;border-radius:9px;color:#7460b8}
+#brand-development .brand-demo-account strong{display:block;font-size:14px;font-weight:500;color:#34364e}
+#brand-development .brand-demo-account div>span{font-size:13px;color:#617b89}
+#brand-development .brand-demo-limits{display:flex;gap:5px;border-left:1px solid #e1d8ec;padding-left:9px}
+#brand-development .brand-demo-limits span{border:1px solid #d4c6ea;border-radius:7px;padding:6px;white-space:nowrap}
+#brand-development .brand-demo-limits b{font-weight:500;color:#28896e}
+#brand-development .brand-demo-body{padding:32px;background:linear-gradient(140deg,#f8fbf8,#f5f2fa)}
+#brand-development .brand-demo-screen-title{font-size:26px;color:#34364e;font-weight:400}
+#brand-development .brand-demo-body p{font-size:16px;line-height:1.6;color:#617b89;margin:12px 0 0}
+#brand-development .brand-header-notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:30px}
+#brand-development .brand-header-notes article{border-top:1px solid #dcd4e8;padding-top:18px}
+#brand-development .brand-header-notes article>span{font-size:14px;color:#7862ba}
+#brand-development .brand-header-notes h4{font-size:18px;line-height:1.45;font-weight:500;margin:10px 0;color:#34364e}
+#brand-development .brand-header-notes p{font-size:16px;line-height:1.7;color:#536c7c;margin:0}
+#brand-development .brand-header-source{border:0;border-bottom:1px solid #d5cae9;padding:5px 0;margin-top:24px;color:#7862ba;background:transparent;font-size:16px;line-height:1.5;text-align:left}
+#brand-development .brand-image-dialog{width:min(1200px,94vw);max-width:94vw;max-height:92dvh;border:1px solid #dcd2eb;border-radius:18px;padding:0;background:#f8faf7}
+#brand-development .brand-image-dialog::backdrop{background:#30394a99;backdrop-filter:blur(5px)}
+#brand-development .brand-image-dialog header{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 22px;background:#f8faf7}
+#brand-development .brand-image-dialog h2{margin:0;font:500 20px/1.4 "Segoe UI",Arial,sans-serif;color:#34364e}
+#brand-development .brand-image-dialog header button{border:1px solid #dcd2eb;border-radius:8px;padding:10px 14px;background:#fff;color:#7460b8;white-space:nowrap}
+#brand-development .brand-image-dialog>img{display:block;width:100%;height:auto;padding:0 16px 16px}
+#brand-development button:focus-visible{outline:3px solid #8972ce;outline-offset:4px}
+@keyframes brand-reveal{from{opacity:.5;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes brand-logo-settle{from{transform:translateY(-8px) scale(1.6);opacity:.4}to{transform:none;opacity:1}}
+@media(hover:hover) and (pointer:fine){#brand-development .brand-source-image:hover{border-color:#e4d8fa;transform:translateY(-2px)}}
+@media(max-width:900px){#brand-development .brand-stage-grid{gap:30px}#brand-development .brand-stage-tabs>span{width:24px}#brand-development .brand-demo-account{margin-left:0}#brand-development .brand-demo-nav{flex:1;justify-content:flex-end}}
+@media(max-width:650px){#brand-development{padding:48px 0}#brand-development .brand-stage-grid,#brand-development .brand-application-intro,#brand-development .brand-header-notes{grid-template-columns:1fr;gap:24px}#brand-development .brand-stage-grid{min-height:0}#brand-development .brand-stage-tabs{gap:8px}#brand-development .brand-stage-tabs>span{display:none}#brand-development .brand-stage-tabs button{padding:10px 12px;font-size:15px;flex:1}#brand-development .brand-source-image img{height:340px}#brand-development .brand-stage-copy>p:not(.brand-kicker){font-size:17px}#brand-development .brand-demo-header{gap:16px;padding:16px}#brand-development .brand-demo-nav{order:3;flex-basis:100%;justify-content:space-between;gap:12px}#brand-development .brand-demo-account{flex-wrap:wrap}#brand-development .brand-demo-body{padding:22px}#brand-development .brand-image-dialog header{padding:14px}#brand-development .brand-image-dialog h2{font-size:17px}}
+@media(prefers-reduced-motion:reduce){#brand-development .brand-stage:not([hidden]),#brand-development .brand-demo-identity img{animation:none}#brand-development .brand-source-image{transition:none}#brand-development .brand-source-image:hover{transform:none}}
