@@ -12,7 +12,7 @@
 .compare-changes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:30px}
 .compare-changes article{border-top:1px solid #dcd4e8;padding-top:18px;min-width:0}
 .compare-changes h3{font-size:18px;font-weight:500;color:#34364e;line-height:1.45;margin:0 0 10px}
-.compare-changes p{font-size:16px;line-height:1.7;color:#536c7c;margin:0}
+.compare-changes p{font-size:16px;line-height:1.7;color:#536c7c;margin:0;text-align:justify;hyphens:auto}
 .compare-source-note{font-size:15px;line-height:1.65;color:#6b8190;max-width:850px;margin:26px 0 0}
 .compare-dialog{width:min(1500px,96vw);max-width:96vw;max-height:94dvh;padding:0;border:1px solid #dcd2eb;border-radius:18px;background:#f8faf7}
 .compare-dialog::backdrop{background:#30394a99;backdrop-filter:blur(5px)}
@@ -42,3 +42,13 @@
   max-height: none;
   object-fit: contain;
 }
+
+#interface-comparison [hidden]{display:none}
+.analysis-overview{padding:12px;border:3px solid white;border-radius:20px;background:#eeedf3}
+.analysis-viewport{height:clamp(240px,30vw,430px);overflow-y:auto;border-radius:8px;scrollbar-color:#b6acce #eeedf3}
+.analysis-viewport img{display:block;width:100%;height:auto}
+.analysis-actions{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:12px 4px 0;font-size:15px;color:#586b79}
+.analysis-actions button{background:transparent;border:0;padding:0;color:#745bb6;font:inherit;cursor:zoom-in}
+.analysis-viewport:focus-visible{outline:2px solid #8972ce}
+.compare-dialog.overview-dialog{width:min(1060px,96vw);overflow-y:auto}
+@media(max-width:650px){.overview-dialog #compare-dialog-image{min-width:740px}.compare-dialog.overview-dialog{overflow:auto}.overview-dialog header{left:0}}

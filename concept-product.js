@@ -221,3 +221,35 @@
     radio.addEventListener('change', () => selectGroup(radio.value));
   }
 })();
+
+const animatedMarks = [...document.querySelectorAll('[data-spin-mark], [data-spin-on-view]')];
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const spinCooldowns = new WeakMap();
+const spinOnce = (element) => {
+  const now = performance.now();
+  if (reducedMotion.matches || element.classList.contains('is-spinning') || now < (spinCooldowns.get(element) || 0)) return;
+  spinCooldowns.set(element, now + 1600);
+  element.classList.add('is-spinning');
+};
+
+animatedMarks.forEach((element) => {
+  const icon = element.querySelector('.teacher-link-icon svg, .hypothesis-mark');
+  if (!icon) return;
+  const finishSpin = () => element.classList.remove('is-spinning');
+  icon.addEventListener('animationend', finishSpin);
+  icon.addEventListener('animationcancel', finishSpin);
+  element.addEventListener('pointerenter', () => spinOnce(element));
+  element.addEventListener('focusin', () => spinOnce(element));
+  element.addEventListener('click', () => spinOnce(element));
+});
+
+if ('IntersectionObserver' in window && !reducedMotion.matches) {
+  const arrivalObserver = new IntersectionObserver((entries, observer) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      spinOnce(entry.target);
+      observer.unobserve(entry.target);
+    }
+  }, { threshold: 0.6 });
+  animatedMarks.forEach(element => arrivalObserver.observe(element));
+}

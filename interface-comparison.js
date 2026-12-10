@@ -11,6 +11,9 @@
  let trigger,previousOverflow;
  function select(key){
   current=key;const item=examples[key];
+  section.querySelector('.analysis-overview').hidden=key!=='analysis';
+  section.querySelector('[data-compare-side=after]').hidden=key==='analysis';
+  section.querySelector('.analysis-viewport').scrollTop=0;
   section.querySelectorAll('[data-interface-compare]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.interfaceCompare===key)));
   section.querySelector('#compare-context').textContent=item.context;
   section.querySelector('#compare-before-label').textContent=item.before;
@@ -19,8 +22,10 @@
   item.changes.forEach(([title,copy])=>{const article=document.createElement('article');const heading=document.createElement('h3');heading.textContent=title;const p=document.createElement('p');p.textContent=copy;article.append(heading,p);changes.append(article)});
  }
  section.querySelectorAll('[data-interface-compare]').forEach(button=>button.addEventListener('click',()=>select(button.dataset.interfaceCompare)));
- section.querySelectorAll('[data-compare-side]').forEach(button=>button.addEventListener('click',()=>{
-  trigger=button;const side=button.dataset.compareSide;const original=button.querySelector('img');
+ section.querySelectorAll('[data-compare-side], [data-overview-open]').forEach(button=>button.addEventListener('click',()=>{
+  trigger=button;const overview=button.hasAttribute('data-overview-open');
+  dialog.classList.toggle('overview-dialog',overview);
+  const side=overview?'after':button.dataset.compareSide;const original=overview?section.querySelector('.analysis-viewport img'):button.querySelector('img');
   section.querySelector('#compare-dialog-title').textContent=examples[current].title+' · '+(side==='before'?'До — '+examples[current].before:'После — текущий MVP');
   const img=section.querySelector('#compare-dialog-image');img.src=original.src;img.alt=original.alt;
   previousOverflow=document.body.style.overflow;dialog.showModal();dialog.scrollTop=0;document.body.style.overflow='hidden';
