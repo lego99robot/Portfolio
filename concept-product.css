@@ -146,3 +146,88 @@
   .teacher-hypothesis-link.is-spinning .teacher-link-icon,
   .insight.is-spinning .insight-icon { animation: none; }
 }
+
+/* Teacher hypothesis: context, pilot plan and a shared full-width conclusion. */
+.teacher-hypothesis .teacher-hypothesis-grid {
+  grid-template-columns: 1.05fr 1fr;
+  align-items: stretch;
+  column-gap: clamp(28px, 4vw, 56px);
+  row-gap: 12px;
+}
+.teacher-hypothesis .teacher-hypothesis-detail {
+  background: #f3f0f8;
+  border: 0;
+  border-radius: 28px;
+  padding: clamp(24px, 2.6vw, 34px);
+}
+.teacher-hypothesis .teacher-hypothesis-detail h3 {
+  color: #8065a5;
+  font-size: 18px;
+  font-weight: 600;
+}
+.teacher-hypothesis .teacher-hypothesis-detail p { margin-top: 12px; }
+.teacher-hypothesis .teacher-hypothesis-banner {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+  margin-top: 56px;
+  padding: 26px 32px;
+  border: 1px solid #dcd5ed;
+  border-radius: 26px;
+  background:
+    radial-gradient(ellipse at 9% 80%, #dfeefa 0%, transparent 62%),
+    radial-gradient(ellipse at 88% 18%, #e1d7f0 0%, transparent 67%),
+    #eeedf9;
+}
+.teacher-hypothesis .teacher-hypothesis-banner .insight-icon {
+  width: 48px;
+  height: 48px;
+  color: #8a71b4;
+  background: #e6dff3;
+  border-radius: 14px;
+}
+.teacher-hypothesis-banner .hypothesis-mark { width: 30px; height: 30px; }
+.teacher-hypothesis .teacher-hypothesis-banner h3 {
+  margin: 0 0 8px;
+  color: #8065a5;
+  font-size: 18px;
+  font-weight: 600;
+}
+.teacher-hypothesis .teacher-hypothesis-banner p {
+  max-width: none;
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.6;
+}
+@media (max-width: 760px) {
+  .teacher-hypothesis .teacher-hypothesis-grid { grid-template-columns: 1fr; gap: 24px; }
+  .teacher-hypothesis .teacher-hypothesis-banner { margin-top: 24px; padding: 24px 20px; gap: 16px; grid-template-columns: 38px minmax(0, 1fr); }
+  .teacher-hypothesis .teacher-hypothesis-banner .insight-icon { width: 38px; height: 38px; }
+  .teacher-hypothesis .teacher-hypothesis-banner p { font-size: 18px; }
+}
+/* Shared body row aligns the plan heading and the end of the context. */
+.teacher-hypothesis-heading { grid-column: 1; grid-row: 1; }
+.teacher-hypothesis-heading h2 { margin-bottom: 0; }
+.teacher-hypothesis-copy {
+  grid-column: 1;
+  grid-row: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 30px;
+  padding-top: clamp(24px, 2.6vw, 34px);
+}
+.teacher-hypothesis .teacher-hypothesis-copy p { margin: 0; }
+.teacher-hypothesis-conclusion { color: #563b7b; font-weight: 500; }
+.teacher-hypothesis .teacher-hypothesis-detail { grid-column: 2; grid-row: 2; }
+.teacher-hypothesis .teacher-hypothesis-detail h3 { line-height: 1.7; }
+@media (max-width: 760px) {
+  .teacher-hypothesis-heading,
+  .teacher-hypothesis-copy,
+  .teacher-hypothesis .teacher-hypothesis-detail { grid-column: 1; grid-row: auto; }
+  .teacher-hypothesis-copy { padding-top: 0; gap: 24px; }
+  .teacher-hypothesis .teacher-hypothesis-banner { margin-top: 32px; }
+}
+/* Match the closing case transition to the product section's opening background. */
+.closing { background: #deedf0; }

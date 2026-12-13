@@ -1,0 +1,42 @@
+/* Personal introduction; scoped to the About hero. */
+.about-page .about-main{padding-top:40px}
+.about-page .about-hero-personal{position:relative;padding:44px clamp(28px,6vw,80px) 42px;border-radius:56px;background:rgba(239,249,250,.72);border:1px solid rgba(255,255,255,.28)}
+.about-page .about-personal-mark{position:absolute;top:48px;right:42px;width:70px;height:auto;pointer-events:none}
+.about-page .about-hero-personal h1{max-width:100%;margin:0;padding-right:55px;line-height:1.16;letter-spacing:0;font-weight:400}
+.about-page .about-hero-personal h1>span{display:block;font-size:clamp(30px,4vw,42px);font-style:italic;color:#383d41}
+.about-page .about-hero-personal h1 em{display:block;margin-top:8px;font-size:clamp(34px,4.7vw,56px);font-weight:500;line-height:1.18;color:#507e88;letter-spacing:.015em;white-space:normal}
+.about-page .about-personal-tagline{margin:18px 0 0;color:#446f68;font-size:18px;line-height:1.5}
+.about-page .about-personal-skills{margin:48px 0 16px;color:#3d4951;font-size:18px;line-height:1.5}
+.about-page .about-personal-description{max-width:670px;margin:0;color:#35434b;font-size:23px;line-height:1.5;text-wrap:pretty}
+.about-page .about-hero-personal .about-hero-project{width:min(100%,650px);min-height:84px;margin:34px 0 0;padding:16px 21px;gap:18px;border:1px solid rgba(255,255,255,.95);border-radius:18px;background:linear-gradient(110deg,#f0f8f3 0%,#f2eff8 100%);box-shadow:0 6px 20px #44627408}
+.about-page .about-hero-personal .about-hero-project img{width:38px;height:38px}
+.about-page .about-hero-personal .about-hero-project small{font-size:15px;color:#627e88}
+.about-page .about-hero-personal .about-hero-project strong{font-size:21px;color:#344d59}
+.about-page .about-hero-personal .about-hero-project:hover{border-color:#c8b9ed;box-shadow:0 10px 24px #7460d615;transform:translateY(-2px)}
+.about-page .about-profile-sections{margin-top:40px}
+@media(max-width:700px){
+ .about-page .about-hero-personal{padding:32px 26px;border-radius:34px}
+ .about-page .about-personal-mark{top:29px;right:26px;width:46px}
+ .about-page .about-hero-personal h1{padding-right:36px}
+ .about-page .about-personal-description{font-size:20px}
+ .about-page .about-personal-skills{margin-top:32px;font-size:17px}
+ .about-page .about-personal-tagline{font-size:17px}
+ .about-page .lab-author strong{font-size:18px}
+}
+@media(max-width:420px){
+ .about-page .about-hero-personal{padding:28px 20px}
+ .about-page .about-hero-personal h1 em{font-size:34px}
+ .about-page .about-personal-mark{width:38px;right:20px}
+ .about-page .about-hero-personal .about-hero-project{padding:14px 12px;gap:12px}
+ .about-page .about-hero-personal .about-hero-project small{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){.about-page .about-hero-personal .about-hero-project:hover{transform:none}}
+/* Match the centered About label to the restrained left brand typography. */
+.about-page .lab-author strong{font-size:14px;font-weight:400;letter-spacing:0}
+
+
+/* Restore the editorial serif treatment from the first About layout. */
+.about-page .about-hero-personal h1{font-family:Georgia,'Times New Roman',serif}
+.about-page .about-hero-personal h1>span{font-style:normal}
+.about-page .about-hero-personal h1 em{font-weight:400}
+

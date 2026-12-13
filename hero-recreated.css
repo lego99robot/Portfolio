@@ -454,3 +454,5 @@
 .progress-showcase-card.progress-showcase-mirror,.progress-showcase-card.progress-showcase-lesson{background:#fff;box-shadow:0 14px 35px rgba(65,78,91,.08)}
 .progress-showcase-card.progress-showcase-mirror{border-color:#b8decf}
 .progress-showcase-card.progress-showcase-lesson{border-color:#d0c4e8}
+/* The small closing slide uses the same solid blue as the opening hero. */
+#panel-product > .closing { background: #deedf0; }

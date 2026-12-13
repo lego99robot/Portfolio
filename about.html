@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="ru">
 <head>
   <meta charset="utf-8">
@@ -7,7 +7,8 @@
   <meta name="theme-color" content="#d8edf5">
   <title>Обо мне — Александра Зорина</title>
   <link rel="icon" href="assets/lab-mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261105-sections">
+  <link rel="stylesheet" href="styles.css?v=20261212-education-aligned">
+  <link rel="stylesheet" href="about-hero.css?v=20261213-serif">
 </head>
 <body class="lab-home about-page">
   <a class="skip-link" href="#about-content">Перейти к рассказу обо мне</a>
@@ -15,26 +16,91 @@
     <div class="lab-cloud cloud-left" aria-hidden="true"></div><div class="lab-cloud cloud-right" aria-hidden="true"></div>
     <header class="lab-header">
       <a class="lab-brand" href="index.html" aria-label="Портфолио цифровых продуктов — главная"><span class="lab-symbol" aria-hidden="true">a<span>✳</span></span><span>Портфолио<br><strong>цифровых продуктов</strong></span></a>
-      <a class="lab-author" href="about.html" aria-current="page"><strong>Александра Зорина</strong><span>Обо мне</span></a>
+      <a class="lab-author" href="about.html" aria-current="page"><strong>Человек за проектами</strong><span>Обо мне</span></a>
       <a class="lab-nav-link" href="index.html#projects">Проекты <span aria-hidden="true">↗</span></a>
     </header>
     <main class="about-main" id="about-content">
-      <div class="about-intro"><p class="lab-kicker"><span></span>Человек за проектами</p><h1>Привет,<br>я <em>Александра.</em></h1><p>Превращаю идеи в цифровые продукты,<br>которые можно открыть и попробовать.</p></div>
-      <section class="about-letter" aria-labelledby="about-story-title">
-        <span class="about-letter-mark" aria-hidden="true">✳</span>
-        <h2 id="about-story-title">От первого «а что, если…»<br>до работающего проекта.</h2>
-        <p>Я — создательница этого портфолио и автор Video2English. Продумываю идею продукта, путь пользователя и интерфейс, а затем собираю работающий MVP с помощью ИИ-инструментов.</p>
-        <p>В Video2English я связала просмотр видео с самостоятельной практикой английского: от понимания речи и сохранения выражений до собственной фразы. Здесь, в портфолио, делюсь проектами и решениями, которые стоят за ними.</p>
-        <div class="about-topics" aria-label="Направления работы"><span>Продуктовый дизайн</span><span>Учебные сценарии</span><span>Прототипирование</span></div>
-        <a class="about-project-link" href="concept-product.html"><img src="assets/video2english-logo.svg" alt="" width="38" height="38"><span><small>Познакомиться с моей работой</small><strong>Video2English</strong></span><span aria-hidden="true">↗</span></a>
+
+      <section class="about-hero about-hero-personal" aria-labelledby="about-hero-title">
+        <img class="about-personal-mark" src="assets/about-personal-mark.png" alt="" width="109" height="127" aria-hidden="true">
+        <h1 id="about-hero-title"><span>Привет, я</span><em>Зорина Александра</em></h1>
+        <p class="about-personal-tagline">От замысла к работающему продукту</p>
+        <p class="about-personal-skills">Продукт · Дизайн · LXD · ИИ</p>
+        <p class="about-personal-description">Проектирую пользовательские сценарии, архитектуру и дизайн интерфейса. Довожу решение до работающего MVP с помощью ИИ-инструментов.</p>
+        <a class="about-hero-project" href="concept-product.html" aria-label="Познакомиться с моей работой — Video2English">
+          <img src="assets/video2english-logo.svg" alt="" width="42" height="42">
+          <span><small>Познакомиться с моей работой</small><strong>Video2English</strong></span>
+          <span class="about-hero-project-arrow" aria-hidden="true">↗</span>
+        </a>
       </section>
+
       <div class="about-profile-sections">
-        <section class="about-letter about-profile-section" aria-labelledby="education-title">
-          <h2 id="education-title">Образование</h2>
-        </section>
-        <section class="about-letter about-profile-section" aria-labelledby="experience-title">
-          <h2 id="experience-title">Профессиональный опыт</h2>
-        </section>
+        <details class="about-education" id="education">
+          <summary class="about-education-summary">
+            <span class="about-education-title">Образование и профессиональное развитие</span>
+            <span class="about-education-icon" aria-hidden="true"><img src="assets/about-education-logo.png" alt="" width="90" height="90">
+            </span>
+          </summary>
+          <div class="about-education-content">
+            <section class="about-education-group">
+              <h3>ИИ и цифровые продукты</h3>
+              <ul>
+                <li><strong>«Разработка с AI на практике»</strong><span>Profile School · 2026</span></li>
+                <li><strong>«Как получить максимум от ChatGPT»</strong><span>Profile School · 2026</span></li>
+                <li><strong>«Основы продакт-менеджмента»</strong><span>Нетология / «Техноград» · 2025</span></li>
+              </ul>
+            </section>
+            <section class="about-education-group">
+              <h3>Проектирование обучения и педагогика</h3>
+              <ul>
+                <li><strong>«Как превратить экспертизу в обучение, которое реально работает»</strong><span>Digital Learning · 2026</span></li>
+                <li><strong>«Педагог дополнительного профессионального образования и профессионального обучения»</strong><span>Национальный центральный институт развития дополнительного образования · 2025</span></li>
+              </ul>
+            </section>
+            <section class="about-education-group">
+              <h3>Управление и корпоративная культура</h3>
+              <ul>
+                <li><strong>«Мотивация и корпоративная культура организации»</strong><span>МГИМО МИД России · 2026</span></li>
+              </ul>
+            </section>
+            <section class="about-education-group">
+              <h3>Базовое образование</h3>
+              <ul>
+                <li><strong>Дизайнер-преподаватель</strong><span>Чебоксарское художественное училище · 2018</span></li>
+              </ul>
+            </section>
+          </div>
+        </details>
+        <details class="about-education about-experience" id="experience">
+          <summary class="about-education-summary">
+            <span class="about-education-title">Профессиональный опыт</span>
+            <span class="about-education-icon" aria-hidden="true"><img src="assets/about-experience-logo.png" alt="" width="90" height="90"></span>
+          </summary>
+          <div class="about-education-content">
+            <section class="about-education-group">
+              <h3>Продуктовая разработка</h3>
+              <ul>
+                <li><strong>Автор AI-продукта Video2English</strong><span>2026 · Самостоятельный проект · Работающий MVP</span></li>
+              </ul>
+              <p>Сформулировала продуктовую гипотезу и спроектировала путь от разбора видео до самостоятельного ответа и обратной связи. Разработала учебные сценарии, критерии проверки и логику повторных попыток, собрала MVP с помощью ИИ-инструментов и дорабатывала интерфейс по ходу разработки.</p>
+              <p>Собрала первые отзывы четырёх участников — двух взрослых, изучающих английский, и двух преподавателей. Обратная связь помогла сформулировать дополнительную гипотезу применения сервиса в работе преподавателя.</p>
+              <a class="about-experience-link" href="concept-product.html">Посмотреть разбор проекта <span aria-hidden="true">↗</span></a>
+            </section>
+            <section class="about-education-group">
+              <h3>Управление обучением</h3>
+              <ul>
+                <li><strong>Руководитель учебной части</strong><span>2020–2024 · 4 года · АНО ДПО «Компьютерная Академия ТОП»</span></li>
+              </ul>
+              <p>Руководила командой около 20 человек и координировала работу преподавателей. Организовывала учебный процесс, запуск и сопровождение образовательных программ, участвовала в разработке учебных траекторий, материалов и практических заданий. Контролировала качество обучения и вместе с преподавателями улучшала учебный процесс.</p>
+            </section>
+            <section class="about-education-group">
+              <h3>Преподавание</h3>
+              <ul>
+                <li><strong>Преподаватель IT- и дизайн-дисциплин</strong><span>2018–2025 · АНО ДПО «Компьютерная Академия ТОП», Singularity Hub, Чебоксарская детская художественная школа искусств</span></li>
+              </ul>
+            </section>
+          </div>
+        </details>
         <section class="about-letter about-profile-section" aria-labelledby="ai-development-title">
           <h2 id="ai-development-title">ИИ-разработка</h2>
         </section>
@@ -45,3 +111,4 @@
   </div>
 </body>
 </html>
+
