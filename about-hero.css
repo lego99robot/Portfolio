@@ -40,3 +40,5 @@
 .about-page .about-hero-personal h1>span{font-style:normal}
 .about-page .about-hero-personal h1 em{font-weight:400}
 
+.about-page .lab-author>span{color:#466a76;font-weight:500}.about-page .lab-author[aria-current="page"]>span{color:#315967;font-weight:600}
+.about-page .lab-header .lab-author[aria-current="page"]{background:transparent}.about-page .lab-header .lab-author[aria-current="page"]:hover{background:transparent}

@@ -9,6 +9,23 @@
   const map = root.querySelector('.vj-map');
   const connections = root.querySelector('.vj-connections');
   const sceneButtons = Array.from(root.querySelectorAll('[data-scene]'));
+  const example = root.querySelector('.vj-example');
+  const exampleAnchor = document.createComment('original example position');
+  example.before(exampleAnchor);
+  example.id = 'vj-inline-example';
+  let mobileExpanded = false;
+  function placeExample() {
+    const mobileLayout = window.matchMedia('(max-width: 640px)').matches;
+    const activeButton = sceneButtons.find(button => button.dataset.scene === selected);
+    if (mobileLayout && activeButton) activeButton.after(example);
+    else exampleAnchor.after(example);
+    example.hidden = mobileLayout && !mobileExpanded;
+    map.classList.toggle('has-inline-example', mobileLayout && !example.hidden);
+    sceneButtons.forEach(button => {
+      button.setAttribute('aria-controls', example.id);
+      button.setAttribute('aria-expanded', String(mobileLayout && !example.hidden && button.dataset.scene === selected));
+    });
+  }
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let selected = 'lesson-apply';
   let mode = 'shorts';
@@ -133,20 +150,21 @@
       }
     });
     root.querySelectorAll('[data-lane]').forEach(lane => lane.setAttribute('data-active', String(selected.startsWith(lane.dataset.lane + '-'))));
+    placeExample();
     pendingTrace = animate;
     requestAnimationFrame(() => { drawConnections(pendingTrace); pendingTrace = false; });
   }
 
   root.addEventListener('click', event => {
     const lane = event.target.closest('[data-lane]');
-    if (lane && root.contains(lane) && !event.target.closest('button')) {
+    if (lane && root.contains(lane) && !event.target.closest('button') && !event.target.closest('.vj-example')) {
       const previous = lane.querySelector('[data-scene][aria-pressed="true"]');
       const target = previous || lane.querySelector('[data-scene]');
       if (target) { selected = target.dataset.scene; renderScene(); }
       return;
     }
     const sceneButton = event.target.closest('[data-scene]');
-    if (sceneButton && root.contains(sceneButton)) { selected = sceneButton.dataset.scene; renderScene(); return; }
+    if (sceneButton && root.contains(sceneButton)) { mobileExpanded = selected === sceneButton.dataset.scene ? !mobileExpanded : true; selected = sceneButton.dataset.scene; renderScene(); return; }
     const modeButton = event.target.closest('[data-mode]');
     if (modeButton && root.contains(modeButton)) { mode = modeButton.dataset.mode; renderScene(); stage.querySelector('[data-mode="' + mode + '"]').focus(); return; }
     const wordButton = event.target.closest('[data-word]');
@@ -170,5 +188,6 @@
   });
   const observer = new ResizeObserver(() => drawConnections(false));
   observer.observe(map);
+  window.addEventListener('resize', placeExample);
   renderScene(false);
 })();

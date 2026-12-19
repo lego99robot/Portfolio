@@ -81,3 +81,8 @@
   .contribution-problem > div::before { content: 'Проблема'; color: #7455aa; }
   .contribution-solution::before { content: 'Решение'; color: #367663; }
 }
+@media (max-width: 760px) {
+  .notebook-review-case .contribution-problem { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .notebook-review-case .contribution-number { display: none; }
+  .notebook-review-case .contribution-solution { margin-left: 0; }
+}

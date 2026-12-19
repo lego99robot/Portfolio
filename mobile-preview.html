@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мобильный просмотр · Портфолио</title>
+  <style>
+    :root{font-family:"Segoe UI",Arial,sans-serif;color:#263039;background:#edf2f3}*{box-sizing:border-box}body{margin:0;min-height:100dvh}button{font:inherit;cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid #7664c4;outline-offset:3px}
+    .toolbar{position:sticky;top:0;z-index:2;display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;padding:13px clamp(16px,3vw,36px);background:#fffffff0;border-bottom:1px solid #dce5e8;box-shadow:0 4px 20px #3149550d}
+    .title{margin-right:auto}.title strong{display:block;font-size:16px}.title span{display:block;margin-top:2px;color:#617983;font-size:13px}.devices,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:6px}.devices button,.actions button{min-height:38px;padding:7px 12px;border:1px solid #d6dce7;border-radius:10px;background:white;color:#354752}.devices button[aria-pressed="true"]{background:#eeeaf8;border-color:#9b87d5;color:#5946a1;font-weight:600}.actions button:hover,.devices button:hover{border-color:#9b87d5}.dimensions{min-width:95px;text-align:center;color:#526b75;font-size:14px}
+    .stage{display:flex;justify-content:center;align-items:flex-start;min-height:calc(100dvh - 74px);padding:24px 16px 40px;overflow:auto;background:radial-gradient(circle at 20% 10%,#daeff1 0,transparent 38%),radial-gradient(circle at 85% 85%,#e4def3 0,transparent 42%),#edf2f3}
+    .device{flex:none;padding:10px;border:1px solid #314955;border-radius:31px;background:#263039;box-shadow:0 24px 65px #30485135}.screen{position:relative;overflow:hidden;border-radius:22px;background:#fff}.screen iframe{display:block;border:0;transform-origin:top left;background:#fff}.hint{padding:0 16px 20px;text-align:center;color:#617983;font-size:13px}
+    @media(max-width:650px){.toolbar{position:relative}.title{width:100%}.stage{padding-top:16px}.devices{width:100%}}
+  </style>
+</head>
+<body>
+  <header class="toolbar">
+    <div class="title"><strong>Мобильный просмотр</strong><span>Главная страница портфолио</span></div>
+    <div class="devices" aria-label="Ширина устройства">
+      <button type="button" data-width="320" data-height="720">320 px</button>
+      <button type="button" data-width="375" data-height="812">375 px</button>
+      <button type="button" data-width="390" data-height="844" aria-pressed="true">390 px</button>
+      <button type="button" data-width="430" data-height="932">430 px</button>
+      <button type="button" data-width="768" data-height="1024">Планшет</button>
+    </div>
+    <div class="actions"><button type="button" id="rotate">Повернуть</button><button type="button" id="reload">Обновить</button></div>
+    <span class="dimensions" id="dimensions">390 × 844</span>
+  </header>
+  <main class="stage" id="stage">
+    <div class="device" id="device"><div class="screen" id="screen"><iframe id="page" src="index.html" title="Главная страница в мобильном размере"></iframe></div></div>
+  </main>
+  <p class="hint">Прокручивайте страницу внутри экрана устройства. Масштаб подстраивается под размер окна браузера.</p>
+  <script>
+    const stage=document.getElementById('stage'),device=document.getElementById('device'),screen=document.getElementById('screen'),page=document.getElementById('page'),dimensions=document.getElementById('dimensions');
+    const buttons=[...document.querySelectorAll('[data-width]')];let width=390,height=844;
+    function render(){const availableWidth=Math.max(220,stage.clientWidth-42);const availableHeight=Math.max(300,window.innerHeight-stage.getBoundingClientRect().top-62);const scale=Math.min(1,availableWidth/width,availableHeight/height);screen.style.width=`${width*scale}px`;screen.style.height=`${height*scale}px`;page.style.width=`${width}px`;page.style.height=`${height}px`;page.style.transform=`scale(${scale})`;dimensions.textContent=`${width} × ${height}`;device.setAttribute('aria-label',`Экран ${width} на ${height} пикселей`)}
+    buttons.forEach(button=>button.addEventListener('click',()=>{width=Number(button.dataset.width);height=Number(button.dataset.height);buttons.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));render()}));
+    document.getElementById('rotate').addEventListener('click',()=>{[width,height]=[height,width];render()});
+    document.getElementById('reload').addEventListener('click',()=>{page.src='index.html'});
+    new ResizeObserver(render).observe(stage);window.addEventListener('resize',render);render();
+  </script>
+</body>
+</html>
