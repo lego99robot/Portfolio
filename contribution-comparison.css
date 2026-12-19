@@ -1,4 +1,4 @@
-﻿.contribution-comparison {
+.contribution-comparison {
   --column-gap: clamp(24px, 4vw, 56px);
   --number-gutter: 32px;
   --solution-inset: 18px;
@@ -85,4 +85,20 @@
   .notebook-review-case .contribution-problem { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .notebook-review-case .contribution-number { display: none; }
   .notebook-review-case .contribution-solution { margin-left: 0; }
+}
+@media (max-width: 760px) {
+  #lesson-attempts .contribution-problem { display: block; }
+  #lesson-attempts .contribution-number {
+    display: block;
+    position: static;
+    width: max-content;
+    margin: 0 0 6px;
+    color: #7455aa;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+  #lesson-attempts .contribution-number::before { content: 'Проблема '; }
+  #lesson-attempts .contribution-problem > div::before { display: none; }
+  #lesson-attempts .contribution-solution { margin-left: 0; }
 }
